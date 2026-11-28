@@ -1,6 +1,6 @@
 {
-  "session": "global_markets",
-  "timestamp": "2026-11-28T06:17:37.631215-05:00",
+  "session": "mid_session",
+  "timestamp": "2026-11-28T14:29:12.918143-05:00",
   "assets": [
     {
       "key": "spx",
@@ -16,12 +16,12 @@
     {
       "key": "btc",
       "label": "Bitcoin",
-      "value": 59217.0,
-      "changeSinceLast": -656.0,
-      "pctSinceLast": -1.0957,
-      "changeVsClose": -2376.908946,
-      "pctVsClose": -3.859,
-      "impactTag": "strongly_bearish",
+      "value": 59312.0,
+      "changeSinceLast": 95.0,
+      "pctSinceLast": 0.1604,
+      "changeVsClose": -616.060462,
+      "pctVsClose": -1.028,
+      "impactTag": "bearish",
       "meta": {}
     },
     {
@@ -60,11 +60,11 @@
     {
       "key": "dxy",
       "label": "US Dollar Index",
-      "value": 104.01,
-      "changeSinceLast": 0.0,
-      "pctSinceLast": 0.0,
-      "changeVsClose": 0.344171,
-      "pctVsClose": 0.332,
+      "value": 104.03,
+      "changeSinceLast": 0.02,
+      "pctSinceLast": 0.0192,
+      "changeVsClose": 0.364901,
+      "pctVsClose": 0.352,
       "impactTag": "neutral",
       "meta": {}
     },
