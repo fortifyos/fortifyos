@@ -1,6 +1,6 @@
 {
-  "session": "global_markets",
-  "timestamp": "2026-11-29T06:26:13.863963-05:00",
+  "session": "mid_session",
+  "timestamp": "2026-11-29T14:52:42.182194-05:00",
   "assets": [
     {
       "key": "spx",
@@ -16,12 +16,12 @@
     {
       "key": "btc",
       "label": "Bitcoin",
-      "value": 58717.0,
-      "changeSinceLast": -484.0,
-      "pctSinceLast": -0.8176,
-      "changeVsClose": -503.373172,
-      "pctVsClose": -0.85,
-      "impactTag": "bearish",
+      "value": 60376.0,
+      "changeSinceLast": 1659.0,
+      "pctSinceLast": 2.8254,
+      "changeVsClose": 1078.619354,
+      "pctVsClose": 1.819,
+      "impactTag": "bullish",
       "meta": {}
     },
     {
