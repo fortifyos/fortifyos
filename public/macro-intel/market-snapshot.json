@@ -1,6 +1,6 @@
 {
   "session": "mid_session",
-  "timestamp": "2026-11-28T14:29:12.918143-05:00",
+  "timestamp": "2026-11-28T20:49:25.095861-05:00",
   "assets": [
     {
       "key": "spx",
@@ -16,11 +16,11 @@
     {
       "key": "btc",
       "label": "Bitcoin",
-      "value": 59312.0,
-      "changeSinceLast": 95.0,
-      "pctSinceLast": 0.1604,
-      "changeVsClose": -616.060462,
-      "pctVsClose": -1.028,
+      "value": 59201.0,
+      "changeSinceLast": -111.0,
+      "pctSinceLast": -0.1871,
+      "changeVsClose": -943.058843,
+      "pctVsClose": -1.568,
       "impactTag": "bearish",
       "meta": {}
     },
@@ -61,8 +61,8 @@
       "key": "dxy",
       "label": "US Dollar Index",
       "value": 104.03,
-      "changeSinceLast": 0.02,
-      "pctSinceLast": 0.0192,
+      "changeSinceLast": 0.0,
+      "pctSinceLast": 0.0,
       "changeVsClose": 0.364901,
       "pctVsClose": 0.352,
       "impactTag": "neutral",
