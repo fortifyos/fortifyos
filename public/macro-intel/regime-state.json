@@ -1,37 +1,30 @@
 {
-  "session": "evening_wrap",
-  "sessionLabel": "Evening Wrap (21:00 ET)",
-  "timestamp": "2026-11-29T21:24:28.054941-05:00",
+  "session": "global_markets",
+  "sessionLabel": "Global Markets Open (03:00 ET)",
+  "timestamp": "2026-11-30T07:52:51.767365-05:00",
   "regimeMode": "mixed",
   "regimeDescription": "Mixed — no clear dominant macro regime; signals are contradictory or low-conviction",
-  "confidence": 0.3,
+  "confidence": 0.4,
   "scores": {
     "liquidity": 0,
-    "inflationPressure": 1,
+    "inflationPressure": 0,
     "growthHealth": 0,
-    "volatilityStress": -1,
-    "dollarPressure": 1,
-    "breadthQuality": 2,
+    "volatilityStress": 0,
+    "dollarPressure": 0,
+    "breadthQuality": 1,
     "cryptoRiskAppetite": 0
   },
   "priorRegimeMode": "mixed",
   "regimeChanged": false,
   "dominantDrivers": [
-    "Breadth Quality strongly elevated (score: +2)",
-    "Inflation Pressure moderately elevated (score: +1)",
-    "Volatility Stress moderately suppressed (score: -1)"
+    "Breadth Quality moderately elevated (score: +1)",
+    "Net Fed Liquidity neutral (score: +0)",
+    "Inflation Pressure neutral (score: +0)"
   ],
   "supportingEvidence": [
-    "Commodity complex showing inflation persistence — oil and/or gold trending higher",
-    "VIX compressed — low implied volatility supporting risk-carrying capacity",
-    "Dollar bid — cross-asset pressure on commodities and EM risk assets",
     "Broad participation — cross-asset confirmation across equities and crypto"
   ],
   "watchLevels": [
-    "VIX 20 — watch for mean-reversion spike given compressed volatility baseline",
-    "WTI $90+ — key level where energy costs begin to feed into broader CPI expectations",
-    "Gold $2,400 — sustained hold signals institutional inflation hedging in force",
-    "DXY 105 — resistance zone; sustained break higher increases cross-asset stress",
     "10Y Treasury 4.5% — yield boundary between equity-supportive and equity-restrictive regimes"
   ],
   "invalidationConditions": [
