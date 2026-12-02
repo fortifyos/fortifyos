@@ -49,7 +49,7 @@ export function buildIntelligence({ curated, listings, prior, date, feedDate }) 
       media, mediaStatus, availability: String(x.availability || 'Check source'),
       seller: String(x.seller || 'Retailer'), url: String(x.url),
       cover: String(x.cover || ''),
-      checkedAt: String(x.verified || feedDate || ''),
+      checkedAt: String(x.verified || ''), // A feed refresh is not an editorial verification.
       firstSeen: old?.firstSeen || (initialized ? date : (feedDate || date)),
       lastSeen: date,
       newSinceBaseline: initialized ? (old?.newSinceBaseline ?? !old) : false,

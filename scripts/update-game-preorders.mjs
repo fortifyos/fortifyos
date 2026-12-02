@@ -58,7 +58,8 @@ const region = title => {
 };
 
 const media = (title, body = '') => {
-  const text = `${title} ${stripHtml(body)}`;
+  // Bonus soundtrack codes do not describe the game media.
+  const text = `${title} ${stripHtml(body)}`.replace(/download code for (?:the )?[^.!?;]*soundtrack/gi, 'soundtrack bonus');
   if (/\bGKC\b|game[- ]key card/i.test(text)) return 'Game-Key Card';
   if (/code in (?:the )?box|download code|voucher code/i.test(text)) return 'Download code';
   if (/full(?:y)? (?:on|game) (?:the )?(?:cart|cartridge|disc)|complete on (?:cart|cartridge|disc)/i.test(text)) return 'Full on media';
@@ -145,7 +146,7 @@ const supplemental = JSON.parse(await readFile(path.join(ROOT, 'supplemental-pre
 const byId = new Map(rows.map(item => [item.id, item]));
 for (const item of supplemental.items) {
   if (byId.has(item.id)) continue;
-  rows.push({ ...item, verified: TODAY });
+  rows.push({ ...item }); // Preserve actual editorial check dates; no network check occurred here.
 }
 for (const [id, alternatives] of Object.entries(supplemental.alternatives)) {
   const item = byId.get(id);

@@ -1,0 +1,322 @@
+{
+  "checkedAt": "2026-12-02T22:31:39Z",
+  "scope": "Directory accessibility and selected product checks only; not exhaustive regional or edition coverage.",
+  "method": "Read repository instructions, sources directory, refresh script and GitHub Pages workflow. Web retrieval may return cached pages; no stock guarantee or checkout performed.",
+  "changes": [
+    "Sea of Stars Sunset Edition: removed erroneous game-download-code classification for Switch 2 and PS5. Retailer describes physical game; code refers to bonus soundtrack. Full media contents remain Verify.",
+    "Stopped refreshing editorial verification dates without source requests; removed 16 unsupported generated dates. Preserved source content, user edits, covers, IDs, sold-out rows and total count."
+  ],
+  "checks": [
+    {
+      "url": "https://videogamesplus.ca/products/mewgenics-nintendo-switch-2-pre-order",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://store.nicalis.com/products/repplus",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://store.nicalis.com/products/ikaruga",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.fangamer.com/search?q=1000xRESIST",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "inaccessible",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://videogamesplus.ca/products/blue-prince-nintendo-switch-2-pre-order",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.strictlylimitedgames.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.fangamer.com/search?q=Nine+Sols",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "inaccessible",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://superraregames.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://videogamesplus.ca/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://pnpgamesonline.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.play-asia.com/en/games/nintendo_switch/pre-orders/712f5",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.play-asia.com/en/games/nintendo_switch_2/switch_2_game_carts/pre-orders/7139z",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.play-asia.com/en/games/playstation_5/pre-orders/712nv",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://videogamesnewyork.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.doesitplay.org/list",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.reddit.com/r/LimitedPrintGames/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.dekudeals.com/hottest",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.dekudeals.com/upcoming-releases",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.dekudeals.com/top-rated",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.dekudeals.com/switch-2-physical-games",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://firstpressgames.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://premiumeditiongames.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://limitedrungames.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.fangamer.com/collections/physical-games",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.iam8bit.com/collections/games",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://store.nicalis.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.vgnysoft.com/shop",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://store.serenityforge.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.pm-studios.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.lostincult.co.uk/editions",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.redartgames.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://1printgames.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "inaccessible",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://gamefairy.io/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "inaccessible",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.pixnlove.com/98-video-games",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://iningames.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://direct.silverliningint.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://en.tesuragames.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "inaccessible",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://selecta-play.com/en/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://www.eastasiasoft.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    },
+    {
+      "url": "https://perpgames.com/",
+      "checkedAt": "2026-12-02T22:31:39Z",
+      "status": "retrieved",
+      "scope": "Directory/lead page only; individual editions not comprehensively verified",
+      "freshness": "Cached source possible; do not treat as live stock verification"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://videogamesplus.ca/products/sea-of-stars-sunset-edition-nintendo-switch-2-pre-order",
+      "retrievalAge": "yesterday",
+      "finding": "Physical game; soundtrack download code; April 2 2027 listed; CAD 64.99; preorder button. Media completeness and separate English text/audio remain Verify."
+    },
+    {
+      "url": "https://videogamesplus.ca/products/sea-of-stars-sunset-edition-iam8bit-retail-edition-playstation-5-pre-order",
+      "retrievalAge": "last week",
+      "finding": "Physical game including DLC; soundtrack download code; April 2 2027 listed; CAD 54.99. Stock/price freshness limited by cached source."
+    }
+  ],
+  "leadsNotPublished": [
+    {
+      "url": "https://superraregames.com/products/sw2-04-little-rocket-lab",
+      "finding": "Switch 2 cartridge edition; English listed without text/audio separation. Sale date November 26 2026; shipping February (year unspecified). GBP 46.20 and 68% stock shown. Cover asset and exact media completeness not verified; not added."
+    },
+    {
+      "url": "https://www.play-asia.com/en/human-fall-flat-nintendo-switch-2-edition-multi-language/13/70j1g1",
+      "finding": "Japan standard Switch 2 Game Cart; English subtitles listed, audio unknown. Expected ship December 3 2026; USD 33.99. Not added pending authentic cover and publisher cross-check."
+    },
+    {
+      "url": "https://www.iam8bit.com/products/sea-of-stars-sunset-edition-iam8bit-nintendo-switch-2-collectors-edition",
+      "finding": "Collector edition USD 129.99, Q2 2027 shipping, closes January 11 (year/timezone not explicit). Not added pending deadline and media verification."
+    }
+  ],
+  "outstanding": [
+    "Complete edition-by-edition coverage of North America, Europe and Japan, including official platform corroboration.",
+    "Refresh script can drop retailer listings removed from collections; preservation of historical sold-out entries needs a separate tested fix.",
+    "No claim that all 430 entries were independently verified."
+  ]
+}
