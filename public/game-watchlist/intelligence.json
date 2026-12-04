@@ -11,11 +11,11 @@
   },
   "counts": {
     "curatedEntries": 298,
-    "physicalListings": 427,
-    "titlesNotCurated": 404,
+    "physicalListings": 426,
+    "titlesNotCurated": 403,
     "newlySeenListings": 3,
     "fullMediaClaims": 1,
-    "formatUnverified": 407
+    "formatUnverified": 406
   },
   "curated": [
     {
@@ -4641,28 +4641,6 @@
       "discoveryStatus": "research-candidate"
     },
     {
-      "id": "ps-edge-of-memories-playstation-5-pre-order",
-      "title": "Edge of Memories",
-      "platform": "PS5",
-      "platformKey": "ps",
-      "edition": "Standard",
-      "region": "North America",
-      "language": "Verify",
-      "release": "DECEMBER 3, 2026",
-      "media": "Physical media · verify",
-      "mediaStatus": "format-unverified",
-      "availability": "Released / listing recheck",
-      "seller": "Video Games Plus",
-      "url": "https://videogamesplus.ca/products/edge-of-memories-playstation-5-pre-order",
-      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/71KvMbGup1L._SL1500.jpg?v=1791781011&width=560&format=jpg",
-      "checkedAt": "2026-12-04",
-      "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
-      "newSinceBaseline": false,
-      "inCuratedCatalog": false,
-      "discoveryStatus": "research-candidate"
-    },
-    {
       "id": "ps-elypse-playstation-5-pre-order",
       "title": "Elypse",
       "platform": "PS5",
@@ -6917,7 +6895,7 @@
       "release": "DECEMBER 10, 2026",
       "media": "Physical media · verify",
       "mediaStatus": "format-unverified",
-      "availability": "Preorder open",
+      "availability": "Sold out / restock watch",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/product-name-stage-tour-game-kramer®-wireless-guitar-controller-bundle-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5GAMEBUNDLEHERO-USA.png?v=1787749761&width=560&format=jpg",
