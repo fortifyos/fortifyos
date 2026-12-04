@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="curriculum-version" content="4.0-prerequisite-pathway">
+  <title>Fire Alarm Academy · Offline Curriculum Reader</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101820;--panel:#192633;--line:#354756;--text:#e7eef5;--muted:#a8bdce;--accent:#82cef6;--green:#94e3ae;--warn:#f2c577;--violet:#c3a6ff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+    main{max-width:980px;margin:auto;padding:24px 16px 64px}a{color:var(--accent)}h1{font-size:clamp(30px,6vw,48px);line-height:1.1;margin:.25em 0}h2{line-height:1.25}h3{color:var(--accent)}
+    .eyebrow{font-size:.8rem;letter-spacing:.12em;color:var(--accent);font-weight:750}.muted,small{color:var(--muted)}
+    .panel,article{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0}
+    .edition{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.edition>div{background:#101820;border:1px solid var(--line);border-radius:9px;padding:12px}
+    nav{position:sticky;top:0;background:rgba(16,24,32,.96);border-bottom:1px solid var(--line);padding:10px 0;z-index:2}nav a{display:inline-block;margin:4px 10px 4px 0}
+    ol.path{columns:2;column-gap:32px;padding-left:26px}ol.path li{break-inside:avoid;margin:8px 0}.stage{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--accent);font-size:.8rem}
+    .prereq{color:var(--warn)}.model{border-left:3px solid var(--violet);padding-left:12px;color:#d8cef8}.level2{border-color:var(--violet)}
+    footer{margin-top:30px;color:var(--muted)}@media(max-width:620px){ol.path{columns:1}.panel,article{padding:14px}}
+    @media print{nav{position:static}.panel,article{break-inside:avoid;background:#fff;color:#111}body{background:#fff;color:#111}.muted,small,footer{color:#444}}
+  </style>
+</head>
+<body data-curriculum-version="4.0-prerequisite-pathway">
+<main>
+  <header>
+    <div class="eyebrow">FIRE ALARM ACADEMY 04 · OFFLINE READER</div>
+    <h1>Zero knowledge to NICET Level I</h1>
+    <p class="muted">A 23-lesson prerequisite path, followed by a clearly separate Level II bridge.</p>
+    <p><a href="index.html">Return to the interactive academy</a> · <a href="index.html#read-only">Browse all 205 offline practice questions</a></p>
+  </header>
+
+  <section class="panel" aria-labelledby="edition-heading">
+    <h2 id="edition-heading">Edition control for the February 15, 2027 exam</h2>
+    <div class="edition">
+      <div><strong>NICET Level I exam basis</strong><br>NFPA 72 (2022), NFPA 70 (2020), and Ugly's Electrical References (2020), verified December 3, 2026.</div>
+      <div><strong>Later NICET update</strong><br>NICET lists April 26, 2027 for updated FAS exams based on NFPA 72 (2025).</div>
+      <div><strong>Field work</strong><br>The AHJ-adopted edition and amendments, approved documents, equipment listing, and manufacturer instructions control.</div>
+      <div><strong>Latest publication</strong><br>NFPA 72's current published edition is 2025; “latest” and “exam basis” are not the same thing.</div>
+    </div>
+    <p><small><a href="https://www.nicet.org/exams/references/">Official NICET reference list</a> · <a href="https://www.nicet.org/certification-programs/electrical-and-mechanical-systems/fire-alarm-systems/">Official Fire Alarm Systems program page</a></small></p>
+  </section>
+
+  <nav aria-label="Reader navigation">
+    <a href="#path">Path</a><a href="#electrical">Electrical</a><a href="#foundations">Fire alarm</a><a href="#diagnosis">Diagnosis</a><a href="#field">Field practice</a><a href="#exam-path">Exam path</a>
+  </nav>
+
+  <section id="path" class="panel">
+    <h2>Prerequisite order</h2>
+    <ol class="path">
+      <li><a href="#electric">Voltage, current and resistance</a></li>
+      <li><a href="#ohms-law">Ohm's Law, power and units</a></li>
+      <li><a href="#series-parallel">Series and parallel circuits</a></li>
+      <li><a href="#meters-safety">Meters and electrical safety</a></li>
+      <li><a href="#fire-science">Fire behavior and detection</a></li>
+      <li><a href="#devices">Components and functions</a></li>
+      <li><a href="#conventional">Conventional systems</a></li>
+      <li><a href="#addressable">Addressable systems</a></li>
+      <li><a href="#circuits">IDC, NAC and SLC</a></li>
+      <li><a href="#supervision">EOL supervision and pathways</a></li>
+      <li><a href="#signals">Alarm, supervisory and trouble</a></li>
+      <li><a href="#faults">Opens, shorts, grounds and resistance</a></li>
+      <li><a href="#modules-relays">Relays and modules</a></li>
+      <li><a href="#power">Power and batteries</a></li>
+      <li><a href="#voltage-drop">Wire and voltage drop</a></li>
+      <li><a href="#communications">Communications and monitoring</a></li>
+      <li><a href="#code">Code navigation</a></li>
+      <li><a href="#installation">Installation</a></li>
+      <li><a href="#maintenance">Inspection, testing and maintenance</a></li>
+      <li><a href="#drawings">Plans, risers and sequence</a></li>
+      <li><a href="#submittals">Submittals and layout</a></li>
+      <li><a href="#field-troubleshooting">Integrated troubleshooting</a></li>
+      <li><a href="#exam">Level I simulations</a></li>
+      <li><a href="#level-ii">Level II next</a></li>
+    </ol>
+    <p><small>The interactive academy recommends this order and lets you revisit any lesson. A passing knowledge check requires at least 90% correct and a written explanation for each answer.</small></p>
+  </section>
+
+  <section id="electrical">
+    <h2><span class="stage">Electrical foundations · 01–04</span></h2>
+
+    <article id="electric">
+      <h2>01 · Voltage, current, resistance and the complete circuit</h2>
+      <p class="prereq">Prerequisite: none. No electrical knowledge is assumed.</p>
+      <p>Voltage is potential difference between two points. Current is charge flow and requires a complete conductive path. Resistance opposes current. Trace every simple circuit from the source, through the load, and back to the source. An open interrupts that path; a short creates an unintended low-resistance path.</p>
+      <p class="model"><strong>Model boundary:</strong> ideal low-voltage DC sources and resistive loads. Fire alarm electronics have supervised thresholds, polarity rules and manufacturer limits.</p>
+    </article>
+
+    <article id="ohms-law">
+      <h2>02 · Ohm's Law, power and unit conversions</h2>
+      <p class="prereq">Prerequisite: lesson 01.</p>
+      <p>Use V = I × R, I = V ÷ R, R = V ÷ I, and P = V × I. Write every known value with its unit, convert mA to A and kΩ to Ω before calculating, then test the answer for reasonableness. At fixed voltage, increasing resistance lowers current.</p>
+      <p class="model"><strong>Model boundary:</strong> steady DC and ideal resistive loads; electronic appliances are not perfect fixed resistors.</p>
+    </article>
+
+    <article id="series-parallel">
+      <h2>03 · Series and parallel circuits</h2>
+      <p class="prereq">Prerequisite: lesson 02.</p>
+      <p>Series components share one current path; current is the same, resistance adds, and voltage divides. Parallel branches share the same voltage; branch currents add, and equivalent resistance is lower than the smallest branch. Two matched 12 V, 7 Ah batteries in series form a nominal 24 V, 7 Ah bank.</p>
+      <p class="model"><strong>Model boundary:</strong> ideal matched components. Use only connections permitted by listed equipment.</p>
+    </article>
+
+    <article id="meters-safety">
+      <h2>04 · Multimeter operation and electrical safety</h2>
+      <p class="prereq">Prerequisite: lesson 03.</p>
+      <p>Inspect the meter, leads and fuses; select the function, range and jack; and follow the work procedure. Measure voltage in parallel. Measure current in series and never place a current input across a source. De-energize, isolate and verify before resistance or continuity measurements. Stop when a task exceeds your training or authorization.</p>
+      <p class="model"><strong>Safety boundary:</strong> the examples assume authorized low-voltage work; energized work requires qualifications, PPE and the employer's electrical safety program.</p>
+    </article>
+  </section>
+
+  <section id="foundations">
+    <h2><span class="stage">Fire alarm foundations · 05–10</span></h2>
+
+    <article id="fire-science">
+      <h2>05 · Fire behavior and detection principles</h2>
+      <p class="prereq">Prerequisite: lesson 04.</p>
+      <p>Fires can produce smoke aerosols, heat, flame radiation and gases at different rates. Photoelectric spot detectors commonly sense scattered light; beam detectors commonly monitor obscuration; heat detectors respond to thermal conditions. Select technology using the hazard, environment, airflow, approved design and listed instructions.</p>
+      <p class="model"><strong>Model boundary:</strong> detector response is conceptual; real response depends on fire signature, environment, listing and placement.</p>
+    </article>
+
+    <article id="devices">
+      <h2>06 · Fire alarm components and functions</h2>
+      <p class="prereq">Prerequisite: lesson 05.</p>
+      <p>The control unit evaluates initiating inputs, runs programmed logic, controls outputs, supervises pathways and power, and displays status. Initiating devices include detectors, manual boxes, waterflow and supervisory switches. Notification appliances communicate to occupants. Power supplies, annunciators, isolators, modules and relays support the system.</p>
+    </article>
+
+    <article id="conventional">
+      <h2>07 · Conventional fire alarm systems</h2>
+      <p class="prereq">Prerequisite: lesson 06.</p>
+      <p>A conventional IDC groups devices into a zone. In a common normally open training model, the panel sees the specified EOL resistance through the field path in normal condition; a device operation changes the value into an alarm range, while an open commonly produces trouble. Put the listed EOL where the drawing and instructions require—normally at the electrically last field point.</p>
+      <p class="model"><strong>Model boundary:</strong> panel thresholds and short/alarm behavior vary by listed equipment.</p>
+    </article>
+
+    <article id="addressable">
+      <h2>08 · Addressable fire alarm systems</h2>
+      <p class="prereq">Prerequisite: lesson 07.</p>
+      <p>An SLC communicates with individually identified devices and modules. Addresses, programmed labels and physical locations must agree. Monitor modules bring external contacts into the system; control modules command listed outputs; isolators can limit certain fault effects. Protocol, topology, device limits and branches are manufacturer-specific.</p>
+    </article>
+
+    <article id="circuits">
+      <h2>09 · IDC, NAC and SLC circuits</h2>
+      <p class="prereq">Prerequisite: lesson 08.</p>
+      <p>An IDC carries conventional initiating inputs. A NAC supplies and supervises notification appliances. An SLC communicates with addressable points. Do not infer EOL value, polarity, topology, allowable branches, or fault behavior from the acronym alone—use approved drawings and listed instructions.</p>
+    </article>
+
+    <article id="supervision">
+      <h2>10 · EOL resistors, supervision and pathway classes</h2>
+      <p class="prereq">Prerequisite: lesson 09.</p>
+      <p>Supervision continuously evaluates integrity or off-normal conditions. The normal electrical state proves the intended field path within the listed design. Class designations describe required performance under specified faults; they do not name a cable type or guarantee identical response to every open, short and ground.</p>
+      <p class="model"><strong>Model boundary:</strong> discrete normal/alarm/open/short resistance ranges are a learning aid; real systems use listed thresholds and multiple supervision methods.</p>
+    </article>
+  </section>
+
+  <section id="diagnosis">
+    <h2><span class="stage">Operation and diagnosis · 11–16</span></h2>
+
+    <article id="signals">
+      <h2>11 · Alarm, supervisory and trouble conditions</h2>
+      <p class="prereq">Prerequisite: lesson 10.</p>
+      <p>Alarm indicates a configured fire alarm condition. Supervisory indicates an off-normal monitored fire protection condition, such as a control valve leaving normal position. Trouble indicates a system fault, such as loss of primary power or an open supervised path. Record and investigate before reset; silence is not restoration.</p>
+    </article>
+
+    <article id="faults">
+      <h2>12 · Opens, shorts, grounds and high resistance</h2>
+      <p class="prereq">Prerequisite: lesson 11.</p>
+      <p>Start with the exact panel message, event history, drawings and recent work. An open interrupts the intended path; a short creates a low-resistance path; a ground fault creates an unintended path to ground; corrosion can add resistance. Coordinate authorized testing, divide the circuit, compare readings with the expected model, repair the cause, retest and restore.</p>
+    </article>
+
+    <article id="modules-relays">
+      <h2>13 · Relays, monitor modules and control modules</h2>
+      <p class="prereq">Prerequisite: lesson 12.</p>
+      <p>Common, normally open and normally closed normally describe a relay's de-energized state. Monitor modules supervise external inputs; control modules operate listed outputs. Check source, polarity, EOL, contact rating, supervision and sequence. Verify both the initiating event and every required interface response.</p>
+      <p class="model"><strong>Model boundary:</strong> a dry Form C relay is only a concept model; module behavior and limits are equipment-specific.</p>
+    </article>
+
+    <article id="power">
+      <h2>14 · Power supplies and battery calculations</h2>
+      <p class="prereq">Prerequisite: lesson 13.</p>
+      <p>Base ampere-hour capacity equals standby current × standby hours plus alarm current × alarm hours. Convert minutes to hours, apply the factor required by the governing design basis, and choose an approved battery size. Check charger, cabinet, temperature and listed capacity limits. Loss of primary power remains trouble even when batteries support the load.</p>
+      <p class="model"><strong>Model boundary:</strong> example durations and adjustment factors are stated training assumptions, not universal requirements.</p>
+    </article>
+
+    <article id="voltage-drop">
+      <h2>15 · Wire selection and voltage-drop calculations</h2>
+      <p class="prereq">Prerequisite: lesson 14.</p>
+      <p>For one end load, Vdrop = I × total loop resistance and Vload = Vsupply − Vdrop. Both outgoing and return conductors contribute. For distributed loads, calculate each segment with the current flowing through that segment, then compare every load's worst-case voltage with listed limits.</p>
+      <p class="model"><strong>Model boundary:</strong> the single-load formula is not a substitute for segment calculations on distributed circuits.</p>
+    </article>
+
+    <article id="communications">
+      <h2>16 · Annunciation, supervising stations and emergency communications</h2>
+      <p class="prereq">Prerequisite: lesson 15.</p>
+      <p>Follow the signal from the point to local annunciation, occupant notification, required interfaces and the supervising station. Coordinate tests before transmission and confirm receipt and restoration. IP, cellular, radio and legacy telephone methods have different supervision and service requirements. Voice systems add message priority, intelligibility and survivability concerns.</p>
+    </article>
+  </section>
+
+  <section id="field">
+    <h2><span class="stage">Code and field practice · 17–22</span></h2>
+
+    <article id="code">
+      <h2>17 · NFPA 72 and NEC navigation</h2>
+      <p class="prereq">Prerequisite: lesson 16.</p>
+      <p>Choose the controlling document and edition, read scope and definitions, follow cross-references, and read exceptions and tables in context. Useful NFPA 72 starting points include Ch. 7 documentation, 10 fundamentals, 12 pathways, 14 inspection/testing, 17 initiating devices, 18 notification, 21 interfaces, 23 protected premises, 24 emergency communications and 26 supervising stations. NEC starting points include Articles 110, 300 and 760.</p>
+    </article>
+
+    <article id="installation">
+      <h2>18 · Placement, wiring and listed installation requirements</h2>
+      <p class="prereq">Prerequisite: lesson 17.</p>
+      <p>Review approved plans, specifications, sequence, product data and site conditions before work. Use permitted pathways, support and separate conductors, protect penetrations with an approved firestop system, follow environmental and placement criteria, and match terminals, labels, addresses and EOL locations. Inspect, test and document completion.</p>
+      <p class="model"><strong>Rule boundary:</strong> no placement distance or wiring rule is universal; application, adopted code, listing and approved design all matter.</p>
+    </article>
+
+    <article id="maintenance">
+      <h2>19 · Inspection, testing, maintenance and restoration</h2>
+      <p class="prereq">Prerequisite: lesson 18.</p>
+      <p>Inspection is primarily visual, testing demonstrates operation, and maintenance keeps or restores service. Plan notifications and impairments; use the listed test method and correct instrument; verify the input, display, outputs, interfaces and transmission in scope; remove bypasses; restore the system; confirm monitoring; document results and unresolved deficiencies.</p>
+    </article>
+
+    <article id="drawings">
+      <h2>20 · Floor plans, risers and sequence matrices</h2>
+      <p class="prereq">Prerequisite: lesson 19.</p>
+      <p>Use the project's legend, scale, room names, ceiling information, device tags and circuit identifiers. A riser summarizes connections but is not necessarily a literal cable route. The sequence matrix defines cause and effect. Cross-check plans, risers, schedules, calculations and programming, then keep record drawings aligned with approved installed conditions.</p>
+    </article>
+
+    <article id="submittals">
+      <h2>21 · Submittals, schedules, calculations and system layout</h2>
+      <p class="prereq">Prerequisite: lesson 20.</p>
+      <p>A coordinated package can include plans, risers, device and circuit schedules, product data, calculations, sequence and forms. Models, addresses, circuits, appliance settings, locations and interface tags should agree. Show power-supply, battery and voltage-drop assumptions clearly. Shop drawings show proposed work; record documents show approved installed conditions.</p>
+    </article>
+
+    <article id="field-troubleshooting">
+      <h2>22 · Integrated field troubleshooting scenarios</h2>
+      <p class="prereq">Prerequisite: lesson 21.</p>
+      <p>Define the symptom without assuming the cause. Record exact messages and time patterns, inspect event history and recent work, use documents to define the affected scope, coordinate the impairment, form a hypothesis, divide the path and change one variable at a time. Repair the cause, reproduce the original condition when safe, retest affected functions and close the record.</p>
+    </article>
+  </section>
+
+  <section id="exam-path">
+    <h2><span class="stage">Exam path · 23–24</span></h2>
+
+    <article id="exam">
+      <h2>23 · NICET Level I simulations and readiness</h2>
+      <p class="prereq">Prerequisite: lesson 22.</p>
+      <p>The current Level I exam is 85 questions in 110 minutes. The published outline weights installation at 44–54%, maintenance at 40–50%, and submittal preparation/system layout at 1–11%. The academy simulation uses 42/38/5. Identify the request and qualifiers, choose knowledge or lookup, check units, and explain every missed answer.</p>
+      <p>A suggested study target is at least 85% on fresh practice with no major weak area. The academy’s forms draw from the same 121 Level I items, so supplement repeats with unseen questions to gauge how well you can apply the concepts.</p>
+    </article>
+
+    <article id="level-ii" class="level2">
+      <h2>24 · NICET Level II: the next certification stage</h2>
+      <p class="prereq">Prerequisite: complete the Level I path and exam preparation first.</p>
+      <p>Level II expands toward routine work under limited supervision, including commissioning, coordination, troubleshooting, drawings, layout and power calculations. The current exam is 110 questions in 155 minutes, and the current outline covers installation, maintenance, submittals/layout, and management/supervision.</p>
+      <p>NICET currently documents at least two years of fire alarm systems experience for Level II. Its exam basis will change after the user's Level I date, so recheck the official outline and reference list before purchasing Level II books or scheduling.</p>
+    </article>
+  </section>
+
+  <footer>
+    <p>Independent training material, not affiliated with or endorsed by NICET or NFPA. Simplified models do not replace adopted codes, approved plans, listings, manufacturer instructions, site procedures, qualified supervision or AHJ direction.</p>
+    <p>Curriculum version 4.0 · edition status verified December 3, 2026.</p>
+  </footer>
+</main>
+</body>
+</html>
