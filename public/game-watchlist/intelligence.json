@@ -11,11 +11,11 @@
   },
   "counts": {
     "curatedEntries": 298,
-    "physicalListings": 431,
-    "titlesNotCurated": 407,
-    "newlySeenListings": 1,
+    "physicalListings": 432,
+    "titlesNotCurated": 408,
+    "newlySeenListings": 2,
     "fullMediaClaims": 1,
-    "formatUnverified": 411
+    "formatUnverified": 412
   },
   "curated": [
     {
@@ -11723,6 +11723,28 @@
       "newSinceBaseline": false,
       "inCuratedCatalog": true,
       "discoveryStatus": "cataloged"
+    },
+    {
+      "id": "s2-human-fall-flat-japan-standard-playasia",
+      "title": "Human: Fall Flat Nintendo Switch 2 Edition [Japan]",
+      "platform": "Switch 2",
+      "platformKey": "s2",
+      "edition": "Standard",
+      "region": "Japan import",
+      "language": "English subtitles listed; audio Verify",
+      "release": "December 3, 2026",
+      "media": "Standard game cartridge (publisher); completeness Verify",
+      "mediaStatus": "format-unverified",
+      "availability": "Released / listing recheck",
+      "seller": "Play-Asia",
+      "url": "https://www.play-asia.com/en/human-fall-flat-nintendo-switch-2-edition-multi-language/13/70j1g1",
+      "cover": "https://teyon.jp/i/677a34a061f1adaaf5b42cfc6a243e1b3a651b1f-3100x4900.webp",
+      "checkedAt": "2026-12-03",
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "newSinceBaseline": true,
+      "inCuratedCatalog": false,
+      "discoveryStatus": "research-candidate"
     },
     {
       "id": "s2-hyrule-warriors-age-of-calamity-definitive-edition-nintendo-switch-2-pre-order",

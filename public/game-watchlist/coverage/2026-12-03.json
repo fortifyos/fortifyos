@@ -1,0 +1,286 @@
+{
+  "checkedAt": "2026-12-03T23:59:42Z",
+  "scope": "Directory retrieval plus targeted edition verification; not exhaustive regional coverage.",
+  "checks": [
+    {
+      "url": "https://videogamesplus.ca/products/mewgenics-nintendo-switch-2-pre-order",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://store.nicalis.com/products/repplus",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://store.nicalis.com/products/ikaruga",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.fangamer.com/search?q=1000xRESIST",
+      "status": "inaccessible",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://videogamesplus.ca/products/blue-prince-nintendo-switch-2-pre-order",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.strictlylimitedgames.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.fangamer.com/search?q=Nine+Sols",
+      "status": "inaccessible",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://superraregames.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://videogamesplus.ca/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://pnpgamesonline.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.play-asia.com/en/games/nintendo_switch/pre-orders/712f5",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.play-asia.com/en/games/nintendo_switch_2/switch_2_game_carts/pre-orders/7139z",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.play-asia.com/en/games/playstation_5/pre-orders/712nv",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://videogamesnewyork.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.doesitplay.org/list",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.reddit.com/r/LimitedPrintGames/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.dekudeals.com/hottest",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.dekudeals.com/upcoming-releases",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.dekudeals.com/top-rated",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.dekudeals.com/switch-2-physical-games",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://firstpressgames.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://premiumeditiongames.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://limitedrungames.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.fangamer.com/collections/physical-games",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.iam8bit.com/collections/games",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://store.nicalis.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.vgnysoft.com/shop",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://store.serenityforge.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.pm-studios.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.lostincult.co.uk/editions",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.redartgames.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://1printgames.com/",
+      "status": "inaccessible",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://gamefairy.io/",
+      "status": "inaccessible",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.pixnlove.com/98-video-games",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://iningames.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://direct.silverliningint.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://en.tesuragames.com/",
+      "status": "inaccessible",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://selecta-play.com/en/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://www.eastasiasoft.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    },
+    {
+      "url": "https://perpgames.com/",
+      "status": "retrieved",
+      "scope": "Directory/lead only; no whole-store stock verification",
+      "freshness": "Cached pages; individual freshness varies from today to three weeks old"
+    }
+  ],
+  "addition": {
+    "id": "s2-human-fall-flat-japan-standard-playasia",
+    "evidence": [
+      "https://teyon.jp/news/hff-jp-switch2-edition_release-date/",
+      "https://www.play-asia.com/en/human-fall-flat-nintendo-switch-2-edition-multi-language/13/70j1g1"
+    ],
+    "verifiedFields": [
+      "Japan standard edition",
+      "Nintendo Switch 2",
+      "ordinary game card",
+      "December 3 2026 physical release",
+      "English subtitles",
+      "publisher cover"
+    ],
+    "unknown": [
+      "English audio",
+      "full-media completeness",
+      "current ready-to-ship stock",
+      "closing deadline/timezone"
+    ],
+    "retailerObservation": "USD 33.99; pending stock arrival; yesterday's crawl"
+  },
+  "otherChecks": [
+    {
+      "url": "https://limitedrungames.com/collections/last-chance",
+      "status": "retrieved",
+      "result": "No new exact deadline established"
+    },
+    {
+      "url": "https://superraregames.com/products/sw2-04-little-rocket-lab",
+      "status": "retrieved",
+      "result": "No new independently verified stock change established; February shipping year and split language fields unresolved"
+    }
+  ],
+  "validation": "Preserved all 431 existing entries byte-for-byte as objects; unique IDs; 432 feed and intelligence records; regenerated intelligence using repository builder.",
+  "limitations": [
+    "No comprehensive product-by-product stock check across regions.",
+    "Imported research entries remain research; unknown language/media not inferred.",
+    "No purchase or reservation performed."
+  ]
+}

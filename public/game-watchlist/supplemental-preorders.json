@@ -239,14 +239,49 @@
       "seller": "Best Buy",
       "url": "https://www.bestbuy.com/product/grand-theft-auto-vi-code-in-box-playstation-5/JXHY5RW2JZ",
       "cover": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/41cb1f6c-f7bc-4f13-959c-4fc448af183a.png"
+    },
+    {
+      "id": "s2-human-fall-flat-japan-standard-playasia",
+      "platformKey": "s2",
+      "platform": "Nintendo Switch 2",
+      "title": "Human: Fall Flat Nintendo Switch 2 Edition [Japan]",
+      "edition": "Standard",
+      "region": "Japan import",
+      "language": "English subtitles listed; audio Verify",
+      "englishText": "Confirmed subtitles (retailer)",
+      "englishAudio": "Verify",
+      "media": "Standard game cartridge (publisher); completeness Verify",
+      "release": "December 3, 2026",
+      "availability": "Released / listing recheck",
+      "stockStatus": "Pending stock arrival",
+      "seller": "Play-Asia",
+      "url": "https://www.play-asia.com/en/human-fall-flat-nintendo-switch-2-edition-multi-language/13/70j1g1",
+      "cover": "https://teyon.jp/i/677a34a061f1adaaf5b42cfc6a243e1b3a651b1f-3100x4900.webp",
+      "coverSource": "https://teyon.jp/news/hff-jp-switch2-edition_release-date/",
+      "price": 33.99,
+      "currency": "USD",
+      "verified": "2026-12-03",
+      "checkedAt": "2026-12-03T23:59:42Z",
+      "sourceFreshness": "Retailer and publisher pages retrieved from yesterday's crawl; stock and price need checkout recheck.",
+      "evidence": [
+        "https://teyon.jp/news/hff-jp-switch2-edition_release-date/",
+        "https://www.play-asia.com/en/human-fall-flat-nintendo-switch-2-edition-multi-language/13/70j1g1"
+      ],
+      "notes": "Publisher confirms ordinary game card, not Game-Key Card; no independent complete-on-media test. Publisher says online play with overseas editions and other systems is unsupported. Retailer awaiting stock, not confirmed ready to ship. No closing deadline or time zone published."
     }
   ],
   "alternatives": {
     "s2-hollow-knight-nintendo-switch-2-edition-nintendo-switch-2-pre-order": [
-      { "seller": "Play-Asia", "url": "https://www.play-asia.com/en/hollow-knight-nintendo-switch-2-edition/13/70jfhv" }
+      {
+        "seller": "Play-Asia",
+        "url": "https://www.play-asia.com/en/hollow-knight-nintendo-switch-2-edition/13/70jfhv"
+      }
     ],
     "s2-hollow-knight-silksong-nintendo-switch-2-edition-nintendo-switch-2-pre-order": [
-      { "seller": "Play-Asia", "url": "https://www.play-asia.com/en/hollow-knight-silksong-nintendo-switch-2-edition/13/70jzld" }
+      {
+        "seller": "Play-Asia",
+        "url": "https://www.play-asia.com/en/hollow-knight-silksong-nintendo-switch-2-edition/13/70jzld"
+      }
     ]
   }
 }
