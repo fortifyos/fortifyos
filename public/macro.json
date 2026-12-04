@@ -21,12 +21,12 @@
     "change": null
   },
   "silver": {
-    "value": 44.73,
-    "change": 1.126
+    "value": 45.5,
+    "change": -0.928
   },
   "gold": {
-    "value": 3714.7,
-    "change": 0.957
+    "value": 3738.8,
+    "change": -0.851
   },
   "yieldCurve": null,
   "source": {
@@ -38,24 +38,24 @@
     "gold": "FRED API: GOLDAMGBD228NLBM"
   },
   "btc": {
-    "value": 52227,
-    "change": -12.002
+    "value": 51974,
+    "change": -2.177
   },
   "eth": {
-    "value": 1593.97,
-    "change": -4.137
+    "value": 1581.68,
+    "change": 0.719
   },
   "oil": {
-    "value": 83.68,
-    "change": -3.805
+    "value": 82.29,
+    "change": -2.454
   },
   "spy": {
     "value": 739.18,
     "change": 0.018
   },
   "vix": {
-    "value": 18.46,
-    "change": 0.435
+    "value": 19.94,
+    "change": 8.017
   },
   "sp500": {
     "value": 7405.98,
@@ -75,28 +75,28 @@
     "value": "—"
   },
   "sol": {
-    "value": 68.45,
-    "change": -3.879
+    "value": 65.58,
+    "change": -1.42
   },
   "xrp": {
-    "value": 0.85493,
-    "change": -8.108
+    "value": 0.82532,
+    "change": -6.383
   },
   "doge": {
-    "value": 0.05633,
-    "change": -2.87
+    "value": 0.05617,
+    "change": 1.317
   },
   "ada": {
-    "value": 0.14074,
-    "change": -3.301
+    "value": 0.13981,
+    "change": 0.052
   },
   "avax": {
-    "value": 6.2,
-    "change": -3.732
+    "value": 6.11,
+    "change": -0.746
   },
   "link": {
-    "value": 8.59,
-    "change": -3.42
+    "value": 8.53,
+    "change": -0.678
   },
   "tickers": {
     "AAPL": {
@@ -240,8 +240,8 @@
       "asOf": "2026-12-04"
     },
     "SOL": {
-      "value": 68.37,
-      "change": -0.604,
+      "value": 65.39,
+      "change": -4.949,
       "asOf": "2026-12-04"
     },
     "XRP": {
@@ -251,16 +251,16 @@
     },
     "DOGE": {
       "value": 0.06,
-      "change": -0.381,
+      "change": -0.73,
       "asOf": "2026-12-04"
     }
   },
   "dxy": {
-    "value": 105.05,
-    "change": 0.201
+    "value": 104.85,
+    "change": -0.177
   },
   "tnx": {
-    "value": 5.08,
-    "change": 0
+    "value": 5.04,
+    "change": -0.788
   }
 }
