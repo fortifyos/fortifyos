@@ -1,7 +1,7 @@
 {
-  "session": "mid_session",
-  "sessionLabel": "Mid-Session (14:00 ET)",
-  "timestamp": "2026-12-05T18:46:19.619644-05:00",
+  "session": "evening_wrap",
+  "sessionLabel": "Evening Wrap (21:00 ET)",
+  "timestamp": "2026-12-06T00:36:49.307196-05:00",
   "regimeMode": "mixed",
   "regimeDescription": "Mixed — no clear dominant macro regime; signals are contradictory or low-conviction",
   "confidence": 0.3,
@@ -12,14 +12,14 @@
     "volatilityStress": 1,
     "dollarPressure": 0,
     "breadthQuality": -2,
-    "cryptoRiskAppetite": -2
+    "cryptoRiskAppetite": -1
   },
   "priorRegimeMode": "mixed",
   "regimeChanged": false,
   "dominantDrivers": [
     "Breadth Quality strongly suppressed (score: -2)",
-    "Crypto Risk Appetite strongly suppressed (score: -2)",
-    "Volatility Stress moderately elevated (score: +1)"
+    "Volatility Stress moderately elevated (score: +1)",
+    "Crypto Risk Appetite moderately suppressed (score: -1)"
   ],
   "supportingEvidence": [
     "Breadth divergence — SPX/BTC divergence or narrow leadership visible"

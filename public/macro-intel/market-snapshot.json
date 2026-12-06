@@ -1,6 +1,6 @@
 {
-  "session": "mid_session",
-  "timestamp": "2026-12-05T18:46:19.619077-05:00",
+  "session": "evening_wrap",
+  "timestamp": "2026-12-06T00:36:49.306656-05:00",
   "assets": [
     {
       "key": "spx",
@@ -16,11 +16,11 @@
     {
       "key": "btc",
       "label": "Bitcoin",
-      "value": 42830.0,
-      "changeSinceLast": 129.0,
-      "pctSinceLast": 0.3021,
-      "changeVsClose": -2841.692721,
-      "pctVsClose": -6.222,
+      "value": 43970.0,
+      "changeSinceLast": 1140.0,
+      "pctSinceLast": 2.6617,
+      "changeVsClose": -910.169844,
+      "pctVsClose": -2.028,
       "impactTag": "strongly_bearish",
       "meta": {}
     },
@@ -41,8 +41,8 @@
       "value": 3783.3,
       "changeSinceLast": 0.0,
       "pctSinceLast": 0.0,
-      "changeVsClose": 12.40624,
-      "pctVsClose": 0.329,
+      "changeVsClose": 0.0,
+      "pctVsClose": 0.0,
       "impactTag": "neutral",
       "meta": {}
     },
@@ -52,9 +52,9 @@
       "value": 83.15,
       "changeSinceLast": 0.0,
       "pctSinceLast": 0.0,
-      "changeVsClose": -1.209718,
-      "pctVsClose": -1.434,
-      "impactTag": "bearish",
+      "changeVsClose": 0.0,
+      "pctVsClose": 0.0,
+      "impactTag": "neutral",
       "meta": {}
     },
     {
@@ -63,8 +63,8 @@
       "value": 104.94,
       "changeSinceLast": 0.0,
       "pctSinceLast": 0.0,
-      "changeVsClose": -0.094531,
-      "pctVsClose": -0.09,
+      "changeVsClose": 0.045105,
+      "pctVsClose": 0.043,
       "impactTag": "neutral",
       "meta": {}
     },
