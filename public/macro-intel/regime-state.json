@@ -1,35 +1,36 @@
 {
-  "session": "evening_wrap",
-  "sessionLabel": "Evening Wrap (21:00 ET)",
-  "timestamp": "2026-12-06T00:36:49.307196-05:00",
-  "regimeMode": "mixed",
-  "regimeDescription": "Mixed — no clear dominant macro regime; signals are contradictory or low-conviction",
-  "confidence": 0.3,
+  "session": "pre_market",
+  "sessionLabel": "Pre-Market (08:00 ET)",
+  "timestamp": "2026-12-06T10:08:52.019609-05:00",
+  "regimeMode": "crypto_speculation",
+  "regimeDescription": "Crypto speculation — digital assets leading and diverging from traditional risk",
+  "confidence": 0.23,
   "scores": {
     "liquidity": 0,
     "inflationPressure": 0,
     "growthHealth": 0,
     "volatilityStress": 1,
     "dollarPressure": 0,
-    "breadthQuality": -2,
-    "cryptoRiskAppetite": -1
+    "breadthQuality": -1,
+    "cryptoRiskAppetite": 2
   },
   "priorRegimeMode": "mixed",
-  "regimeChanged": false,
+  "regimeChanged": true,
   "dominantDrivers": [
-    "Breadth Quality strongly suppressed (score: -2)",
+    "Crypto Risk Appetite strongly elevated (score: +2)",
     "Volatility Stress moderately elevated (score: +1)",
-    "Crypto Risk Appetite moderately suppressed (score: -1)"
+    "Breadth Quality moderately suppressed (score: -1)"
   ],
   "supportingEvidence": [
-    "Breadth divergence — SPX/BTC divergence or narrow leadership visible"
+    "Breadth divergence — SPX/BTC divergence or narrow leadership visible",
+    "BTC leading risk assets — crypto risk appetite outpacing equity moves"
   ],
   "watchLevels": [
     "VIX 30 — a sustained breach confirms stress escalation; break below signals relief",
     "10Y Treasury 4.5% — yield boundary between equity-supportive and equity-restrictive regimes"
   ],
   "invalidationConditions": [
-    "Any two dimensions align strongly in one direction — regime will clarify",
-    "VIX spikes above 30 — even mixed regime becomes risk-off if vol escalates"
+    "BTC drops >5% on volume — risk appetite reversal",
+    "SPX diverges down while BTC up — warns of crypto-specific risk, not macro risk-on"
   ]
 }
