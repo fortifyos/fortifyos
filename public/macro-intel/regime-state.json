@@ -1,36 +1,36 @@
 {
-  "session": "evening_wrap",
-  "sessionLabel": "Evening Wrap (21:00 ET)",
-  "timestamp": "2026-12-07T00:57:51.225420-05:00",
-  "regimeMode": "crypto_speculation",
-  "regimeDescription": "Crypto speculation — digital assets leading and diverging from traditional risk",
-  "confidence": 0.23,
+  "session": "pre_market",
+  "sessionLabel": "Pre-Market (08:00 ET)",
+  "timestamp": "2026-12-07T13:46:28.040071-05:00",
+  "regimeMode": "mixed",
+  "regimeDescription": "Mixed — no clear dominant macro regime; signals are contradictory or low-conviction",
+  "confidence": 0.4,
   "scores": {
     "liquidity": 0,
     "inflationPressure": 0,
-    "growthHealth": 0,
-    "volatilityStress": 1,
+    "growthHealth": -1,
+    "volatilityStress": 0,
     "dollarPressure": 0,
     "breadthQuality": -1,
-    "cryptoRiskAppetite": 2
+    "cryptoRiskAppetite": 1
   },
   "priorRegimeMode": "crypto_speculation",
-  "regimeChanged": false,
+  "regimeChanged": true,
   "dominantDrivers": [
-    "Crypto Risk Appetite strongly elevated (score: +2)",
-    "Volatility Stress moderately elevated (score: +1)",
-    "Breadth Quality moderately suppressed (score: -1)"
+    "Growth Health moderately suppressed (score: -1)",
+    "Breadth Quality moderately suppressed (score: -1)",
+    "Crypto Risk Appetite moderately elevated (score: +1)"
   ],
   "supportingEvidence": [
-    "Breadth divergence — SPX/BTC divergence or narrow leadership visible",
-    "BTC leading risk assets — crypto risk appetite outpacing equity moves"
+    "Growth proxies deteriorating — SPX under pressure and/or VIX rising",
+    "Breadth divergence — SPX/BTC divergence or narrow leadership visible"
   ],
   "watchLevels": [
-    "VIX 30 — a sustained breach confirms stress escalation; break below signals relief",
+    "SPX 200-day MA — key structural support; break and hold below shifts trend regime",
     "10Y Treasury 4.5% — yield boundary between equity-supportive and equity-restrictive regimes"
   ],
   "invalidationConditions": [
-    "BTC drops >5% on volume — risk appetite reversal",
-    "SPX diverges down while BTC up — warns of crypto-specific risk, not macro risk-on"
+    "Any two dimensions align strongly in one direction — regime will clarify",
+    "VIX spikes above 30 — even mixed regime becomes risk-off if vol escalates"
   ]
 }
