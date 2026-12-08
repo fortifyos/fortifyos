@@ -11,11 +11,11 @@
   },
   "counts": {
     "curatedEntries": 298,
-    "physicalListings": 436,
-    "titlesNotCurated": 412,
-    "newlySeenListings": 1,
+    "physicalListings": 438,
+    "titlesNotCurated": 414,
+    "newlySeenListings": 3,
     "fullMediaClaims": 1,
-    "formatUnverified": 416
+    "formatUnverified": 418
   },
   "curated": [
     {
@@ -5191,6 +5191,28 @@
       "discoveryStatus": "research-candidate"
     },
     {
+      "id": "ps-gigasword-playstation-5-pre-order",
+      "title": "GIGASWORD",
+      "platform": "PS5",
+      "platformKey": "ps",
+      "edition": "Standard",
+      "region": "North America",
+      "language": "Verify",
+      "release": "MARCH 26, 2027",
+      "media": "Physical media · verify",
+      "mediaStatus": "format-unverified",
+      "availability": "Preorder open",
+      "seller": "Video Games Plus",
+      "url": "https://videogamesplus.ca/products/gigasword-playstation-5-pre-order",
+      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/GIGASWORD_PS5_E10_FrontCover.jpg?v=1796741404&width=560&format=jpg",
+      "checkedAt": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "newSinceBaseline": true,
+      "inCuratedCatalog": false,
+      "discoveryStatus": "research-candidate"
+    },
+    {
       "id": "ps-go-go-town-playstation-5-pre-order",
       "title": "GO-GO TOWN",
       "platform": "PS5",
@@ -6323,7 +6345,7 @@
       "release": "DECEMBER 8, 2026",
       "media": "Physical media · verify",
       "mediaStatus": "format-unverified",
-      "availability": "Released / listing recheck",
+      "availability": "Stale listing / verify",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/promise-mascot-agency-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image010_2_5550d29c-4ab5-43ba-9f2b-c3b9204deb9c.jpg?v=1792681375&width=560&format=jpg",
@@ -9371,6 +9393,28 @@
       "discoveryStatus": "research-candidate"
     },
     {
+      "id": "sw-gigasword-nintendo-switch-pre-order",
+      "title": "GIGASWORD",
+      "platform": "Switch",
+      "platformKey": "sw",
+      "edition": "Standard",
+      "region": "North America",
+      "language": "Verify",
+      "release": "MARCH 26, 2027",
+      "media": "Physical media · verify",
+      "mediaStatus": "format-unverified",
+      "availability": "Preorder open",
+      "seller": "Video Games Plus",
+      "url": "https://videogamesplus.ca/products/gigasword-nintendo-switch-pre-order",
+      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/GIGASWORD_NSW_E10_FrontCover.jpg?v=1796741404&width=560&format=jpg",
+      "checkedAt": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "newSinceBaseline": true,
+      "inCuratedCatalog": false,
+      "discoveryStatus": "research-candidate"
+    },
+    {
       "id": "sw-gordian-quest-retro-edition-premium-edition-games-series-8-switch-pre-order",
       "title": "Gordian Quest [RETRO EDITION] [PREMIUM EDITION GAMES SERIES 8]",
       "platform": "Switch",
@@ -10173,7 +10217,7 @@
       "release": "DECEMBER 8, 2026",
       "media": "Physical media · verify",
       "mediaStatus": "format-unverified",
-      "availability": "Released / listing recheck",
+      "availability": "Stale listing / verify",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/promise-mascot-agency-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image011_2_5503187a-370d-47ae-beeb-d95562ce7fa4.jpg?v=1792681324&width=560&format=jpg",
