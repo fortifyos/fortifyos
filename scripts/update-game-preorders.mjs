@@ -36,6 +36,7 @@ const parsedReleaseDate = value => {
 };
 
 const correctReleasedListing = item => {
+  if (item.sourceStatus === 'Absent from latest source feed; retained for recheck') return item;
   const date = parsedReleaseDate(item.release);
   if (date && date <= TODAY_DATE) item.availability = 'Released / listing recheck';
   return item;
@@ -87,6 +88,20 @@ async function downloadCover(item, url) {
   return sized.toString();
 }
 
+// Retain absent editions for follow-up; disappearance does not prove sold out.
+const retainMissingListings = (current, previous) => {
+  const ids = new Set(current.map(item => item.id));
+  for (const item of previous) {
+    if (ids.has(item.id)) continue;
+    current.push({ ...item,
+      availability: 'Stale listing / verify',
+      sourceStatus: 'Absent from latest source feed; retained for recheck'
+    });
+    ids.add(item.id);
+  }
+};
+
+const previousFeed = JSON.parse(await readFile(path.join(ROOT, 'preorders.json'), 'utf8'));
 const rows = [];
 for (const source of collections) {
   const products = await fetchProducts(source.handle);
@@ -152,6 +167,7 @@ for (const [id, alternatives] of Object.entries(supplemental.alternatives)) {
   const item = byId.get(id);
   if (item) item.alternatives = alternatives;
 }
+retainMissingListings(rows, previousFeed.items || []);
 rows.sort((a, b) => a.platform.localeCompare(b.platform) || a.title.localeCompare(b.title) || a.edition.localeCompare(b.edition));
 rows.forEach(correctReleasedListing);
 await writeFile(path.join(ROOT, 'preorders.json'), JSON.stringify({ updated: TODAY, source: 'Video Games Plus collections and verified direct listings', count: rows.length, items: rows }, null, 2) + '\n');
