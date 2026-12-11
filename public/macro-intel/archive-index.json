@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-10",
+    "regimeMode": "mixed",
+    "dominantDrivers": [],
+    "entryCount": 1,
+    "archivePath": "archive/2026-12-10.json",
+    "archivedAt": "2026-12-11T03:50:02.319051-05:00",
+    "status": "archived"
+  },
+  {
     "date": "2026-12-09",
     "regimeMode": "mixed",
     "dominantDrivers": [],
@@ -798,15 +807,6 @@
     "entryCount": 6,
     "archivePath": "archive/2026-09-12.json",
     "archivedAt": "2026-09-13T03:57:32.804298-04:00",
-    "status": "archived"
-  },
-  {
-    "date": "2026-09-11",
-    "regimeMode": "mixed",
-    "dominantDrivers": [],
-    "entryCount": 5,
-    "archivePath": "archive/2026-09-11.json",
-    "archivedAt": "2026-09-12T03:39:08.282187-04:00",
     "status": "archived"
   }
 ]
