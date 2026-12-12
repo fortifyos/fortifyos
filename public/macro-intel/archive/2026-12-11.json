@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-11",
+  "status": "archived",
+  "entries": [
+    {
+      "session": "global_markets",
+      "sessionLabel": "Global Markets Open (03:00 ET)",
+      "timestamp": "2026-12-11T03:50:02.321954-05:00",
+      "regimeMode": "growth_scare",
+      "confidence": 0.53,
+      "source": "rule_based",
+      "headline": "[Global Markets Open (03:00 ET)] Growth scare — demand-side weakness signaling potential recessionary pressure",
+      "dominantStory": "Regime classification: growth_scare (confidence 53%). Growth scare — demand-side weakness signaling potential recessionary pressure. Primary drivers: Growth Health strongly suppressed (score: -2); Inflation Pressure moderately suppressed (score: -1).",
+      "crossAssetConnections": [
+        "Commodity complex softening — disinflationary read on demand outlook",
+        "Dollar weakening — relief for dollar-denominated risk assets and commodities",
+        "Growth proxies deteriorating — SPX under pressure and/or VIX rising"
+      ],
+      "whatChangedSinceLastReport": [
+        "S&P 500 down 0.76% since last checkpoint (-54.09)",
+        "Bitcoin down 1.89% since last checkpoint (-898)",
+        "CBOE VIX up 12.19% since last checkpoint (+2.96)",
+        "WTI Crude Oil down 5.42% since last checkpoint (-4.46)"
+      ],
+      "operatorPosture": "De-risk — defensive sectors, cash; wait for stabilization before re-entry",
+      "watchNext": [
+        "VIX 30 — a sustained breach confirms stress escalation; break below signals relief",
+        "DXY 100 — psychological support; break below could accelerate commodity repricing",
+        "SPX 200-day MA — key structural support; break and hold below shifts trend regime"
+      ],
+      "confidenceCommentary": "Rule-based confidence: 53%. Score spread suggests moderate conviction. Signals partially contradictory — treat regime with caution.",
+      "uncertaintyFlags": [
+        "Elevated volatility increases path uncertainty on all price targets"
+      ]
+    },
+    {
+      "session": "evening_wrap",
+      "sessionLabel": "Evening Wrap (21:00 ET)",
+      "timestamp": "2026-12-11T21:06:08.548457-05:00",
+      "regimeMode": "mixed",
+      "confidence": 0.4,
+      "source": "rule_based",
+      "headline": "[Evening Wrap (21:00 ET)] Mixed — no clear dominant macro regime; signals are contradictory or low-conviction",
+      "dominantStory": "Regime classification: mixed (confidence 40%). Mixed — no clear dominant macro regime; signals are contradictory or low-conviction. Primary drivers: Inflation Pressure moderately suppressed (score: -1); Growth Health moderately suppressed (score: -1).",
+      "crossAssetConnections": [
+        "Commodity complex softening — disinflationary read on demand outlook",
+        "VIX compressed — low implied volatility supporting risk-carrying capacity",
+        "Growth proxies deteriorating — SPX under pressure and/or VIX rising"
+      ],
+      "whatChangedSinceLastReport": [
+        "Bitcoin up 1.85% since last checkpoint (+864)",
+        "CBOE VIX down 14.65% since last checkpoint (-3.99)",
+        "Gold (XAU/USD) up 0.57% since last checkpoint (+21.4)",
+        "WTI Crude Oil down 1.13% since last checkpoint (-0.88)"
+      ],
+      "operatorPosture": "Neutral — reduce conviction bets; size positions smaller pending clarity",
+      "watchNext": [
+        "VIX 20 — watch for mean-reversion spike given compressed volatility baseline",
+        "SPX 200-day MA — key structural support; break and hold below shifts trend regime",
+        "10Y Treasury 4.5% — yield boundary between equity-supportive and equity-restrictive regimes"
+      ],
+      "confidenceCommentary": "Rule-based confidence: 40%. Score spread suggests moderate conviction. Signals partially contradictory — treat regime with caution.",
+      "uncertaintyFlags": [
+        "No dominant regime — cross-asset signals contradictory"
+      ]
+    }
+  ],
+  "entryCount": 2,
+  "lastUpdated": "2026-12-11T21:06:08.549183-05:00",
+  "archivedAt": "2026-12-12T12:40:53.504536-05:00"
+}
