@@ -1,6 +1,6 @@
 {
-  "session": "pre_market",
-  "timestamp": "2026-12-12T12:40:53.507608-05:00",
+  "session": "evening_wrap",
+  "timestamp": "2026-12-13T02:16:48.466086-05:00",
   "assets": [
     {
       "key": "spx",
@@ -16,12 +16,12 @@
     {
       "key": "btc",
       "label": "Bitcoin",
-      "value": 47885.0,
-      "changeSinceLast": 360.0,
-      "pctSinceLast": 0.7575,
-      "changeVsClose": 1110.885226,
-      "pctVsClose": 2.375,
-      "impactTag": "strongly_bullish",
+      "value": 48429.0,
+      "changeSinceLast": 544.0,
+      "pctSinceLast": 1.1361,
+      "changeVsClose": 825.445633,
+      "pctVsClose": 1.734,
+      "impactTag": "bullish",
       "meta": {}
     },
     {
@@ -39,10 +39,10 @@
       "key": "gold",
       "label": "Gold (XAU/USD)",
       "value": 3743.7,
-      "changeSinceLast": -9.7,
-      "pctSinceLast": -0.2584,
-      "changeVsClose": -2.097647,
-      "pctVsClose": -0.056,
+      "changeSinceLast": 0.0,
+      "pctSinceLast": 0.0,
+      "changeVsClose": 0.0,
+      "pctVsClose": 0.0,
       "impactTag": "neutral",
       "meta": {}
     },
@@ -50,11 +50,11 @@
       "key": "wti",
       "label": "WTI Crude Oil",
       "value": 77.2,
-      "changeSinceLast": 0.25,
-      "pctSinceLast": 0.3249,
-      "changeVsClose": -4.709814,
-      "pctVsClose": -5.75,
-      "impactTag": "strongly_bearish",
+      "changeSinceLast": 0.0,
+      "pctSinceLast": 0.0,
+      "changeVsClose": 0.0,
+      "pctVsClose": 0.0,
+      "impactTag": "neutral",
       "meta": {}
     },
     {
@@ -63,8 +63,8 @@
       "value": 105.49,
       "changeSinceLast": 0.0,
       "pctSinceLast": 0.0,
-      "changeVsClose": -0.177521,
-      "pctVsClose": -0.168,
+      "changeVsClose": -0.016881,
+      "pctVsClose": -0.016,
       "impactTag": "neutral",
       "meta": {}
     },
