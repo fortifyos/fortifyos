@@ -1,32 +1,32 @@
 {
   "session": "pre_market",
   "sessionLabel": "Pre-Market (08:00 ET)",
-  "timestamp": "2026-12-14T13:25:37.494571-05:00",
+  "timestamp": "2026-12-15T10:14:00.681172-05:00",
   "regimeMode": "mixed",
   "regimeDescription": "Mixed — no clear dominant macro regime; signals are contradictory or low-conviction",
   "confidence": 0.4,
   "scores": {
     "liquidity": 0,
     "inflationPressure": 0,
-    "growthHealth": 0,
+    "growthHealth": -1,
     "volatilityStress": 0,
-    "dollarPressure": 1,
+    "dollarPressure": 0,
     "breadthQuality": -1,
     "cryptoRiskAppetite": -1
   },
   "priorRegimeMode": "mixed",
   "regimeChanged": false,
   "dominantDrivers": [
-    "Dollar Pressure moderately elevated (score: +1)",
+    "Growth Health moderately suppressed (score: -1)",
     "Breadth Quality moderately suppressed (score: -1)",
     "Crypto Risk Appetite moderately suppressed (score: -1)"
   ],
   "supportingEvidence": [
-    "Dollar bid — cross-asset pressure on commodities and EM risk assets",
+    "Growth proxies deteriorating — SPX under pressure and/or VIX rising",
     "Breadth divergence — SPX/BTC divergence or narrow leadership visible"
   ],
   "watchLevels": [
-    "DXY 105 — resistance zone; sustained break higher increases cross-asset stress",
+    "SPX 200-day MA — key structural support; break and hold below shifts trend regime",
     "10Y Treasury 4.5% — yield boundary between equity-supportive and equity-restrictive regimes"
   ],
   "invalidationConditions": [
