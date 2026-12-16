@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-16",
   "source": "Video Games Plus collections and verified direct listings",
-  "count": 450,
+  "count": 453,
   "items": [
     {
       "id": "sw-a-short-hike-nintendo-switch-pre-order",
@@ -824,6 +824,23 @@
       "verified": "2026-12-16"
     },
     {
+      "id": "sw-dokapon-kingdom-connect-2-nintendo-switch-pre-order",
+      "platformKey": "sw",
+      "platform": "Nintendo Switch",
+      "title": "Dokapon Kingdom: Connect 2",
+      "rawTitle": "Dokapon Kingdom: Connect 2 - Nintendo Switch (PRE-ORDER)",
+      "edition": "Standard",
+      "region": "North America",
+      "language": "Verify",
+      "media": "Physical media · verify",
+      "release": "DECEMBER 31, 2027",
+      "availability": "Preorder open",
+      "seller": "Video Games Plus",
+      "url": "https://videogamesplus.ca/products/dokapon-kingdom-connect-2-nintendo-switch-pre-order",
+      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Dokapon_2_NSW_RP_Generic_Front_Cover.jpg?v=1797448172&width=560&format=jpg",
+      "verified": "2026-12-16"
+    },
+    {
       "id": "sw-double-dragon-revive-collectors-edition-jpn-import-multi-language-nintendo-switch-pre-order-free-shipping",
       "platformKey": "sw",
       "platform": "Nintendo Switch",
@@ -1593,6 +1610,23 @@
       "verified": "2026-12-16"
     },
     {
+      "id": "sw-ooe-jpn-import-multi-language-nintendo-switch-pre-order",
+      "platformKey": "sw",
+      "platform": "Nintendo Switch",
+      "title": "Ooe (JPN Import - Multi-Language)",
+      "rawTitle": "Ooe (JPN Import - Multi-Language) - Nintendo Switch (PRE-ORDER)",
+      "edition": "Standard",
+      "region": "Japan import",
+      "language": "Verify",
+      "media": "Physical media · verify",
+      "release": "DECEMBER 24, 2026",
+      "availability": "Preorder open",
+      "seller": "Video Games Plus",
+      "url": "https://videogamesplus.ca/products/ooe-jpn-import-multi-language-nintendo-switch-pre-order",
+      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ooe-multilanguage-955759.5.jpg?v=1797436822&width=560&format=jpg",
+      "verified": "2026-12-16"
+    },
+    {
       "id": "sw-ooo-elechead-double-pack-jpn-import-multi-language-nintendo-switch-pre-order",
       "platformKey": "sw",
       "platform": "Nintendo Switch",
@@ -1706,11 +1740,12 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 10, 2026",
-      "availability": "Released / listing recheck",
+      "availability": "Stale listing / verify",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/professor-layton-and-the-new-world-of-steam-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/professor-layton-and-the-new-world-of-steam-multilanguage-746561.8.jpg?v=1789429658&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-16",
+      "sourceStatus": "Absent from latest source feed; retained for recheck"
     },
     {
       "id": "sw-promise-mascot-agency-nintendo-switch-pre-order",
@@ -2753,6 +2788,23 @@
       "verified": "2026-12-16"
     },
     {
+      "id": "s2-dokapon-kingdom-connect-2-nintendo-switch-2-pre-order",
+      "platformKey": "s2",
+      "platform": "Nintendo Switch 2",
+      "title": "Dokapon Kingdom: Connect 2",
+      "rawTitle": "Dokapon Kingdom: Connect 2 - Nintendo Switch 2 (PRE-ORDER)",
+      "edition": "Standard",
+      "region": "North America",
+      "language": "Verify",
+      "media": "Physical media · verify",
+      "release": "DECEMBER 31, 2027",
+      "availability": "Preorder open",
+      "seller": "Video Games Plus",
+      "url": "https://videogamesplus.ca/products/dokapon-kingdom-connect-2-nintendo-switch-2-pre-order",
+      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Dokapon_2_NS2_RP_Generic_Front_Cover.jpg?v=1797448171&width=560&format=jpg",
+      "verified": "2026-12-16"
+    },
+    {
       "id": "s2-dragon-quest-xi-s-gamestop",
       "platformKey": "s2",
       "platform": "Nintendo Switch 2",
@@ -3216,11 +3268,12 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 10, 2026",
-      "availability": "Released / listing recheck",
+      "availability": "Stale listing / verify",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/ninja-baseball-league-man-bases-loaded-jpn-import-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ninja-baseball-leagueman-bases-loaded-948969.10.jpg?v=1787231067&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-16",
+      "sourceStatus": "Absent from latest source feed; retained for recheck"
     },
     {
       "id": "s2-order-of-the-sinking-star-nintendo-switch-2-pre-order",
@@ -5992,11 +6045,12 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 10, 2026",
-      "availability": "Released / listing recheck",
+      "availability": "Stale listing / verify",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/ninja-baseball-league-man-bases-loaded-jpn-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ninja-baseball-leagueman-bases-loaded-948967.1.jpg?v=1787231487&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-16",
+      "sourceStatus": "Absent from latest source feed; retained for recheck"
     },
     {
       "id": "ps-no-umbrellas-allowed-asian-english-cover-import-multi-language-playstation-5-pre-order",
@@ -6043,11 +6097,12 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 1, 2026",
-      "availability": "Released / listing recheck",
+      "availability": "Stale listing / verify",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/oh-demon-fix-my-tv-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/3DCARA.png?v=1783438844&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-16",
+      "sourceStatus": "Absent from latest source feed; retained for recheck"
     },
     {
       "id": "ps-operation-highjump-the-fall-of-berlin-collectors-edition-eu-import-playstation-5-pre-order",
