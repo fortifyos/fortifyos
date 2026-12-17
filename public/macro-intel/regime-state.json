@@ -1,36 +1,43 @@
 {
-  "session": "global_markets",
-  "sessionLabel": "Global Markets Open (03:00 ET)",
-  "timestamp": "2026-12-17T04:12:51.356297-05:00",
-  "regimeMode": "mixed",
-  "regimeDescription": "Mixed — no clear dominant macro regime; signals are contradictory or low-conviction",
-  "confidence": 0.4,
+  "session": "pre_market",
+  "sessionLabel": "Pre-Market (08:00 ET)",
+  "timestamp": "2026-12-17T12:35:41.723691-05:00",
+  "regimeMode": "crypto_speculation",
+  "regimeDescription": "Crypto speculation — digital assets leading and diverging from traditional risk",
+  "confidence": 0.46,
   "scores": {
     "liquidity": 0,
     "inflationPressure": 1,
-    "growthHealth": 0,
-    "volatilityStress": 0,
-    "dollarPressure": 0,
-    "breadthQuality": 0,
-    "cryptoRiskAppetite": 1
+    "growthHealth": 1,
+    "volatilityStress": -1,
+    "dollarPressure": -1,
+    "breadthQuality": 2,
+    "cryptoRiskAppetite": 2
   },
   "priorRegimeMode": "mixed",
-  "regimeChanged": false,
+  "regimeChanged": true,
   "dominantDrivers": [
-    "Inflation Pressure moderately elevated (score: +1)",
-    "Crypto Risk Appetite moderately elevated (score: +1)",
-    "Net Fed Liquidity neutral (score: +0)"
+    "Breadth Quality strongly elevated (score: +2)",
+    "Crypto Risk Appetite strongly elevated (score: +2)",
+    "Inflation Pressure moderately elevated (score: +1)"
   ],
   "supportingEvidence": [
-    "Commodity complex showing inflation persistence — oil and/or gold trending higher"
+    "Commodity complex showing inflation persistence — oil and/or gold trending higher",
+    "VIX compressed — low implied volatility supporting risk-carrying capacity",
+    "Dollar weakening — relief for dollar-denominated risk assets and commodities",
+    "Growth proxies constructive — SPX trending and volatility contained",
+    "Broad participation — cross-asset confirmation across equities and crypto",
+    "BTC leading risk assets — crypto risk appetite outpacing equity moves"
   ],
   "watchLevels": [
+    "VIX 20 — watch for mean-reversion spike given compressed volatility baseline",
     "WTI $90+ — key level where energy costs begin to feed into broader CPI expectations",
     "Gold $2,400 — sustained hold signals institutional inflation hedging in force",
-    "10Y Treasury 4.5% — yield boundary between equity-supportive and equity-restrictive regimes"
+    "DXY 100 — psychological support; break below could accelerate commodity repricing",
+    "SPX all-time highs — watch for momentum exhaustion signals near prior peaks"
   ],
   "invalidationConditions": [
-    "Any two dimensions align strongly in one direction — regime will clarify",
-    "VIX spikes above 30 — even mixed regime becomes risk-off if vol escalates"
+    "BTC drops >5% on volume — risk appetite reversal",
+    "SPX diverges down while BTC up — warns of crypto-specific risk, not macro risk-on"
   ]
 }

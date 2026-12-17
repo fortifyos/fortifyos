@@ -28,8 +28,39 @@
       "uncertaintyFlags": [
         "No dominant regime — cross-asset signals contradictory"
       ]
+    },
+    {
+      "session": "pre_market",
+      "sessionLabel": "Pre-Market (08:00 ET)",
+      "timestamp": "2026-12-17T12:35:41.723782-05:00",
+      "regimeMode": "crypto_speculation",
+      "confidence": 0.46,
+      "source": "rule_based",
+      "headline": "[Pre-Market (08:00 ET)] Crypto speculation — digital assets leading and diverging from traditional risk",
+      "dominantStory": "Regime classification: crypto_speculation (confidence 46%). Crypto speculation — digital assets leading and diverging from traditional risk. Primary drivers: Breadth Quality strongly elevated (score: +2); Crypto Risk Appetite strongly elevated (score: +2).",
+      "crossAssetConnections": [
+        "Commodity complex showing inflation persistence — oil and/or gold trending higher",
+        "VIX compressed — low implied volatility supporting risk-carrying capacity",
+        "Dollar weakening — relief for dollar-denominated risk assets and commodities"
+      ],
+      "whatChangedSinceLastReport": [
+        "S&P 500 up 2.80% since last checkpoint (+195.5)",
+        "Bitcoin up 3.00% since last checkpoint (+1346)",
+        "CBOE VIX down 6.65% since last checkpoint (-1.49)",
+        "WTI Crude Oil up 1.89% since last checkpoint (+1.5)"
+      ],
+      "operatorPosture": "Selective crypto exposure — momentum-driven; tight stops given volatility",
+      "watchNext": [
+        "VIX 20 — watch for mean-reversion spike given compressed volatility baseline",
+        "WTI $90+ — key level where energy costs begin to feed into broader CPI expectations",
+        "Gold $2,400 — sustained hold signals institutional inflation hedging in force"
+      ],
+      "confidenceCommentary": "Rule-based confidence: 46%. Score spread suggests moderate conviction. Signals partially contradictory — treat regime with caution.",
+      "uncertaintyFlags": [
+        "Standard model uncertainty applies — invalidation levels above are operative"
+      ]
     }
   ],
-  "entryCount": 1,
-  "lastUpdated": "2026-12-17T04:12:51.357397-05:00"
+  "entryCount": 2,
+  "lastUpdated": "2026-12-17T12:35:41.724491-05:00"
 }
