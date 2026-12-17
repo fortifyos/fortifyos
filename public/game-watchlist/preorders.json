@@ -1,8 +1,42 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "Video Games Plus collections and verified direct listings",
-  "count": 453,
+  "count": 460,
   "items": [
+    {
+      "id": "sw-9-years-of-shadows-collectors-edition-eu-import-nintendo-switch-pre-order",
+      "platformKey": "sw",
+      "platform": "Nintendo Switch",
+      "title": "9 Years of Shadows [Collector's Edition] [EU Import]",
+      "rawTitle": "9 Years of Shadows [Collector's Edition] [EU Import] - Nintendo Switch (PRE-ORDER)",
+      "edition": "Collector",
+      "region": "Europe import",
+      "language": "Verify",
+      "media": "Physical media · verify",
+      "release": "MRCH 31, 2027",
+      "availability": "Preorder open",
+      "seller": "Video Games Plus",
+      "url": "https://videogamesplus.ca/products/9-years-of-shadows-collectors-edition-eu-import-nintendo-switch-pre-order",
+      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/9YoS_Collector_s_Edition_NSW_3D_Packshot.png?v=1797521298&width=560&format=jpg",
+      "verified": "2026-12-17"
+    },
+    {
+      "id": "sw-9-years-of-shadows-standard-edition-eu-import-nintendo-switch-pre-order",
+      "platformKey": "sw",
+      "platform": "Nintendo Switch",
+      "title": "9 Years of Shadows [Standard Edition] [EU Import]",
+      "rawTitle": "9 Years of Shadows [Standard Edition] [EU Import] - Nintendo Switch (PRE-ORDER)",
+      "edition": "Standard",
+      "region": "Europe import",
+      "language": "Verify",
+      "media": "Physical media · verify",
+      "release": "MRCH 31, 2027",
+      "availability": "Preorder open",
+      "seller": "Video Games Plus",
+      "url": "https://videogamesplus.ca/products/9-years-of-shadows-standard-edition-eu-import-nintendo-switch-pre-order",
+      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/9YoS_NSW_2D_Reversible_Packshot.png?v=1797521211&width=560&format=jpg",
+      "verified": "2026-12-17"
+    },
     {
       "id": "sw-a-short-hike-nintendo-switch-pre-order",
       "platformKey": "sw",
@@ -18,7 +52,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/a-short-hike-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/A_Short_Hike_NSW_RP_Front_Cover.jpg?v=1796835231&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-alisa-developers-cut-retro-edition-premium-edition-games-series-10-nintendo-switch-pre-order-copy",
@@ -35,7 +69,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/alisa-developers-cut-retro-edition-premium-edition-games-series-10-nintendo-switch-pre-order-copy",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/alisa-premium.jpg?v=1730211848&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-alisa-developers-cut-standard-edition-premium-edition-games-series-10-nintendo-switch-pre-order",
@@ -52,7 +86,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/alisa-developers-cut-standard-edition-premium-edition-games-series-10-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/alisa-standard.jpg?v=1730211681&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-apidya-special-eu-import-limited-edition-nintendo-switch-pre-order",
@@ -69,7 +103,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/apidya-special-eu-import-limited-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/APY_NSW1_Mockup_2D_1800x1800_58664038-1e9c-414a-bc02-7bc5305831ee.png?v=1781637689&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-apidya-special-eu-import-special-edition-nintendo-switch-pre-order",
@@ -86,7 +120,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/apidya-special-eu-import-special-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/1.SM3_SE_NSW_Front_1800x1800_eadfe798-b732-4df5-8813-e974fbcd2443.png?v=1781638230&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-arcade-tycoon-retro-edition-premium-edition-games-series-10-nintendo-switch-pre-order",
@@ -103,7 +137,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/arcade-tycoon-retro-edition-premium-edition-games-series-10-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/media_20241029_222210_7198183748951470132.png?v=1731341758&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-arcade-tycoon-standard-edition-premium-edition-games-series-10-nintendo-switch-pre-order",
@@ -120,7 +154,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/arcade-tycoon-standard-edition-premium-edition-games-series-10-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/media_20241029_222210_4274420068226098730.png?v=1731341567&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-arco-nintendo-switch-pre-order",
@@ -155,7 +189,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/arranger-a-role-puzzling-adventure-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image003_45.jpg?v=1786632757&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-astonishia-story-special-edition-nintendo-switch-pre-order",
@@ -172,7 +206,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/astonishia-story-special-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image004_51.jpg?v=1790864413&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-astral-ascent-stellar-edition-collectors-edition-nintendo-switch-pre-order-free-shipping",
@@ -189,7 +223,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/astral-ascent-stellar-edition-collectors-edition-nintendo-switch-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/CE_CONTENU_NSW_RETAIL.png?v=1745935313&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-astral-ascent-stellar-edition-standard-edition-nintendo-switch-pre-order-free-shipping",
@@ -206,7 +240,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/astral-ascent-stellar-edition-standard-edition-nintendo-switch-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Switch_Game_Case_Mockup_ASTRAL.png?v=1745934708&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-avatar-legends-the-fighting-game-nintendo-switch-pre-order",
@@ -223,7 +257,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/avatar-legends-the-fighting-game-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Packshot_SwitchUS_AvatarL_STD_BL.png?v=1783352822&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-avatar-legends-the-fighting-game-deluxe-edition-nintendo-switch-pre-order",
@@ -240,7 +274,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/avatar-legends-the-fighting-game-deluxe-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Packshot_SwitchUS_AvatarL_DLX.png?v=1783353182&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-azuras-crystals-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -257,7 +291,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/azuras-crystals-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/azuras-crystals-multilanguage-885431.9.webp?v=1757600285&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-banners-of-ruin-standard-edition-eu-import-nintendo-switch-pre-order",
@@ -274,7 +308,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/banners-of-ruin-standard-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Switch_Back_Banners_Front.png?v=1739288754&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-banners-of-ruin-collectors-wild-edition-eu-import-nintendo-switch-pre-order-free-shipping",
@@ -291,7 +325,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/banners-of-ruin-collectors-wild-edition-eu-import-nintendo-switch-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Contenu_BANNERS_CE.png?v=1739288754&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-blasphemous-martyrs-edition-nintendo-switch-pre-order",
@@ -308,7 +342,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/blasphemous-martyrs-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/B1_sleeve_NSW_ESRB_30.png?v=1782859590&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-bloodrayne-definitive-collection-deluxe-edition-eu-import-nintendo-switch-pre-order",
@@ -325,7 +359,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bloodrayne-definitive-collection-deluxe-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BRD_Mockup_2D_BOX_GAME-NSW.png?v=1774550187&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-bloodrayne-definitive-collection-limited-edition-eu-import-nintendo-switch-pre-order",
@@ -342,7 +376,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bloodrayne-definitive-collection-limited-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BRD_Mockup_2D_NSW.png?v=1774549953&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-bloody-rally-show-standard-edition-eu-import-nintendo-switch-pre-order",
@@ -359,7 +393,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bloody-rally-show-standard-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Switch_front_BRS_PROV.png?v=1741717368&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-bot-gaiden-retro-edition-premium-edition-games-series-9-nintendo-switch-pre-order",
@@ -376,7 +410,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bot-gaiden-retro-edition-premium-edition-games-series-9-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/bot-gaiden-nsw-rettro.jpg?v=1723734228&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-bot-gaiden-standard-edition-premium-edition-games-series-9-nintendo-switch-pre-order",
@@ -393,7 +427,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bot-gaiden-standard-edition-premium-edition-games-series-9-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/bot-gaiden-nsw-standard.jpg?v=1723734143&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-bounty-sisters-nintendo-switch-pre-order",
@@ -410,7 +444,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bounty-sisters-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BNS_SW_CASE_RP.jpg?v=1787685774&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-broken-sword-the-smoking-mirror-reforged-nintendo-switch-pre-order",
@@ -427,7 +461,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/broken-sword-the-smoking-mirror-reforged-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BrokenSword_NSW_RPFrontCover.jpg?v=1784820084&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-bug-fables-the-everlasting-sapling-standard-edition-eu-import-nintendo-switch-pre-order-free-shipping",
@@ -444,7 +478,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bug-fables-the-everlasting-sapling-standard-edition-eu-import-nintendo-switch-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BF_PEGI_Switch_2D_STANDARD.png?v=1740412065&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-bullet-hell-collection-volume-2-standard-edition-nintendo-switch-pre-order",
@@ -461,7 +495,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bullet-hell-collection-volume-2-standard-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Switch_front_Bullet2.png?v=1747163931&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-caladrius-2-dark-element-asian-import-multi-language-deluxe-edition-nintendo-switch",
@@ -478,7 +512,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/caladrius-2-dark-element-asian-import-multi-language-deluxe-edition-nintendo-switch",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/caladrius-2-dark-element-deluxe-edition-multilanguage-cover-e-949133.6.jpg?v=1787858830&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-caladrius-2-dark-element-asian-import-multi-language-standard-edition-nintendo-switch",
@@ -495,7 +529,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/caladrius-2-dark-element-asian-import-multi-language-standard-edition-nintendo-switch",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/caladrius-2-dark-element-multilanguage-cover-english-931393.7.jpg?v=1787858542&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-carl-deluxe-edition-premium-edition-games-series-9-nintendo-switch-pre-order",
@@ -512,7 +546,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/carl-deluxe-edition-premium-edition-games-series-9-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/CARL-NSW-deluxe.jpg?v=1724091548&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-carl-retro-edition-premium-edition-games-series-9-nintendo-switch-pre-order",
@@ -529,7 +563,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/carl-retro-edition-premium-edition-games-series-9-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/CARL-NSW-retro.jpg?v=1724091103&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-carl-standard-edition-premium-edition-games-series-9-nintendo-switch-pre-order-copy",
@@ -546,7 +580,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/carl-standard-edition-premium-edition-games-series-9-nintendo-switch-pre-order-copy",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/CARL-NSW-STANDARD.jpg?v=1724090941&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-cartagra-the-sickness-of-possessory-and-crazy-limited-edition-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -563,7 +597,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/cartagra-the-sickness-of-possessory-and-crazy-limited-edition-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/cartagra-the-sickness-of-possessory-and-crazy-limited-edition-892199.10.jpg?v=1759938169&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-changeable-guardian-estique-multi-language-nintendo-switch-pre-order",
@@ -598,7 +632,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/city-hunter-standard-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Screenshot_2025-09-26_101020.png?v=1758895837&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-corpse-party-2-darkness-distortion-nintendo-switch-pre-order",
@@ -615,7 +649,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/corpse-party-2-darkness-distortion-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/VGP0019814_b12a08db-b6f6-4ab1-85d3-46eedc4c8c51.png?v=1729873486&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-corpse-party-2-darkness-distortion-ayames-mercy-limited-edition-nintendo-switch-pre-order",
@@ -632,7 +666,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/corpse-party-2-darkness-distortion-ayames-mercy-limited-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/CP2_BeautyShot_1920x1080_00429752-9812-405c-a97b-2720608bf3aa.jpg?v=1711646051&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-cotton-reboot-high-tension-eu-import-nintendo-switch-pre-order",
@@ -685,7 +719,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/cult-of-the-lamb-collector-s-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/CultOfLambPREMIUMEDITIONBEAUTYSHOTNSW-ESRB.png?v=1785432391&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-curse-crackers-for-whom-the-bell-toils-retro-edition-premium-edition-games-series-9-switch-pre-order-copy",
@@ -702,7 +736,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/curse-crackers-for-whom-the-bell-toils-retro-edition-premium-edition-games-series-9-switch-pre-order-copy",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/curse-crusaders-retro.jpg?v=1721848042&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-curse-crackers-for-whom-the-bell-toils-standard-edition-premium-edition-games-series-9-switch-pre-order",
@@ -719,7 +753,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/curse-crackers-for-whom-the-bell-toils-standard-edition-premium-edition-games-series-9-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/curse-crusaders-standard.jpg?v=1721847854&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-damon-and-baby-nintendo-switch-pre-order",
@@ -736,7 +770,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/damon-and-baby-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/DamonandBaby_NSW_RPFrontCover.jpg?v=1784563994&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-danganronpa-2x2-psycho-tropical-vacation-package-edition-nintendo-switch-pre-order",
@@ -753,7 +787,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/danganronpa-2x2-psycho-tropical-vacation-package-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TBT_glamshot_LE_NSW_NA_2.jpg?v=1789051167&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-danganronpa-2x2-standard-edition-nintendo-switrch-pre-order",
@@ -770,7 +804,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/danganronpa-2x2-standard-edition-nintendo-switrch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TBT_Retail_SE_NSW_NA_2.jpg?v=1789051147&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-dead-end-city-pegi-import-nintendo-switch-pre-order-free-shipping",
@@ -787,7 +821,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dead-end-city-pegi-import-nintendo-switch-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Switch_front_DEC.png?v=1715870742&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-deer-boy-nintendo-switch-pre-order",
@@ -804,7 +838,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/deer-boy-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/DeerandBoy_SWITCH_2D_ESRB.png?v=1764870674&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-demonschool-nintendo-switch-pre-order",
@@ -821,7 +855,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/demonschool-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/demonschool_SE_packshot_switch_ESRB_front.png?v=1784649008&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-dokapon-kingdom-connect-2-nintendo-switch-pre-order",
@@ -838,7 +872,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dokapon-kingdom-connect-2-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Dokapon_2_NSW_RP_Generic_Front_Cover.jpg?v=1797448172&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-double-dragon-revive-collectors-edition-jpn-import-multi-language-nintendo-switch-pre-order-free-shipping",
@@ -855,7 +889,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/double-dragon-revive-collectors-edition-jpn-import-multi-language-nintendo-switch-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/double-dragon-revive-collectors-edition-multilanguage-875995.10_411df22d-a523-4f3b-9a6a-de8f5446d86e.jpg?v=1751661760&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-dragon-quest-monsters-the-withered-world-nintendo-switch-pre-order",
@@ -890,7 +924,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dreamin-her-boku-wa-kanojo-no-yume-o-miru-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/dreamin-her-boku-wa-kanojo-no-yume-o-miru-multilanguage-922261.1.jpg?v=1776709779&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-dungeon-drafters-standard-edition-nintendo-switch-pre-order-free-shipping",
@@ -907,7 +941,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dungeon-drafters-standard-edition-nintendo-switch-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/DD_ESRB_Switch_2D.png?v=1731423736&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-easy-delivery-co-nintendo-switch-pre-order",
@@ -924,7 +958,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/easy-delivery-co-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/EasyDeliveryCo._NSW_RPFrontCover.jpg?v=1785254801&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-elypse-nintendo-switch-pre-order",
@@ -941,7 +975,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/elypse-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/VGP0020381.png?v=1720622924&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-expelled-from-paradise-the-stellar-angel-limited-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -994,7 +1028,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/fallen-city-brawl-limited-special-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/71vgTtl-TlL._SL1500.jpg?v=1796152273&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-farlands-collectors-edition-eu-import-nintendo-switch-pre-order",
@@ -1011,7 +1045,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/farlands-collectors-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Farlands_Collector_s_NSW_Packshot.png?v=1790985171&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-farlands-standard-edition-eu-import-nintendo-switch-pre-order",
@@ -1028,7 +1062,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/farlands-standard-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FarlandsNSW2DProvisionalPackshot.png?v=1790984808&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-fate-extra-record-nintendo-switch-pre-order",
@@ -1045,7 +1079,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/fate-extra-record-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FateExtraRecord_Standard_SWITCH.png?v=1788445708&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-fate-extra-record-limited-edition-nintendo-switch-pre-order",
@@ -1062,7 +1096,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/fate-extra-record-limited-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FateExtraRecord_SWITCH_LEBOX.png?v=1788446286&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-flashback-2-limited-edition",
@@ -1079,7 +1113,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/flashback-2-limited-edition",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FB2_SWITCH_PACK_2D_LTD_USCA.png?v=1689710657&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-gigasword-nintendo-switch-pre-order",
@@ -1096,7 +1130,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/gigasword-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/GIGASWORD_NSW_E10_FrontCover.jpg?v=1796741404&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-gordian-quest-retro-edition-premium-edition-games-series-8-switch-pre-order",
@@ -1113,7 +1147,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/gordian-quest-retro-edition-premium-edition-games-series-8-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/media_20240327_193747_5314911375098319226.png?v=1712345443&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-gordian-quest-standard-edition-premium-edition-games-series-8-switch-pre-order",
@@ -1130,7 +1164,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/gordian-quest-standard-edition-premium-edition-games-series-8-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/media_20240327_193746_6394014722391880602.png?v=1712345197&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-grave-seasons-nintendo-switch-pre-order",
@@ -1147,7 +1181,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/grave-seasons-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/GS_NSW_ESRB_2D.png?v=1796319114&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-guild-of-darksteel-pegi-import-nintendo-switch-pre-order",
@@ -1164,7 +1198,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/guild-of-darksteel-pegi-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Switch_front_GoD.png?v=1714659183&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-hakuoki-memoirs-drifting-clouds-limited-edition-asian-import-multi-language-nintendo-switch-pre-order",
@@ -1181,7 +1215,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/hakuoki-memoirs-drifting-clouds-limited-edition-asian-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/hakuoki-memoirs-drifting-clouds-limited-edition-multilanguage-932011.10.jpg?v=1780544816&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-hakuoki-memoirs-drifting-clouds-standard-edition-asian-import-multi-language-nintendo-switch-pre-order",
@@ -1198,7 +1232,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/hakuoki-memoirs-drifting-clouds-standard-edition-asian-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/hakuoki-memoirs-drifting-clouds-multilanguage-932001.1.jpg?v=1780544597&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-house-1-2-playstation-5-pre-order",
@@ -1215,7 +1249,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/house-1-2-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/HOUSE_sw_variant_copy.webp?v=1793376853&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-i-am-an-air-traffic-controller-airport-hero-narita-x-ana-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -1228,11 +1262,12 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 17, 2026",
-      "availability": "Preorder open",
+      "availability": "Stale listing / verify",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/i-am-an-air-traffic-controller-airport-hero-narita-x-ana-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/i-am-an-air-traffic-controller-airport-hero-narita-x-ana-multila-958041.1.jpg?v=1791510265&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-16",
+      "sourceStatus": "Absent from latest source feed; retained for recheck"
     },
     {
       "id": "sw-is-this-seat-taken-nintendo-switch-pre-order",
@@ -1249,7 +1284,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/is-this-seat-taken-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Is_This_Seat_Taken_NSW_RP_Front_Cover.jpg?v=1788278652&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-itorah-switch-free-shipping",
@@ -1266,7 +1301,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/itorah-switch-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ITORAH_ESRB_Switch_2D.png?v=1702392978&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-joe-mac-retro-collection-rock-edition-eu-import-nintendo-switrch-pre-order",
@@ -1283,7 +1318,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/joe-mac-retro-collection-rock-edition-eu-import-nintendo-switrch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/COLLECTOR_BOX_KS_NSW.png?v=1787863610&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-joe-mac-retro-collection-standard-edition-eu-import-nintendo-switch-pre-order",
@@ -1300,7 +1335,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/joe-mac-retro-collection-standard-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Switch_2D_Game_Case_Mockup__Joe_Mac_Reverse_RAG_Roti.png?v=1787862481&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-juufuutei-radens-guide-for-pixel-museum-hakone-travelogue-edition-multi-language-nintendo-switch-pre-order",
@@ -1313,11 +1348,12 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 17, 2026",
-      "availability": "Preorder open",
+      "availability": "Stale listing / verify",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/juufuutei-radens-guide-for-pixel-museum-hakone-travelogue-edition-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/juufuutei-radens-guide-for-pixel-museum-hakone-travelogue-editi-951609.1.webp?v=1789143436&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-16",
+      "sourceStatus": "Absent from latest source feed; retained for recheck"
     },
     {
       "id": "sw-legend-of-keepers-collectors-edition-pegi-import-switch",
@@ -1334,7 +1370,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/legend-of-keepers-collectors-edition-pegi-import-switch",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/MASTER_EDITION_Box_Mockup_GABARIT.png?v=1694528681&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-legend-of-keepers-standard-edition-pegi-import-switch",
@@ -1351,7 +1387,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/legend-of-keepers-standard-edition-pegi-import-switch",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Switch_front_LOK.png?v=1694527511&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-lost-castle-complete-edition-asian-import-chinese-cover-multi-language-nintendo-switch-pre-order",
@@ -1368,7 +1404,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/lost-castle-complete-edition-asian-import-chinese-cover-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/NS_ASI_LostCastleCompleteEdition_2DPackshot.png?v=1792088705&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-lufia-i-ii-the-sinistrals-saga-standard-edition-nintendo-switch-pre-order",
@@ -1385,7 +1421,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/lufia-i-ii-the-sinistrals-saga-standard-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Lufia_NSW_2D_Front_ESRB.png?v=1796132788&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-mago-hyperdelicious-edition-gourmet-box-edition-nintendo-switch-pre-order",
@@ -1402,7 +1438,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/mago-hyperdelicious-edition-gourmet-box-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Caja-COL-NSW-LADEADO-3D-ESRB.jpg?v=1779208251&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-mago-hyperdelicious-edition-standard-edition-nintendo-switch-pre-order",
@@ -1419,7 +1455,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/mago-hyperdelicious-edition-standard-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/NSW-FRONTAL-3D-ESRB.png?v=1779207246&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-meiji-tokyo-renka-twilight-kiss-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -1454,7 +1490,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/melty-blood-twi-lumina-limited-edition-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/nsw-melty-le.jpg?v=1795794595&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-melty-blood-twi-lumina-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -1471,7 +1507,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/melty-blood-twi-lumina-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/melty-blood-twilumina-multilanguage-929117.9.jpg?v=1795794051&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-metal-suits-counter-attack-standard-edition-nintendo-switch-pre-order",
@@ -1488,7 +1524,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/metal-suits-counter-attack-standard-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Switch_2D_METAL_SUITS.png?v=1753986019&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-monster-crown-sin-eater-eu-import-nintendo-switch-pre-order",
@@ -1505,7 +1541,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/monster-crown-sin-eater-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/NSW_2D_Packshot_MCSE_POSTER.png?v=1778600061&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-morsels-nintendo-switch-pre-order",
@@ -1522,7 +1558,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/morsels-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image002_51.jpg?v=1790777795&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-muramasa-revenant-blades-nintendo-switch-pre-order",
@@ -1539,7 +1575,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/muramasa-revenant-blades-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Coverslip_NSW.png?v=1795544086&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-muramasa-revenant-blades-limited-edition-nintendo-switch-pre-order",
@@ -1556,7 +1592,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/muramasa-revenant-blades-limited-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/MRB-NSW-LE-BOX.jpg?v=1795544218&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-my-lovely-daughter-reborn-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -1573,7 +1609,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/my-lovely-daughter-reborn-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/my-lovely-daughter-reborn-multilanguage-954393.1.jpg?v=1791288294&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-nickelodeon-cozy-adventures-cozier-edition-nintendo-switch-pre-order",
@@ -1590,7 +1626,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/nickelodeon-cozy-adventures-cozier-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/NCA_DELUXE_NSW_2D_PACKSHOT_ESRB_CAN.png?v=1797268736&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-nocturnal-nintendo-switch-free-shipping-pre-order",
@@ -1607,7 +1643,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/nocturnal-nintendo-switch-free-shipping-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Switch_front_NOCTURNAL.png?v=1712687863&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-ooe-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -1624,7 +1660,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/ooe-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ooe-multilanguage-955759.5.jpg?v=1797436822&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-ooo-elechead-double-pack-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -1637,11 +1673,11 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 17, 2026",
-      "availability": "Preorder open",
+      "availability": "Released / listing recheck",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/ooo-elechead-double-pack-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/oo-elechead-double-pack-multilanguage-956173.5.jpg?v=1790693952&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-operation-highjump-the-fall-of-berlin-collectors-edition-eu-import-nintendo-switch-pre-order",
@@ -1658,7 +1694,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/operation-highjump-the-fall-of-berlin-collectors-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/OH_Berlin_-_Collector_s_NSW_Provisional_Packshot.png?v=1771337386&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-operation-highjump-the-fall-of-berlin-eu-import-nintendo-switch-pre-order",
@@ -1675,7 +1711,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/operation-highjump-the-fall-of-berlin-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/OHBerlinNSW2DProvisionalPackshot.png?v=1771337386&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-paper-trail-nintendo-switch-pre-order",
@@ -1710,7 +1746,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/parasol-superstars-limited-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PAS_SPA_NSW_2D_AgeRatingPending_noAgeRating_1800x1800_41c5d5c2-15d1-46ce-8bde-130c978499b0.png?v=1747419138&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-parasol-superstars-special-limited-edition-eu-import-nintendo-switch-pre-order",
@@ -1727,7 +1763,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/parasol-superstars-special-limited-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/1.PSS_Parasol_Superstars_NSW_SE_NEU_1800x1800_2cd07bd6-e743-4060-b9a0-ba37548941bb.png?v=1747419766&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-professor-layton-and-the-new-world-of-steam-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -1798,7 +1834,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/r-type-dimensions-iii-special-edition-eu-import-ninterndo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/1.RD3_NSW_SE_PS5_Front.png?v=1765395406&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-resistor-switch",
@@ -1815,7 +1851,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/resistor-switch",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/RACE_NSW_ESRB_Front.jpg?v=1689695622&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-river-city-girls-perfect-attendance-collection-eu-import-nintendo-switch-pre-order",
@@ -1832,7 +1868,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/river-city-girls-perfect-attendance-collection-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/NSW1_Front_Pegi.png?v=1793334065&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-river-city-saga-three-kingdoms-eu-import-nintendo-switch-pre-order",
@@ -1849,7 +1885,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/river-city-saga-three-kingdoms-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/RC3K_NSW1_Pegi_Front.png?v=1793332098&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-river-city-rival-showdown-eu-import-nintendo-switch-pre-order",
@@ -1866,7 +1902,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/river-city-rival-showdown-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/RCRD_NSW1_Pegi_Front.png?v=1793332427&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-romancing-saga-3-destinies-united-nintendo-switch-pre-order",
@@ -1883,7 +1919,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/romancing-saga-3-destinies-united-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/RSDU_NS1_SEA_FOB_wCase_ESRB_USCAN_v02.png?v=1788978128&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-ruggnar-standard-edition-switch-red-art-games",
@@ -1900,7 +1936,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/ruggnar-standard-edition-switch-red-art-games",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/RUGGNAR_PEGI_Switch_2D.png?v=1687444467&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-scarlet-tower-retro-edition-premium-edition-games-series-8-nintendo-switch-pre-order",
@@ -1917,7 +1953,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/scarlet-tower-retro-edition-premium-edition-games-series-8-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/media_20240327_193747_8392308431136583572.png?v=1713801542&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-scarlet-tower-standard-edition-premium-edition-games-series-8-switch-pre-order",
@@ -1934,7 +1970,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/scarlet-tower-standard-edition-premium-edition-games-series-8-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/media_20240327_193747_6631336503767458391_1.png?v=1713801269&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-senxin-aleste-jpn-import-no-english-nintendo-switch-pre-order",
@@ -1951,7 +1987,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/senxin-aleste-jpn-import-no-english-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/senxin-aleste-958605.10.jpg?v=1791855864&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-shikhondo-blue-pieta-limited-edition-asian-import-multi-language-nintendo-switch-pre-order",
@@ -1968,7 +2004,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shikhondo-blue-pieta-limited-edition-asian-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/shikhondo-blue-pieta-limited-edition-cover-english-956371.11.jpg?v=1793283029&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-shikhondo-blue-pieta-asian-import-multi-language-nintendo-switch-pre-order",
@@ -1985,7 +2021,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shikhondo-blue-pieta-asian-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/shikhondo-blue-pieta-cover-english-921315.12.jpg?v=1793282297&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-shrek-2-remastered-nintendo-switch-pre-order",
@@ -2002,7 +2038,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shrek-2-remastered-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/81jsrrfg8sL._SL1500.avif?v=1794927286&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-slain-2-the-beast-within-nintendo-switch-pre-order",
@@ -2019,7 +2055,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/slain-2-the-beast-within-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Slain-2-The-Beast-Within---Nintendo-Switch_6.jpg?v=1794240550&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-sonic-x-shadow-generations-collectors-edition-nintendo-switch-pre-order",
@@ -2036,7 +2072,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sonic-x-shadow-generations-collectors-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/VGP0021407.png?v=1734017537&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-sopa-tale-of-the-stolen-potato-nintendo-switch-pre-order",
@@ -2053,7 +2089,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sopa-tale-of-the-stolen-potato-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/SOPA_NSW_RPFrontCover.jpg?v=1796832752&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-soul-stalker-retro-edition-premium-edition-games-series-9-nintendo-switch-pre-order",
@@ -2070,7 +2106,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/soul-stalker-retro-edition-premium-edition-games-series-9-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/soul-stalker-retro.jpg?v=1726751863&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-soul-stalker-standard-edition-premium-edition-games-series-9-nintendo-switch-pre-order",
@@ -2087,7 +2123,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/soul-stalker-standard-edition-premium-edition-games-series-9-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/soul-stalker-standard.jpg?v=1726751742&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-starvaders-multi-language-nintendo-switch-pre-order",
@@ -2140,7 +2176,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/stasis-bone-totem-standard-edition-nintendo-switch-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/STASIS_ESRB_Switch_2D.png?v=1737475216&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-sunset-hills-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -2153,11 +2189,12 @@
       "language": "Verify",
       "media": "Download code",
       "release": "December 17, 2026",
-      "availability": "Preorder open",
+      "availability": "Stale listing / verify",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sunset-hills-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/sunset-hills-multilanguage-941273.1.jpg?v=1785517706&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-16",
+      "sourceStatus": "Absent from latest source feed; retained for recheck"
     },
     {
       "id": "sw-sunsoft-is-back-retro-game-selection-2-collectors-box-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -2170,11 +2207,11 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 17, 2026",
-      "availability": "Sold out / restock watch",
+      "availability": "Released / listing recheck",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sunsoft-is-back-retro-game-selection-2-collectors-box-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/sunsoft-is-back-retro-game-selection-2-collectors-box-multilan-954653.9.jpg?v=1790689535&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-sunsoft-is-back-retro-game-selection-2-standard-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -2187,11 +2224,11 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 17, 2026",
-      "availability": "Sold out / restock watch",
+      "availability": "Released / listing recheck",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sunsoft-is-back-retro-game-selection-2-standard-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/sunsoft-is-back-retro-game-selection-2-multilanguage-954629.9.jpg?v=1790688796&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-super-woden-gp-podium-edition-nintendo-switch-pre-order",
@@ -2208,7 +2245,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/super-woden-gp-podium-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/VGP0020793.png?v=1725549259&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-taito-milestones-5-eu-import-nintendo-switch-pre-order",
@@ -2225,7 +2262,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/taito-milestones-5-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TaitoM5_Front_NSW.png?v=1793237037&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-tavern-talk-complete-edition-deluxe-edition-eu-import-nintendo-switch-pre-order",
@@ -2242,7 +2279,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/tavern-talk-complete-edition-deluxe-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TAT_NSW_No_Rating.png?v=1778769616&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-tavern-talk-complete-edition-limited-edition-eu-import-nintendo-switch-pre-order",
@@ -2259,7 +2296,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/tavern-talk-complete-edition-limited-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TAT_Mockup_2D_NSW.png?v=1778769379&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-the-grimm-reapress-and-the-drearytale-monster-special-edition-nintendo-switch-pre-order",
@@ -2276,7 +2313,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/the-grimm-reapress-and-the-drearytale-monster-special-edition-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image004_55.jpg?v=1793719728&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-the-legend-of-nayuta-boundless-trails",
@@ -2293,7 +2330,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/the-legend-of-nayuta-boundless-trails",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Nayuta_BoundlessNSW.jpg?v=1777311333&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-touhou-koumakyou-new-classic-the-embodiment-of-scarlet-devil-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -2306,11 +2343,11 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 17, 2026",
-      "availability": "Preorder open",
+      "availability": "Released / listing recheck",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/touhou-koumakyou-new-classic-the-embodiment-of-scarlet-devil-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/touhou-koumakyou-new-classic-the-embodiment-of-scarlet-devil-mu-959415.1.jpg?v=1792504776&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-tumblepop-memories-limited-edition-asian-import-multi-language-nintendo-switch-pre-order",
@@ -2327,7 +2364,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/tumblepop-memories-limited-edition-asian-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/tumblepop-memories-limited-edition-cover-english-950551.14.jpg?v=1787941356&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-tumblepop-memories-asian-import-multi-language-nintendo-switch-pre-order",
@@ -2344,7 +2381,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/tumblepop-memories-asian-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/tumblepop-memories-cover-english-930781.5.jpg?v=1787940896&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-tunche-asian-import-multi-language-nintendo-switch-pre-order",
@@ -2361,7 +2398,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/tunche-asian-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Tunche-2DBoxart-TF.png?v=1794411996&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-turbo-kid-deluxe-edition-premium-edition-games-series-10-nintendo-switch-pre-order",
@@ -2378,7 +2415,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/turbo-kid-deluxe-edition-premium-edition-games-series-10-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/media_20241029_222210_8592850255463815141.png?v=1732549658&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-turbo-kid-retro-edition-premium-edition-games-series-10-nintendo-switch-pre-order",
@@ -2395,7 +2432,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/turbo-kid-retro-edition-premium-edition-games-series-10-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/media_20241029_222210_6289669156290411757.png?v=1732549434&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-turbo-kid-standard-edition-premium-edition-games-series-10-nintendo-switch-pre-order-copy",
@@ -2412,7 +2449,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/turbo-kid-standard-edition-premium-edition-games-series-10-nintendo-switch-pre-order-copy",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/media_20241029_222210_850832547773637336.png?v=1732549271&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-until-then-nintendo-switch-pre-order",
@@ -2429,7 +2466,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/until-then-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/UT_SWITCH_2D-ESRB.png?v=1781098885&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-usonatsu-the-summer-romance-bloomed-from-a-lie-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -2446,7 +2483,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/usonatsu-the-summer-romance-bloomed-from-a-lie-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/usonatsu-the-summer-romance-bloomed-from-a-lie-multilanguage-917597.1.jpg?v=1773192317&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-usonatsu-the-summer-romance-bloomed-from-a-lie-limited-edition-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -2463,7 +2500,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/usonatsu-the-summer-romance-bloomed-from-a-lie-limited-edition-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/usonatsu-the-summer-romance-bloomed-from-a-lie-multilanguage-917597.1.jpg?v=1773192317&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-vengeance-hunters-limited-edition-eu-import-nintendo-switch-pre-order",
@@ -2480,7 +2517,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/vengeance-hunters-limited-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/NSW-Vengeance-Hunters-Collectors-2D-PEGI.png?v=1780672624&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-vengeance-hunters-neo-geo-edition-eu-import-nintendo-switch-pre-order",
@@ -2497,7 +2534,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/vengeance-hunters-neo-geo-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Vengeance-Hunters-NEO-GEO-Promo.png?v=1780672829&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-vengeance-hunters-standard-edition-eu-import-nintendo-switch-pre-order",
@@ -2514,7 +2551,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/vengeance-hunters-standard-edition-eu-import-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/NSW-Vengeance-Hunters-EX-2D-ED-ESP.png?v=1780671715&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-villon-code-nintendo-switch-pre-order",
@@ -2531,7 +2568,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/villon-code-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/VillonCode_NSW_TFrontCover.jpg?v=1789047040&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-wandering-sword-jpn-import-multi-language-nintendo-switch-pre-order",
@@ -2548,7 +2585,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/wandering-sword-jpn-import-multi-language-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/wandering-sword-multilanguage-899471.9.jpg?v=1790620004&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-xenotilt-nintendo-switch-pre-order",
@@ -2565,7 +2602,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/xenotilt-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Xenotilt_NSW_RPFrontCover.jpg?v=1793764010&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "sw-yu-gi-oh-tag-force-nintendo-switch-pre-order",
@@ -2582,7 +2619,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/yu-gi-oh-tag-force-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/YGO_TFMX_SW-2D-A_r5_Large_c5b78382-949f-46f1-bc22-a8da45d0e9f8.png?v=1789416327&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-007-first-light-best-buy",
@@ -2614,7 +2651,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/1000xresist-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/1xR_switch2_packshot_ESRB_front.png?v=1787067943&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-13z-the-zodiac-trials-jpn-import-multi-language-nintendo-switch-2-pre-order",
@@ -2631,7 +2668,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/13z-the-zodiac-trials-jpn-import-multi-language-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/13z-the-zodiac-trials-multilanguage-951633.11.jpg?v=1790620947&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-armatus-nintendo-switch-2-pre-order",
@@ -2648,7 +2685,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/armatus-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Armatus_NS2_TFrontCover.jpg?v=1790823387&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-avatar-legends-the-fighting-game-deluxe-edition-nintendo-switch-2-pre-order",
@@ -2665,7 +2702,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/avatar-legends-the-fighting-game-deluxe-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Packshot_Switch2US_AvatarL_DLX.png?v=1783353298&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-bandit-trap-nintendo-switch-2-pre-order",
@@ -2682,7 +2719,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bandit-trap-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BanditTrap_NS2_RPFrontCover.jpg?v=1763492211&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-bubble-bobble-4-friends-the-baron-is-back-nintendo-switch-2-edition-stardrop-mountain-nintendo-switch-2-pre-order",
@@ -2699,7 +2736,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bubble-bobble-4-friends-the-baron-is-back-nintendo-switch-2-edition-stardrop-mountain-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BB4F_NSW2Edition_Front_ESRB_RP.png?v=1790776951&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-caves-of-qud-nintendo-switch-2-pre-order",
@@ -2716,7 +2753,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/caves-of-qud-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image001_42.jpg?v=1790774893&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-cotton-reboot-eu-import-nintendo-switch-2-pre-order",
@@ -2751,7 +2788,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/croc-2-kingdom-of-the-gobbos-nintendo-switch-2-edition-nintendo-switch-2-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Croc2_NS2_EFrontCover.jpg?v=1792762430&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-croc-legend-of-the-gobbos-platinum-edition-nintendo-switch-2-edition-nintendo-switch-2-pre-order-free-shipping",
@@ -2768,7 +2805,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/croc-legend-of-the-gobbos-platinum-edition-nintendo-switch-2-edition-nintendo-switch-2-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/CrocLegendoftheGobbos_NS2_RPFrontCover.jpg?v=1792762130&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-dispatch-deluxe-edition-nintendo-switch-2-pre-order",
@@ -2785,7 +2822,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dispatch-deluxe-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image003_10_7bba4904-1cb0-4f91-9358-df2a8fb72413.jpg?v=1792677847&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-dokapon-kingdom-connect-2-nintendo-switch-2-pre-order",
@@ -2802,7 +2839,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dokapon-kingdom-connect-2-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Dokapon_2_NS2_RP_Generic_Front_Cover.jpg?v=1797448171&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-dragon-quest-xi-s-gamestop",
@@ -2834,7 +2871,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dread-delusion-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/DreadDelusion_NS2_RPFrontCover.jpg?v=1785253207&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-eternal-anima-nintendo-switch-2-pre-order",
@@ -2851,7 +2888,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/eternal-anima-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/e073b1e9-004f-4d24-b05f-79b42d4fb250.webp?v=1789053701&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-eternal-anima-limited-edition-nintendo-switch-2-pre-order",
@@ -2868,7 +2905,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/eternal-anima-limited-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/739b5119-7fbb-48c9-89c4-1716219e6218.webp?v=1789055691&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-fate-extra-record-nintendo-switch-2-pre-order",
@@ -2885,7 +2922,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/fate-extra-record-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FateExtraRecord_Standard_SWITCH2.png?v=1788446025&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-fate-extra-record-limited-edition-nintendo-switch-2-pre-order",
@@ -2902,7 +2939,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/fate-extra-record-limited-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FateExtraRecord_SWITCH2_LEBOX.png?v=1788446125&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-final-fantasy-vii-revelation-deluxe-best-buy",
@@ -2964,7 +3001,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/go-go-town-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/907372_GO-GOTOWN-Switch2_New.webp?v=1795451201&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-grim-guardians-servants-of-the-dark-limited-edtion-jpn-import-multi-language-nintendo-switch-2-pre-order",
@@ -2981,7 +3018,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/grim-guardians-servants-of-the-dark-limited-edtion-jpn-import-multi-language-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/GAME-0034945.jpg?v=1792765843&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-grim-guardians-servants-of-the-dark-standard-edtion-jpn-import-multi-language-nintendo-switch-2-pre-order",
@@ -2998,7 +3035,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/grim-guardians-servants-of-the-dark-standard-edtion-jpn-import-multi-language-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/GAME-0034946.jpg?v=1792765501&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-hoa-2-nintendo-switch-2-pre-order",
@@ -3015,7 +3052,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/hoa-2-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Hoa2_NS2_RPFrontCover.jpg?v=1783008761&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-house-flipper-2-sakura-dlc-game-key-card-nintendo-switch-2-pre-order",
@@ -3032,7 +3069,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/house-flipper-2-sakura-dlc-game-key-card-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/WhatsApp_Image_2026-09-18_at_2.35.13_AM.jpg?v=1789743577&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-human-fall-flat-nintendo-switch-2-pre-order",
@@ -3049,7 +3086,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/human-fall-flat-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/NSW2-Humanfallflat-2D-ESRB-CA.jpg?v=1784308424&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-human-fall-flat-japan-standard-playasia",
@@ -3095,7 +3132,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/hyrule-warriors-age-of-calamity-definitive-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/81wbJnERDKL._AC_SX679.avif?v=1788988329&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-lego-batman-legacy-dark-knight-best-buy",
@@ -3123,11 +3160,11 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 17, 2026",
-      "availability": "Preorder open",
+      "availability": "Released / listing recheck",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/meccha-chameleon-weiss-edition-jpn-import-multi-language-cart-type-not-confirmed-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/meccha-chameleon-962027.1.jpg?v=1793765231&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-metroid-ravenous-standard-best-buy",
@@ -3174,7 +3211,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/metroid™-ravenous-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/125701-nintendo-switch-2-metroid-ravenous-2000x2000.jpg?v=1788974671&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-mewgenics-vgp-direct",
@@ -3221,7 +3258,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/muramasa-revenant-blades-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Coverslip_NSW2.png?v=1795544039&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-muramasa-revenant-blades-limited-edition-nintendo-switch-2-pre-order",
@@ -3234,11 +3271,11 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "FEBRUARY 4, 2027",
-      "availability": "Preorder open",
+      "availability": "Sold out / restock watch",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/muramasa-revenant-blades-limited-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/MRB-NS2-LE-BOX.jpg?v=1795544188&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-my-friendly-neighborhood-nintendo-switch-2-pre-order",
@@ -3255,7 +3292,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/my-friendly-neighborhood-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/mfn_sw2_retail_copy.webp?v=1793377062&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-ninja-baseball-league-man-bases-loaded-jpn-import-nintendo-switch-2-pre-order",
@@ -3290,7 +3327,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/order-of-the-sinking-star-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/OrderoftheShrinkingStar_NS2_RPFrontCover.jpg?v=1792676877&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-police-simulator-patrol-officers-gold-edition-nintendo-switch-2-pre-order",
@@ -3307,7 +3344,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/police-simulator-patrol-officers-gold-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/NSW2-PoliceSIM-2D-ESRB.png?v=1790095551&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-r-type-dimensions-iii-nintendo-switch-2-pre-order",
@@ -3324,7 +3361,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/r-type-dimensions-iii-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/RD3_RE_ESRB_NSW2_2D.jpg?v=1768434734&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-r-type-dimensions-iii-special-edition-eu-import-ninterndo-switch-2-pre-order-awaiting-cart-confirmation",
@@ -3341,7 +3378,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/r-type-dimensions-iii-special-edition-eu-import-ninterndo-switch-2-pre-order-awaiting-cart-confirmation",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/1.RD3_NSW_2_SE_PS5_Front.png?v=1765395803&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-rain-world-anthology-collectors-edition-nintendo-switch-2-pre-order",
@@ -3358,7 +3395,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/rain-world-anthology-collectors-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Rain_World_Anthology_NS2_E10_CE_Outer_Box.jpg?v=1788741646&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-rain-world-anthology-premium-physical-edition-nintendo-switch-2-pre-order",
@@ -3375,7 +3412,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/rain-world-anthology-premium-physical-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/RainWorldAnthology_NS2_E10_FrontCover.jpg?v=1788741276&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-ravenswatch-nintendo-switch-2-edition-nintendo-switch-2-pre-order",
@@ -3392,7 +3429,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/ravenswatch-nintendo-switch-2-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/71fcUZvMnIL._SL1500.jpg?v=1791780775&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-screenbound-nintendo-switch-2-pre-order",
@@ -3409,7 +3446,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/screenbound-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Screenbound_NS2_RPFrontCover.jpg?v=1782146326&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-sea-of-stars-sunset-edition-nintendo-switch-2-pre-order",
@@ -3426,7 +3463,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sea-of-stars-sunset-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/NSW2-GAME-2D_3D.png?v=1795102186&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-sektori-nintendo-switch-2-pre-order-free-shipping",
@@ -3443,7 +3480,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sektori-nintendo-switch-2-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image002_14.jpg?v=1785253638&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-shenmue-iii-enhanced-nintendo-switch-2-pre-order",
@@ -3460,7 +3497,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shenmue-iii-enhanced-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/SME_RE_ESRB_NSW2_2D.jpg?v=1775666143&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-shenmue-iii-enhanced-collectors-edition-nintendo-switch-2-pre-order",
@@ -3477,7 +3514,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shenmue-iii-enhanced-collectors-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/SM3_Mockup_2D_3D_CE-BOX_NSW.png?v=1773945357&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-shenmue-iii-enhanced-special-edition-nintendo-switch-2-pre-order",
@@ -3494,7 +3531,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shenmue-iii-enhanced-special-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/1.SM3_SE_NSW2Front.png?v=1773944821&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-shikhondo-blue-pieta-limited-edition-asian-import-multi-language-nintendo-switch-2-pre-order",
@@ -3511,7 +3548,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shikhondo-blue-pieta-limited-edition-asian-import-multi-language-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/shikhondo-blue-pieta-limited-edition-cover-english-956373.11.jpg?v=1793283337&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-shikhondo-blue-pieta-asian-import-multi-language-nintendo-switch-2-pre-order",
@@ -3528,7 +3565,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shikhondo-blue-pieta-asian-import-multi-language-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/shikhondo-blue-pieta-cover-english-921317.12.jpg?v=1793282792&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-shin-chan-double-pack-nintendo-switch-2-pre-order",
@@ -3545,7 +3582,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shin-chan-double-pack-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ShinchanDoublepack_ESRB_Front.png?v=1791905542&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-skate-story-nintendo-switch-2-pre-order",
@@ -3562,7 +3599,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/skate-story-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/SkateStory_NS2_RPFrontCover.jpg?v=1796050779&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-spyro-a-realm-beyond-pending-cart-confirmation-nintendo-switch-2-pre-order",
@@ -3579,7 +3616,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/spyro-a-realm-beyond-pending-cart-confirmation-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/71NUhqP70wL._SL1500.jpg?v=1797003950&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-stage-tour-game-kramer®-wireless-guitar-controller-bundle-nintendo-switch-pre-order",
@@ -3596,7 +3633,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/stage-tour-game-kramer®-wireless-guitar-controller-bundle-nintendo-switch-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/SWITCH_2_GAME_BUNDLE_HERO_-_USA.png?v=1787750084&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-stardew-valley-nintendo-switch-2-pre-order",
@@ -3613,7 +3650,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/stardew-valley-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/SDV_S2_packshot_ESRB_front.png?v=1786458256&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-tenebris-somnia-nintendo-switch-2-pre-order",
@@ -3630,7 +3667,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/tenebris-somnia-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image013_1_d7fad0d6-6eff-44b3-b4fa-0d91c4afb88d.jpg?v=1792681545&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-terranigma-nintendo-switch-2-edition-standard-edition-nintendo-switch-2-pre-order",
@@ -3647,7 +3684,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/terranigma-nintendo-switch-2-edition-standard-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Terranigma_NSW2_ESRB_2D_Front.png?v=1789762541&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-binding-of-isaac-repentance-plus-nicalis",
@@ -3679,7 +3716,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/the-immortal-john-triptych-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/The_Immortal_John_Triptych_NS2_RP_Front_Cover.jpg?v=1788278024&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-the-seance-of-blake-manor-nintendo-switch-2-pre-order",
@@ -3696,7 +3733,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/the-seance-of-blake-manor-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image002_50.jpg?v=1790777474&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-thief-the-dark-project-remastered-nintendo-switch-2-edition-standard-edition-nintendo-switch-2-pre-order",
@@ -3713,7 +3750,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/thief-the-dark-project-remastered-nintendo-switch-2-edition-standard-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ThiefDarkProjectRemastered_NSW2_ESRB_Front.png?v=1793595253&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-thief-the-dark-project-remastered-nintendo-switch-2-edition-steelbook®-edition-nintendo-switch-2-pre-order",
@@ -3730,7 +3767,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/thief-the-dark-project-remastered-nintendo-switch-2-edition-steelbook®-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ThiefDarkProjectRemastered_NSW2_ESRB_Front_ee806bde-85d8-41f8-8856-c2b179aa4f80.png?v=1793595419&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-thief-the-dark-project-remastered-nintendo-switch-2-edition-trapezoid-edition-nintendo-switch-2-pre-order",
@@ -3747,7 +3784,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/thief-the-dark-project-remastered-nintendo-switch-2-edition-trapezoid-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TrapezoidBox.png?v=1793596030&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-toem-2-nintendo-switch-2-pre-order",
@@ -3764,7 +3801,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/toem-2-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image002_2_32e70a74-8386-414d-8683-c07220474558.jpg?v=1796051016&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-tomb-raider-legacy-of-atlantis-best-buy",
@@ -3792,11 +3829,11 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 17, 2026",
-      "availability": "Preorder open",
+      "availability": "Released / listing recheck",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/touhou-koumakyou-new-classic-the-embodiment-of-scarlet-devil-jpn-import-multi-language-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/touhou-koumakyou-new-classic-the-embodiment-of-scarlet-devil-mu-959417.8.jpg?v=1792505669&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-unbeatable-breakout-edition-nintendo-switch-2-pre-order",
@@ -3813,7 +3850,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/unbeatable-breakout-edition-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/UNBEATABLE_NS2_TFrontCover.jpg?v=1783437118&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-wandering-sword-nintendo-switch-2-edition-jpn-import-multi-language-nintendo-switch-2-pre-order",
@@ -3830,7 +3867,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/wandering-sword-nintendo-switch-2-edition-jpn-import-multi-language-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/wandering-sword-multilanguage-899473.9.jpg?v=1790620228&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-warhammer-40-000-dark-heresy-nintendo-switch-2-pre-order",
@@ -3847,7 +3884,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/warhammer-40-000-dark-heresy-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/71JHBwBZD9L._SL1500.jpg?v=1795619346&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-xenoblade-chronicles-3-nintendo-switch-2-edition-nintendo-switch-2-pre-order",
@@ -3882,7 +3919,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/xenotilt-nintendo-switch-2-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Xenotilt_NS2_RPFrontCover.jpg?v=1793764010&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "s2-yugioh-tag-force-gx-best-buy",
@@ -3914,7 +3951,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bot-gaiden-steelbook-edition-premium-edition-games-series-9-playstation-4-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/bot-gaiden-ps4-standard.jpg?v=1723734587&width=560&format=jpg",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "ps5Url": "https://videogamesplus.ca/products/bot-gaiden-steelbook-edition-premium-edition-games-series-9-playstation-5-pre-order"
     },
     {
@@ -3932,7 +3969,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/hyperspace-neptunia-unlimited-playstation-4-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/HyperspaceNepUnlimited_PS4_RPFrontCover.jpg?v=1793983285&width=560&format=jpg",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "ps5Url": "https://videogamesplus.ca/products/hyperspace-neptunia-unlimited-playstation-5-pre-order"
     },
     {
@@ -3950,7 +3987,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/villon-code-playstation-4-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/VillonCode_PS4_TFrontCover.jpg?v=1789047041&width=560&format=jpg",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "ps5Url": "https://videogamesplus.ca/products/villon-code-playstation-5-pre-order"
     },
     {
@@ -3968,7 +4005,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/1000xresist-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/1xR_PS5_packshot_ESRB_front.png?v=1787068095&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-13z-the-zodiac-trials-jpn-import-multi-language-playstation-5-pre-order",
@@ -3985,7 +4022,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/13z-the-zodiac-trials-jpn-import-multi-language-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/13z-the-zodiac-trials-multilanguage-951629.13.jpg?v=1790621701&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-a-red-walking-robot-eu-import-playstation-5-pre-order",
@@ -4002,7 +4039,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/a-red-walking-robot-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/A-REDPS52DProvisionalPackshot.png?v=1763662902&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-abathor-ultimate-extra-edition-playstation-5-pre-order",
@@ -4041,6 +4078,23 @@
       "sourceStatus": "Absent from latest source feed; retained for recheck"
     },
     {
+      "id": "ps-aliens-fireteam-elite-2-playstation-5-pre-order",
+      "platformKey": "ps",
+      "platform": "PlayStation 5",
+      "title": "Aliens: Fireteam Elite 2",
+      "rawTitle": "Aliens: Fireteam Elite 2 - Playstation 5 (PRE-ORDER)",
+      "edition": "Standard",
+      "region": "North America",
+      "language": "Verify",
+      "media": "Physical media · verify",
+      "release": "MARCH 9, 2027",
+      "availability": "Preorder open",
+      "seller": "Video Games Plus",
+      "url": "https://videogamesplus.ca/products/aliens-fireteam-elite-2-playstation-5-pre-order",
+      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/AFE2_PS5_2D_ESRB.png?v=1797527704&width=560&format=jpg",
+      "verified": "2026-12-17"
+    },
+    {
       "id": "ps-apidya-special-eu-import-limited-edition-playstation-5-pre-order",
       "platformKey": "ps",
       "platform": "PlayStation 5",
@@ -4055,7 +4109,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/apidya-special-eu-import-limited-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/GAME_ST_PACKSHOT_PS5_ST8_REGION_LANGUAGE__RGB_YYYYMMDD_1800x1800_e623f024-9f0a-4279-bfae-634d51bd1114.png?v=1781637903&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-apidya-special-eu-import-special-edition-playstation-5-pre-order",
@@ -4072,7 +4126,41 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/apidya-special-eu-import-special-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/1.SM3_SE_PS5Front_1_1800x1800_febbb76e-36e0-48ee-9c10-5dafd7ad255f.png?v=1781638004&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
+    },
+    {
+      "id": "ps-arctic-awakening-collectors-edition-eu-import-playstation-5-pre-order",
+      "platformKey": "ps",
+      "platform": "PlayStation 5",
+      "title": "Arctic Awakening [Collector's Edition] [EU Import]",
+      "rawTitle": "Arctic Awakening [Collector's Edition] [EU Import] - Playstation 5 (PRE-ORDER)",
+      "edition": "Collector",
+      "region": "Europe import",
+      "language": "Verify",
+      "media": "Physical media · verify",
+      "release": "FEBRUARY 27, 2027",
+      "availability": "Preorder open",
+      "seller": "Video Games Plus",
+      "url": "https://videogamesplus.ca/products/arctic-awakening-collectors-edition-eu-import-playstation-5-pre-order",
+      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Arctic_Awakening_Collector_s_Edition_PS5_3D_Provisional_Packshot.png?v=1797520034&width=560&format=jpg",
+      "verified": "2026-12-17"
+    },
+    {
+      "id": "ps-arctic-awakening-standard-edition-eu-import-playstation-5-pre-order",
+      "platformKey": "ps",
+      "platform": "PlayStation 5",
+      "title": "Arctic Awakening [Standard Edition] [EU Import]",
+      "rawTitle": "Arctic Awakening [Standard Edition] [EU Import] - Playstation 5 (PRE-ORDER)",
+      "edition": "Standard",
+      "region": "Europe import",
+      "language": "Verify",
+      "media": "Physical media · verify",
+      "release": "FEBRUARY 27, 2027",
+      "availability": "Preorder open",
+      "seller": "Video Games Plus",
+      "url": "https://videogamesplus.ca/products/arctic-awakening-standard-edition-eu-import-playstation-5-pre-order",
+      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Arctic_Awakening_PS5_2D_Provisional_Packshot.png?v=1797519711&width=560&format=jpg",
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-armatus-playstation-5-pre-order",
@@ -4089,7 +4177,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/armatus-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Armatus_PS5_TFrontCover.jpg?v=1790823387&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-arranger-a-role-puzzling-adventure-playstation-5-pre-order",
@@ -4106,7 +4194,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/arranger-a-role-puzzling-adventure-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image002_48.jpg?v=1786632790&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-astonishia-story-special-edition-playstation-5-pre-order",
@@ -4123,7 +4211,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/astonishia-story-special-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image002_52.jpg?v=1790864290&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-astral-ascent-stellar-edition-collectors-edition-playstation-5-pre-order-free-shipping",
@@ -4140,7 +4228,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/astral-ascent-stellar-edition-collectors-edition-playstation-5-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/CE_CONTENU_PS5_RETAIL.png?v=1745935570&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-astral-ascent-stellar-edition-standard-edition-playstation-5-pre-order-free-shipping",
@@ -4157,7 +4245,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/astral-ascent-stellar-edition-standard-edition-playstation-5-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5_Game_Case_Mockup_ASTRAL_ST.png?v=1745935570&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-atelier-karia-the-night-kingdom-the-guide-of-memories-playstation-5-pre-order",
@@ -4174,7 +4262,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/atelier-karia-the-night-kingdom-the-guide-of-memories-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image009_1_e773379d-b4cb-4878-9b7f-1f76e06909c6.jpg?v=1789134799&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-atomic-owl-deluxe-edition-asian-import-multi-language-playstation-5-pre-order",
@@ -4263,7 +4351,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/avatar-legends-the-fighting-game-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Packshot_PS5US_AvatarL_STD_BL.png?v=1783352633&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-avatar-legends-the-fighting-game-deluxe-edition-playstation-5-pre-order",
@@ -4280,7 +4368,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/avatar-legends-the-fighting-game-deluxe-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Packshot_PS5US_AvatarL_DLX.png?v=1783353037&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-backrooms-level-x-deluxe-editioneu-import-playstation-5-pre-order",
@@ -4315,7 +4403,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bandit-trap-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BanditTrap_PS5_RPFrontCover.jpg?v=1763492063&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-baptiste-collectors-edition-eu-imort-playstation-5-pre-order",
@@ -4332,7 +4420,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/baptiste-collectors-edition-eu-imort-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Baptiste_Collectors_Edition_PS5_3D_Provisional_Packshot.png?v=1796921221&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-baptiste-standard-edition-eu-imort-playstation-5-pre-order",
@@ -4349,7 +4437,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/baptiste-standard-edition-eu-imort-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BaptistePS52DProvisionalPackshot.png?v=1796920887&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-birdcage-deluxe-playstation-5-pre-order",
@@ -4366,7 +4454,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/birdcage-deluxe-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Birdcage_Slipcase.png?v=1762442299&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-birdcage-standard-playstation-5-pre-order",
@@ -4383,7 +4471,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/birdcage-standard-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Birdcage_ps5cover.png?v=1762442299&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-bloodrayne-definitive-collection-deluxe-edition-eu-import-ps5-pre-order",
@@ -4400,7 +4488,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bloodrayne-definitive-collection-deluxe-edition-eu-import-ps5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BRD_Mockup_2D_BOX_GAME-PS5.png?v=1774550101&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-bloodrayne-definitive-collection-limited-edition-eu-import-playstation-5-pre-order",
@@ -4417,7 +4505,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bloodrayne-definitive-collection-limited-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BRD_Mockup_2D_PS5.png?v=1774549519&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-bot-gaiden-steelbook-edition-premium-edition-games-series-9-playstation-5-pre-order",
@@ -4434,7 +4522,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bot-gaiden-steelbook-edition-premium-edition-games-series-9-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/bot-gaiden-ps5-standard.jpg?v=1723734756&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-bread-fred-limited-edition-eu-import-playstation-5-pre-order",
@@ -4451,7 +4539,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/bread-fred-limited-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BAF_Mockup_2D_PS5.png?v=1785361046&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-broken-sword-the-smoking-mirror-reforged-playstation-5-pre-order",
@@ -4468,7 +4556,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/broken-sword-the-smoking-mirror-reforged-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BrokenSword_PS5_RPFrontCover.jpg?v=1784820084&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-caladrius-2-dark-element-asian-import-multi-language-deluxe-edition-playstation-5-pre-order",
@@ -4485,7 +4573,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/caladrius-2-dark-element-asian-import-multi-language-deluxe-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/caladrius-2-dark-element-deluxe-edition-multilanguage-cover-e-949129.5.jpg?v=1787858961&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-caladrius-2-dark-element-asian-import-multi-language-standard-edition-playstation-5",
@@ -4502,7 +4590,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/caladrius-2-dark-element-asian-import-multi-language-standard-edition-playstation-5",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/caladrius-2-dark-element-multilanguage-cover-english-931381.6.jpg?v=1787858555&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-city-hunter-standard-edition-eu-import-playstation-5-pre-order",
@@ -4519,7 +4607,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/city-hunter-standard-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Screenshot_2025-09-26_100659.png?v=1758895633&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-contruction-simulator-evolution-playstation-5-pre-order",
@@ -4536,7 +4624,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/contruction-simulator-evolution-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5-2D-ESRB_ENG_FR.png?v=1776451674&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-corpse-party-2-darkness-distortion-playstation-5-pre-order",
@@ -4553,7 +4641,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/corpse-party-2-darkness-distortion-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/81fKiCu26ZL._SL1500.jpg?v=1756216884&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-corpse-party-2-darkness-distortion-ayames-mercy-limited-edition-playstation-5-pre-order",
@@ -4570,7 +4658,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/corpse-party-2-darkness-distortion-ayames-mercy-limited-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/81GqP9uSbxL._SL1500.jpg?v=1756216884&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-cotton-reboot-eu-import-playstation-5-pre-order",
@@ -4623,7 +4711,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/croc-2-kingdom-of-the-gobbos-playstation-5-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Croc2_PS5_EFrontCover.jpg?v=1792762430&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-croc-legend-of-the-gobbos-platinum-edition-playstation-5",
@@ -4640,7 +4728,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/croc-legend-of-the-gobbos-platinum-edition-playstation-5",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image001_11.jpg?v=1797280082&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-cult-of-the-lamb-collector-s-edition-playstation-5-pre-order",
@@ -4657,7 +4745,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/cult-of-the-lamb-collector-s-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/CultOfLambPREMIUMEDITIONBEAUTYSHOTPS5-ESRB.png?v=1785432391&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-damon-and-baby-playstation-5-pre-order",
@@ -4674,7 +4762,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/damon-and-baby-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/DamonandBaby_PS5_RPFrontCover.jpg?v=1784563995&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-danganronpa-2x2-psycho-tropical-vacation-package-edition-playstation-5-pre-order",
@@ -4691,7 +4779,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/danganronpa-2x2-psycho-tropical-vacation-package-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TBT_glamshot_LE_PS5_NA_2.jpg?v=1789051167&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-danganronpa-2x2-standard-edition-playstation-5-pre-order",
@@ -4708,7 +4796,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/danganronpa-2x2-standard-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TBT_Retail_SE_PS5_NA_2.jpg?v=1789051146&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dark-mass-llimited-edtion-playstation-5-pre-order",
@@ -4725,7 +4813,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dark-mass-llimited-edtion-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/COLECCIONISTA-FRONTAL-2D-ESRB.jpg?v=1780775397&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dark-mass-standard-edtion-playstation-5-pre-order",
@@ -4742,7 +4830,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dark-mass-standard-edtion-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ESRBFRONTAL3D.png?v=1780775195&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-darkenstein-3d-directors-cut-premium-edition-eu-import-playstation-5-pre-order",
@@ -4759,7 +4847,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/darkenstein-3d-directors-cut-premium-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/a04b17_11bde765624b445c8bdb4c4a6b96f9fb_mv2.jpg?v=1795290460&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dead-end-city-pegi-import-playstation-5-pre-order-free-shipping",
@@ -4776,7 +4864,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dead-end-city-pegi-import-playstation-5-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/DEC_2D_Inlay_Front.png?v=1715871089&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-deer-boy-playstation-5-pre-order",
@@ -4793,7 +4881,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/deer-boy-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/DeerandBoy_PS5_2D_ESRB.png?v=1764870483&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dinobreak-extra-edition-playstation-5-pre-order",
@@ -4810,7 +4898,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dinobreak-extra-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Dinobreak_PS5-Extra_box.png?v=1793324011&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dinobreak-standard-edition-playstation-5-pre-order",
@@ -4827,7 +4915,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dinobreak-standard-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Dinobreak_PS5-standard_cover_2d.png?v=1793323774&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dispatch-deluxe-edition-playstation-5-pre-order",
@@ -4844,7 +4932,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dispatch-deluxe-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image002_15_5e10e706-d91a-4f8c-841c-ecca6b48f383.jpg?v=1792677793&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dragon-ball-xenoverse-3-playstation-5-pre-order",
@@ -4861,7 +4949,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dragon-ball-xenoverse-3-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Temp_PCKSHT_2D_CF_LL_002_PS5.png?v=1776694391&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dragon-quest-monsters-the-withered-world-playstation-5-pre-order",
@@ -4896,7 +4984,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dread-delusion-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/DreadDelusion_PS5_RPFrontCover.jpg?v=1785253208&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dualsense-wireless-controller-zct2-emerald-green-playstation-5-pre-order",
@@ -4913,7 +5001,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dualsense-wireless-controller-zct2-emerald-green-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/79bc4714-dd71-43f3-925a-7a5cf3576241.932409a38838466d10ba5f4728492235.avif?v=1794337192&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dualsense-wireless-controller-zct2-flare-orange-playstation-5-pre-order",
@@ -4930,7 +5018,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dualsense-wireless-controller-zct2-flare-orange-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/c03c870b-e252-4a3a-8726-b8e6ec6b8a7c.caa9533fa211c3a4612a0839ef48ef3e.avif?v=1794337337&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dualsense-wireless-controller-zct2-graphite-gray-playstation-5-pre-order",
@@ -4947,7 +5035,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dualsense-wireless-controller-zct2-graphite-gray-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/89ff4cbc-215e-42ea-8272-dd026829c852.45dd451edc0409e132208851b90b407d.avif?v=1794337552&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dungeon-drafters-special-edition-playstation-5-pre-order-free-shipping",
@@ -4964,7 +5052,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dungeon-drafters-special-edition-playstation-5-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Mockup_DD_ESRB_PS5XNSW_SPECIAL_EDITION_WITHOUT.png?v=1731424604&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dungeon-drafters-standard-edition-playstation-5-pre-order-free-shipping",
@@ -4981,7 +5069,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dungeon-drafters-standard-edition-playstation-5-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5_all_Packshot_DD_FRONT.png?v=1731424033&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-dying-light-the-beast-definitive-edition-retail-version-eu-import-playstation-5-pre-order",
@@ -4998,7 +5086,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/dying-light-the-beast-definitive-edition-retail-version-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/DyingLight-TheBeast-PS_PS-Gamecase.png?v=1792178750&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-easy-delivery-co-playstation-5-pre-order",
@@ -5015,7 +5103,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/easy-delivery-co-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/EasyDeliveryCo._PS5_RPFrontCover.jpg?v=1785254801&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-echo-weaver-asian-import-multi-language-playstation-5-pre-order",
@@ -5032,7 +5120,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/echo-weaver-asian-import-multi-language-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5_ASI_EchoWeaver_2DPackshot.png?v=1794583432&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-edge-of-memories-playstation-5-pre-order",
@@ -5067,7 +5155,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/elypse-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/VGP0020380.png?v=1720622476&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-endless-legend-ii-collectors-edition-playstation-5-pre-order",
@@ -5084,7 +5172,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/endless-legend-ii-collectors-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/EL2_Mockup_2D_CE-BOX_GAME.png?v=1786467072&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-endless-legend-ii-limited-edition-playstation-5-pre-order",
@@ -5101,7 +5189,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/endless-legend-ii-limited-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/EL2_Mockup_2D_PS5-LE-ESRB.png?v=1786466810&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-eternal-anima-playstation-5-pre-order",
@@ -5118,7 +5206,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/eternal-anima-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/bfecc060-44d1-49b5-9330-2de2ccb8aba2.webp?v=1789055469&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-eternal-anima-limited-edition-playstation-5-pre-order",
@@ -5135,7 +5223,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/eternal-anima-limited-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/331e06d0-3cd3-463a-93da-309b14d4ef38.webp?v=1789055583&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-evil-inside-revisited-eu-import-playstation-5-pre-order",
@@ -5152,7 +5240,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/evil-inside-revisited-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/a04b17_844a466bd8cc4d32b20de2331e3b96fb_mv2.png?v=1794582024&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-exodus-playstation-5-pre-order",
@@ -5169,7 +5257,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/exodus-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5-EXODUS-2D-ESRB-CA.png?v=1797010465&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-fable-playstation-5-pre-order",
@@ -5186,7 +5274,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/fable-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/8145Qn_jpL._SL1500.jpg?v=1780944956&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-fall-up-playstation-5-pre-order",
@@ -5203,7 +5291,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/fall-up-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FallUp_PS5_EFrontCover.jpg?v=1796270695&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-fallen-city-brawl-limited-special-edition-playstation-5-pre-order",
@@ -5220,7 +5308,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/fallen-city-brawl-limited-special-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/71beRS07-uL._SL1500.jpg?v=1796152385&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-farlands-collectors-edition-eu-import-playstation-5-pre-order",
@@ -5237,7 +5325,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/farlands-collectors-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Farlands_Collector_s_PS5_Packshot.png?v=1790985171&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-farlands-standard-edition-eu-import-playstation-5",
@@ -5254,7 +5342,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/farlands-standard-edition-eu-import-playstation-5",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FarlandsPS52DProvisionalPackshot.png?v=1790984809&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-farming-simulator-25-beans-alpacas-edition-playstation-5-pre-order",
@@ -5271,7 +5359,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/farming-simulator-25-beans-alpacas-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/81RbdVoXYkL._AC_SL1500.avif?v=1789412183&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-fate-extra-record-playstation-5-pre-order",
@@ -5288,7 +5376,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/fate-extra-record-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FateExtraRecord_Standard_PS5.png?v=1788445917&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-fate-extra-record-limited-edition-playstation-5-pre-order",
@@ -5305,7 +5393,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/fate-extra-record-limited-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FateExtraRecord_PS5_LEBOX.png?v=1788446498&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-final-fantasy-vii-revelation-day-one-best-buy",
@@ -5337,7 +5425,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/final-fantasy-vii-revelation-day-one-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FINengp.jpg?v=1788469858&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-final-fantasy-vii-revelation-deluxe-edition-playstation-5-pre-order",
@@ -5354,7 +5442,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/final-fantasy-vii-revelation-deluxe-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ffp.jpg?v=1788468766&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-final-kick-football-legends-playstation-5-pre-order",
@@ -5366,12 +5454,12 @@
       "region": "North America",
       "language": "Verify",
       "media": "Physical media · verify",
-      "release": "JANUARY 26, 2027",
+      "release": "FEBRUARY 16, 2027",
       "availability": "Preorder open",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/final-kick-football-legends-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FinalKicksPS5.png?v=1770824461&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-football-manager-27-playstation-5-pre-order",
@@ -5388,7 +5476,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/football-manager-27-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FM27_Packshot_PS5_FLT_v04.png?v=1793312283&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-forgotten-memories-slipcase-edition-eu-import-playstation-5-pre-order",
@@ -5405,7 +5493,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/forgotten-memories-slipcase-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/3405172_c4d1b861d4af.png?v=1759332980&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-forza-horizon-6-playstation-5-pre-order",
@@ -5422,7 +5510,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/forza-horizon-6-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image003_15.jpg?v=1791493107&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-gigasword-playstation-5-pre-order",
@@ -5439,7 +5527,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/gigasword-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/GIGASWORD_PS5_E10_FrontCover.jpg?v=1796741404&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-go-go-town-playstation-5-pre-order",
@@ -5456,7 +5544,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/go-go-town-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/907374_GO-GO_TOWN_-_PS5_New.webp?v=1795451440&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-gobliiins-collection-eu-import-collectors-edition-playstation-5-pre-order",
@@ -5473,7 +5561,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/gobliiins-collection-eu-import-collectors-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/GobliiinsCollection_PS5_CollectorPS5_BOX.png?v=1779910562&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-god-of-war-laufey-playstation-5-pre-order",
@@ -5490,7 +5578,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/god-of-war-laufey-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5_GOWL_PKART_CA_260902.png?v=1790690092&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-god-of-war-laufey-kratos-plush-bundle-playstation-5-pre-order",
@@ -5507,7 +5595,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/god-of-war-laufey-kratos-plush-bundle-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5_GOWL_PKART_CA_260902.jpg?v=1790690531&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-grand-theft-auto-vi-code-box-best-buy",
@@ -5539,7 +5627,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/grave-seasons-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/GS_PS5_ESRB_2D.png?v=1796319114&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-grim-trials-playstation-5-pre-order",
@@ -5556,7 +5644,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/grim-trials-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/GrimTrials_PS5_TFrontCover.jpg?v=1790093610&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-gundam-rogue-orbit-launch-edition-playstation-5-pre-order",
@@ -5573,7 +5661,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/gundam-rogue-orbit-launch-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/BRISK_GRO_PCKSHT_LaunchEdition_2D_CF_LL_001_PS5.png?v=1788450513&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-gunfire-reborn-ps5",
@@ -5590,7 +5678,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/gunfire-reborn-ps5",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/products/VGP0017038.png?v=1678129250&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-hazard-levels-deluxe-edition-playstation-5-pre-order",
@@ -5607,7 +5695,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/hazard-levels-deluxe-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/HazardLevels_PS5_RPFrontCover.jpg?v=1794415637&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction-standard-edition-playstation-5-pre-order",
@@ -5624,7 +5712,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction-standard-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/He-Man_MotU_Dragon_Pearl_PS5_2D_Front_ESRB.png?v=1791778308&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-high-school-dirty-secrets-limited-jpn-import-multi-language-playstation-5-pre-order",
@@ -5677,7 +5765,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/hoa-2-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Hoa2_PS5_RPFrontCover.jpg?v=1783008761&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-hotel-barcelona-collectors-edition-playstation-5-pre-order",
@@ -5694,7 +5782,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/hotel-barcelona-collectors-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/KH103_BEAUTY_ESRB.jpg?v=1762441727&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-house-1-2-playstation-5-pre-order-1",
@@ -5711,7 +5799,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/house-1-2-playstation-5-pre-order-1",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/HOUSE_ps5_variant_copy.webp?v=1793376780&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-hyperspace-neptunia-unlimited-playstation-5-pre-order",
@@ -5728,7 +5816,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/hyperspace-neptunia-unlimited-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/HyperspaceNepUnlimited_PS5_RPFrontCover.jpg?v=1793983285&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-i-am-your-beast-playstation-5-pre-order",
@@ -5745,7 +5833,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/i-am-your-beast-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image004_56.jpg?v=1794595741&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-is-this-seat-taken-playstation-5-pre-order",
@@ -5762,7 +5850,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/is-this-seat-taken-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/IsThisSeatTaken_PS5_RPFrontCover.jpg?v=1788278518&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-joe-mac-retro-collection-rock-edition-eu-import-playstation-5-pre-order",
@@ -5779,7 +5867,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/joe-mac-retro-collection-rock-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/COLLECTOR_RAG_PS5.png?v=1787863333&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-joe-mac-retro-collection-standard-edition-eu-import-playstation-5-pre-order",
@@ -5796,7 +5884,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/joe-mac-retro-collection-standard-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5_2D_Game_Case_Mockup_Joe_Mac_RAG_roti.png?v=1787862481&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-kitaria-fables-2-playstation-5-pre-order",
@@ -5813,7 +5901,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/kitaria-fables-2-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/KitariaFables2_PS5_ESRB_Front.jpg?v=1792155235&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-lords-of-the-fallen-ii-playstation-5-pre-order",
@@ -5830,7 +5918,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/lords-of-the-fallen-ii-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/34a6f3d1-0ec8-4749-a187-52a0e699c774.jpg?v=1797009862&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-lufia-i-ii-the-sinistrals-saga-standard-edition-playstation-5-pre-order",
@@ -5847,7 +5935,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/lufia-i-ii-the-sinistrals-saga-standard-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Lufia_PS5_2D_Front_ESRB.png?v=1796132973&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-mago-hyperdelicious-edition-gourmet-box-edition-playstation-5-pre-order",
@@ -5864,7 +5952,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/mago-hyperdelicious-edition-gourmet-box-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Caja-COL-PS5-LADEADO-3D-ESRB.jpg?v=1779208526&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-mago-hyperdelicious-edition-standard-edition-playstation-5-pre-order",
@@ -5881,7 +5969,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/mago-hyperdelicious-edition-standard-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5-FRONTAL-3D-ESRB.png?v=1779207473&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-mediterranea-inferno-playstation-5-pre-order",
@@ -5898,7 +5986,41 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/mediterranea-inferno-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/MediterraneaInferno_PS5_RPFrontCover.jpg?v=1788279075&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
+    },
+    {
+      "id": "ps-mega-man-dual-override-deluxe-edition-playstation-5-pre-order",
+      "platformKey": "ps",
+      "platform": "PlayStation 5",
+      "title": "Mega Man: Dual Override [Deluxe Edition]",
+      "rawTitle": "Mega Man: Dual Override [Deluxe Edition] - Playstation 5 (PRE-ORDER)",
+      "edition": "Complete / Deluxe",
+      "region": "North America",
+      "language": "Verify",
+      "media": "Physical media · verify",
+      "release": "APRIL 23, 2027",
+      "availability": "Preorder open",
+      "seller": "Video Games Plus",
+      "url": "https://videogamesplus.ca/products/mega-man-dual-override-deluxe-edition-playstation-5-pre-order",
+      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/WhatsApp_Image_2026-12-17_at_9.08.19_AM.jpg?v=1797516757&width=560&format=jpg",
+      "verified": "2026-12-17"
+    },
+    {
+      "id": "ps-mega-man-dual-override-playstation-5-pre-order",
+      "platformKey": "ps",
+      "platform": "PlayStation 5",
+      "title": "Mega Man: Dual Override [Standard Edition]",
+      "rawTitle": "Mega Man: Dual Override [Standard Edition] - Playstation 5 (PRE-ORDER)",
+      "edition": "Standard",
+      "region": "North America",
+      "language": "Verify",
+      "media": "Physical media · verify",
+      "release": "APRIL 23, 2027",
+      "availability": "Preorder open",
+      "seller": "Video Games Plus",
+      "url": "https://videogamesplus.ca/products/mega-man-dual-override-playstation-5-pre-order",
+      "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ORION_PKSHT_FT_FRCAN.png?v=1797525339&width=560&format=jpg",
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-melty-blood-twi-lumina-limited-edition-jpn-import-multi-language-playstation-5-pre-order",
@@ -5915,7 +6037,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/melty-blood-twi-lumina-limited-edition-jpn-import-multi-language-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ps56-melty-le.jpg?v=1795794465&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-melty-blood-twi-lumina-standard-edition-jpn-import-multi-language-playstation-5-pre-order",
@@ -5932,7 +6054,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/melty-blood-twi-lumina-standard-edition-jpn-import-multi-language-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/melty-blood-twilumina-multilanguage-929111.8.jpg?v=1795794301&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-metal-suits-counter-attack-standard-edition-playstation-5-pre-order",
@@ -5949,7 +6071,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/metal-suits-counter-attack-standard-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5_all_Packshot_METAL_SUITS.png?v=1753986199&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-metro-2039-best-buy",
@@ -5981,7 +6103,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/morsels-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image001_44.jpg?v=1790777673&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-muramasa-revenant-blades-playstation-5-pre-order-free-shipping",
@@ -5998,7 +6120,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/muramasa-revenant-blades-playstation-5-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Coverslip_PS5.png?v=1795543986&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-muramasa-revenant-blades-limited-edition-playstation-5-pre-order",
@@ -6015,7 +6137,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/muramasa-revenant-blades-limited-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/MRB-PS5-LE-BOX.jpg?v=1795544142&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-my-friendly-neighborhood-playstation-5-pre-order",
@@ -6032,7 +6154,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/my-friendly-neighborhood-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/mfn_ps5_retail_copy.webp?v=1793376987&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-ninja-baseball-league-man-bases-loaded-jpn-import-playstation-5-pre-order",
@@ -6063,11 +6185,11 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 17, 2026",
-      "availability": "Preorder open",
+      "availability": "Released / listing recheck",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/no-umbrellas-allowed-asian-english-cover-import-multi-language-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5ASINoUmbrellasAllowedPackshot2D.png?v=1796057502&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-nocturnal-playstation-5-free-shipping-pre-order",
@@ -6084,7 +6206,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/nocturnal-playstation-5-free-shipping-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5_NOCTURNAL_2D_Inlay_Front.png?v=1712688174&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-oh-demon-fix-my-tv-eu-import-playstation-5-pre-order",
@@ -6119,7 +6241,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/operation-highjump-the-fall-of-berlin-collectors-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/OH_Berlin_-_Collector_s_PS5_Packshot.png?v=1771337294&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-operation-highjump-the-fall-of-berlin-eu-import-playstation-5-pre-order",
@@ -6136,7 +6258,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/operation-highjump-the-fall-of-berlin-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/OH_Berlin_PS5_2D_Provisional_Packshot.png?v=1771337294&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-order-13-eu-import-playstation-5-pre-order",
@@ -6171,7 +6293,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/order-of-the-sinking-star-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/OrderoftheShrinkingStar_PS5_RPFrontCover.jpg?v=1792676877&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-overthrown-playstation-5-pre-order",
@@ -6188,7 +6310,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/overthrown-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Overthrown_PS5_Packshots_2D_1.png?v=1780932015&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-pacific-drive-playstation-5-pre-order",
@@ -6205,7 +6327,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/pacific-drive-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PD_PS5_2D_ESRB.png?v=1753285275&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-paper-trail-playstation-5-pre-order",
@@ -6222,7 +6344,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/paper-trail-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PaperTrail_PS5_EFrontCover.jpg?v=1758821209&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-parasol-superstars-limited-edition-eu-import-playstation-5-pre-order",
@@ -6239,7 +6361,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/parasol-superstars-limited-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PSS-Parasol-super-stars-spica-adventure-Playstation-5-PS5-Limited-Edition-Physical-Copy-Box-Art-2D_1800x1800_dfdbeaa3-eb1f-4100-a4a5-6d90dfc2e257.png?v=1747419488&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-parasol-superstars-special-limited-edition-eu-import-playstation-5-pre-order",
@@ -6256,7 +6378,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/parasol-superstars-special-limited-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/1.PSS_Parasol_Superstars_PS5_SE_NEU_1800x1800_363209b0-78fe-4311-9a72-777a9e9693d4.png?v=1747419673&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-peak-playstation-5-pre-order",
@@ -6291,7 +6413,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/persona-4-revival-collectors-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Progress_US_Glamshot_CollectorsEdition_16x9_Multi.png?v=1780940998&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-persona-4-revival-standard-edition-playstation-5-pre-order",
@@ -6308,7 +6430,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/persona-4-revival-standard-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Progress_PS5_US_3D_PACKSHOT.png?v=1780940750&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-planted-playstation-5-pre-order",
@@ -6343,7 +6465,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/projekt-z-beyond-order-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/VGP0020162.png?v=1717771613&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-promise-mascot-agency-playstation-5-pre-order",
@@ -6396,7 +6518,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/r-type-dimensions-iii-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/RD3_RE_ESRB_PS5_2D.jpg?v=1768434856&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-r-type-dimensions-iii-special-edition-eu-import-playstation-5-pre-order",
@@ -6413,7 +6535,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/r-type-dimensions-iii-special-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/1.RD3_NSW_2_SE_PS5_Front-1.png?v=1765395873&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-rain-world-anthology-collectors-edition-playstation-5-pre-order",
@@ -6430,7 +6552,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/rain-world-anthology-collectors-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Rain_World_Anthology_PS5_E10_CE_Outer_Box.jpg?v=1788741645&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-rain-world-anthology-premium-physical-edition-playstation-5-pre-order",
@@ -6447,7 +6569,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/rain-world-anthology-premium-physical-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/RainWorldAnthology_PS5_E10_FrontCover.jpg?v=1788741276&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-rayman-legends-retold-launch-edition-playstation-5-pre-order",
@@ -6482,7 +6604,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/resistor-ps5",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/RACE-PS4-ESRB-Front.jpg?v=1689695862&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-river-city-girls-perfect-attendance-collection-eu-import-playstation-5-pre-order",
@@ -6499,7 +6621,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/river-city-girls-perfect-attendance-collection-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5_Front_Pegi.png?v=1793334080&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-road-kings-playstation-5-pre-order",
@@ -6516,7 +6638,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/road-kings-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/715kp0AxCVL._AC_SL1500.avif?v=1789412964&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-romance-of-the-three-kingdoms-8-remake-destiny-and-strategy-expansion-pack-asian-import-multi-language-playstation-5-pre-order",
@@ -6551,7 +6673,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/romancing-saga-3-destinies-united-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/RSDU_PS5_SEA_FOB_wCase_ESRB_USCAN_v03.png?v=1788978129&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-screenbound-playstation-5-pre-order",
@@ -6568,7 +6690,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/screenbound-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Screenbound_PS5_RPFrontCover.jpg?v=1782146326&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-sea-of-solitude-the-directors-cut-playstation-5-pre-order",
@@ -6585,7 +6707,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sea-of-solitude-the-directors-cut-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/SEAO_ESRB_PS5_Front.jpg?v=1796269904&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-sea-of-stars-sunset-edition-iam8bit-retail-edition-playstation-5-pre-order",
@@ -6602,7 +6724,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sea-of-stars-sunset-edition-iam8bit-retail-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Playstation5RetailEdition.png?v=1794945171&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-sektori-playstation-5-pre-order",
@@ -6619,7 +6741,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sektori-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image001_10.jpg?v=1785253637&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-senxin-aleste-jpn-import-no-english-playstation-5-pre-order",
@@ -6636,7 +6758,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/senxin-aleste-jpn-import-no-english-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/senxin-aleste-958603.1.jpg?v=1791856084&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-shenmue-iii-enhanced-playstation-5-pre-order",
@@ -6653,7 +6775,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shenmue-iii-enhanced-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/SME_RE_ESRB_PS5_2D.jpg?v=1775666266&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-shenmue-iii-enhanced-collectors-edition-playstation-5-pre-order",
@@ -6670,7 +6792,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shenmue-iii-enhanced-collectors-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/SM3_Mockup_2D_3D_CE-BOX_PS5.png?v=1773945482&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-shenmue-iii-enhanced-special-edition-playstation-5-pre-order",
@@ -6687,7 +6809,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shenmue-iii-enhanced-special-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/1.SM3_SE_PS5Front.png?v=1773943969&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-shikhondo-blue-pieta-limited-edition-asian-import-multi-language-playstation-5-pre-order",
@@ -6704,7 +6826,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shikhondo-blue-pieta-limited-edition-asian-import-multi-language-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/shikhondo-blue-pieta-limited-edition-cover-english-956369.11.jpg?v=1793283175&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-shockwave-triggers-deluxe-edition-playstation-5-pre-order",
@@ -6721,7 +6843,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shockwave-triggers-deluxe-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image0.png?v=1789607659&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-shockwave-triggers-standard-edition-playstation-5-pre-order",
@@ -6738,7 +6860,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shockwave-triggers-standard-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ShockwaveTriggers_PS5_group_tier1.png?v=1789607578&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-shrek-2-remastered-playstation-5-pre-order",
@@ -6755,7 +6877,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/shrek-2-remastered-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/816KUyfG0XL._SL1500.avif?v=1794926994&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-skate-story-playstation-5-pre-order",
@@ -6772,7 +6894,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/skate-story-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/SkateStory_PS5_RPFrontCover.jpg?v=1796050779&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-skautfold-knight-s-end-eu-import-playstation-5-pre-order",
@@ -6789,7 +6911,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/skautfold-knight-s-end-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5_2D_Packshot_SK5.png?v=1793150825&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-sker-ritual-cursed-edition-playstation-5-pre-order",
@@ -6824,7 +6946,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/slain-2-the-beast-within-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/81SSddGwo6L._SL1500.jpg?v=1788140658&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-slender-the-arrival-vr-eu-import-playstation-5-pre-order",
@@ -6841,7 +6963,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/slender-the-arrival-vr-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/slender-the-arrival-vr-812665.1.jpg?v=1759333173&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-sombras-negative-frames-special-frame-edition-eu-import-playstation-5-pre-order",
@@ -6876,7 +6998,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sonic-x-shadow-generations-collectors-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/VGP0021408.png?v=1734018513&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-sopa-tale-of-the-stolen-potato-playstation-5-pre-order",
@@ -6893,7 +7015,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sopa-tale-of-the-stolen-potato-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/SOPA_PS5_RPFrontCover.jpg?v=1796832752&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-soul-stalker-steelbook-edition-premium-edition-games-series-9-playstation-5-pre-order",
@@ -6910,7 +7032,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/soul-stalker-steelbook-edition-premium-edition-games-series-9-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/soul-stalker-steelbook-ps5.jpg?v=1726752018&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-spyder-agent-8-playstation-5-pre-order",
@@ -6927,7 +7049,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/spyder-agent-8-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/SPYD_PS5_US_Front.png?v=1795636901&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-spyro-a-realm-beyond-pending-cart-confirmation-ps5",
@@ -6944,7 +7066,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/spyro-a-realm-beyond-pending-cart-confirmation-ps5",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/813poYI_3QL._SL1500.jpg?v=1797003981&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-product-name-stage-tour-game-kramer®-wireless-guitar-controller-bundle-playstation-5-pre-order",
@@ -7015,7 +7137,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/stasis-bone-totem-special-edition-playstation-5-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5_all_Packshot_STASIS_FRONT-SP.jpg?v=1737475244&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-stasis-bone-totem-standard-edition-playstation-5-pre-order-free-shipping",
@@ -7032,7 +7154,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/stasis-bone-totem-standard-edition-playstation-5-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5_all_Packshot_STASIS_FRONT.png?v=1737472773&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-stranger-than-heaven-collectors-edition-playstation-5-pre-order",
@@ -7049,7 +7171,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/stranger-than-heaven-collectors-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Screenshot_2026-06-05_212103.png?v=1780709125&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-stranger-than-heaven-standard-edition-playstation-5-pre-order",
@@ -7066,7 +7188,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/stranger-than-heaven-standard-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Crown_Packshot_PS5_FRT_v03.png?v=1780708567&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-stupid-never-dies-jpn-import-multi-language-playstation-5-pre-order",
@@ -7083,7 +7205,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/stupid-never-dies-jpn-import-multi-language-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/stupid-never-dies-multilanguage-921345.6.jpg?v=1786712683&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-sunsoft-is-back-retro-game-selection-2-standard-jpn-import-multi-language-playstation-5-pre-order",
@@ -7096,11 +7218,11 @@
       "language": "Verify",
       "media": "Physical media · verify",
       "release": "DECEMBER 17, 2026",
-      "availability": "Sold out / restock watch",
+      "availability": "Released / listing recheck",
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/sunsoft-is-back-retro-game-selection-2-standard-jpn-import-multi-language-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/sunsoft-is-back-retro-game-selection-2-multilanguage-954621.1.jpg?v=1790689013&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-supermarket-simulator-fully-stocked-edition-playstation-5-pre-order",
@@ -7135,7 +7257,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/taboo-trial-ultimate-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Taboo_Trial_PS5_2D_Packshot.png?v=1797263040&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-tenebris-somnia-playstation-5-pre-order",
@@ -7152,7 +7274,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/tenebris-somnia-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TenebrisSomnia_PS5_RPFrontCover.jpg?v=1780937063&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-terminator-survivors-playstation-5-pre-order-free-shipping",
@@ -7169,7 +7291,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/terminator-survivors-playstation-5-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/VGP0019696.png?v=1710514401&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-terranigma-standard-edition-playstation-5-pre-order",
@@ -7186,7 +7308,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/terranigma-standard-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Terranigma_PS5_ESRB_2D_Front.png?v=1789762541&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-the-alchemist-of-ars-magna-limited-edition-multi-language-playstation-5-pre-order",
@@ -7203,7 +7325,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/the-alchemist-of-ars-magna-limited-edition-multi-language-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/the-alchemist-of-ars-magna-limited-edition-multilanguage-928759.7.jpg?v=1781640254&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-the-alchemist-of-ars-magna-multi-language-playstation-5-pre-order-free-shipping",
@@ -7220,7 +7342,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/the-alchemist-of-ars-magna-multi-language-playstation-5-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/the-alchemist-of-ars-magna-multilanguage-928757.7.jpg?v=1781639794&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-the-apothecary-diaries-the-false-imperial-brother-playstation-5-pre-order",
@@ -7237,7 +7359,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/the-apothecary-diaries-the-false-imperial-brother-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image002_14_9bcc2974-c987-4c65-9d2f-451a35b1e785.jpg?v=1792676686&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-the-david-szymanski-collection-playstation-5-pre-order",
@@ -7254,7 +7376,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/the-david-szymanski-collection-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/david_Pa5_retail_copy.webp?v=1793377145&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-the-grimm-reapress-and-the-drearytale-monster-special-edition-playstation-5-pre-order",
@@ -7271,7 +7393,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/the-grimm-reapress-and-the-drearytale-monster-special-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image002_54.jpg?v=1793719585&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-the-immortal-john-triptych-playstation-5-pre-order",
@@ -7288,7 +7410,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/the-immortal-john-triptych-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TheImmortalJohnTriptych_PS5_RPFrontCover.jpg?v=1788277844&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-the-road-of-dust-and-sorrow-playstation-5",
@@ -7305,7 +7427,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/the-road-of-dust-and-sorrow-playstation-5",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/908552_TheRoadofDustandSorrow-PS5_New.webp?v=1796067209&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-the-seance-of-blake-manor-playstation-5-pre-order",
@@ -7322,7 +7444,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/the-seance-of-blake-manor-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image001_43.jpg?v=1790777323&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-they-are-here-alien-abduction-horror-playstation-5-pre-order",
@@ -7339,7 +7461,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/they-are-here-alien-abduction-horror-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/They_Are_Here_PS5_ESRB_Front.jpg?v=1789522495&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-thief-the-dark-project-remastered-steelbook®-edition-playstation-5-pre-order",
@@ -7356,7 +7478,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/thief-the-dark-project-remastered-steelbook®-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ThiefDarkProject_PS5_ESRB_Front_b10b9310-3b08-4c2a-85bd-944490b17389.png?v=1793595909&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-thief-the-dark-project-remastered-trapezoid-edition-playstation-5-pre-order",
@@ -7373,7 +7495,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/thief-the-dark-project-remastered-trapezoid-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TrapezoidBox.png?v=1793596030&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-titan-quest-ii-playstation-5-pre-order",
@@ -7390,7 +7512,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/titan-quest-ii-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/VGP0020764.png?v=1724865062&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-toem-2-playstation-5-pre-order",
@@ -7407,7 +7529,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/toem-2-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/image001_1_d1f5fc0b-71eb-409c-b9d4-5f3d02924adb.jpg?v=1796051016&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-tomb-raider-legacy-of-atlantis-playstation-5-pre-order",
@@ -7424,7 +7546,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/tomb-raider-legacy-of-atlantis-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TOMB-R-LOA-P5-N.jpg?v=1780668355&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-tomb-raider-legacy-of-atlantis-deluxe-edition-playstation-5-pre-order",
@@ -7441,7 +7563,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/tomb-raider-legacy-of-atlantis-deluxe-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/TOMB-R-LOA-DE-P5-N.jpg?v=1780668707&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-tropico-7-deluxe-edition-playstation-5-pre-order",
@@ -7458,7 +7580,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/tropico-7-deluxe-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Tropico7-PS5-2D-US.png?v=1791578035&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-unbeatable-breakout-edition-playstation-5-pre-order",
@@ -7475,7 +7597,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/unbeatable-breakout-edition-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/UNBEATABLE_PS5_TFrontCover.jpg?v=1783437118&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-until-dawn-2-playstation-5-pre-order",
@@ -7492,7 +7614,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/until-dawn-2-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/WhatsAppImage2026-09-10at11.03.30AM.jpg?v=1789052796&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-until-then-playstation-5-pre-order",
@@ -7509,7 +7631,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/until-then-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/UntilThen_PS5_Packshots_2D-ESRB.png?v=1781098743&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-vengeance-hunters-limited-edition-eu-import-playstation-5-pre-order",
@@ -7526,7 +7648,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/vengeance-hunters-limited-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5-Vengeance-Hunters-Collectors-2D-PEGI.png?v=1780672196&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-vengeance-hunters-limited-edition-eu-import-playstation-5-pre-order-1",
@@ -7543,7 +7665,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/vengeance-hunters-limited-edition-eu-import-playstation-5-pre-order-1",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/a04b17_a2a0789938cb444ca0e2ed269a2b52ab_mv2.jpg?v=1780673283&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-vengeance-hunters-standard-edition-eu-import-playstation-5-pre-order",
@@ -7560,7 +7682,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/vengeance-hunters-standard-edition-eu-import-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/PS5-Vengeance-Hunters-EX-2D-ED-ESP.png?v=1780671970&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-villon-code-playstation-5-pre-order",
@@ -7577,7 +7699,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/villon-code-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/VillonCode_PS5_TFrontCover.jpg?v=1789047041&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-wandering-sword-jpn-import-multi-language-playstation-5-pre-order",
@@ -7594,7 +7716,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/wandering-sword-jpn-import-multi-language-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/wandering-sword-multilanguage-899443.8.jpg?v=1790620635&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-warhammer-40-000-dark-heresy-playstation-5-pre-order",
@@ -7611,7 +7733,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/warhammer-40-000-dark-heresy-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/81QIPf2hcQL._SL1500.jpg?v=1795619477&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-water-delivery-playstation-5-pre-order",
@@ -7628,7 +7750,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/water-delivery-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/a04b17_687b8ee1c3c74df4834cbf8bce4beb13_mv2.jpg?v=1795291230&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-wo-long-2-wings-of-ember-playstation-5-pre-order",
@@ -7645,7 +7767,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/wo-long-2-wings-of-ember-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/WL2_PS5-ESRB.jpg?v=1793200035&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-wuthering-waves-ps5-deluxe-collection-playstation-5-pre-order-free-shipping",
@@ -7662,7 +7784,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/wuthering-waves-ps5-deluxe-collection-playstation-5-pre-order-free-shipping",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/WutheringWaves_PS5_TFrontCover.jpg?v=1783346569&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-xenotilt-playstation-5-pre-order",
@@ -7679,7 +7801,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/xenotilt-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/Xenotilt_PS5_RPFrontCover.jpg?v=1793764010&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-yellowcreek-stories-the-cabin-watcher-limited-edition-jpn-import-multi-language-playstation-5-pre-order",
@@ -7696,7 +7818,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/yellowcreek-stories-the-cabin-watcher-limited-edition-jpn-import-multi-language-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/yellowcreek-stories-the-cabin-watcher-limited-edition-multila-955343.8.jpg?v=1793592428&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-yellowcreek-stories-the-cabin-watcher-standard-edition-jpn-import-multi-language-playstation-5-pre-order",
@@ -7713,7 +7835,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/yellowcreek-stories-the-cabin-watcher-standard-edition-jpn-import-multi-language-playstation-5-pre-order",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/yellowcreek-stories-the-cabin-watcher-multilanguage-955339.1.jpg?v=1793592085&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     },
     {
       "id": "ps-zzz-ps5",
@@ -7730,7 +7852,7 @@
       "seller": "Video Games Plus",
       "url": "https://videogamesplus.ca/products/zzz-ps5",
       "cover": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/ZenlessZoneZero_PS5_TCEOuterBox.jpg?v=1773431599&width=560&format=jpg",
-      "verified": "2026-12-16"
+      "verified": "2026-12-17"
     }
   ]
 }
