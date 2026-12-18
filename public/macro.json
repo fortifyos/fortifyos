@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "walcl": {
     "date": "2026-02-18",
     "value": 6613395,
@@ -21,12 +21,12 @@
     "change": null
   },
   "silver": {
-    "value": 43.65,
-    "change": 5.483
+    "value": 42.96,
+    "change": 3.816
   },
   "gold": {
-    "value": 3716.7,
-    "change": 2.141
+    "value": 3696,
+    "change": 1.572
   },
   "yieldCurve": null,
   "source": {
@@ -38,16 +38,16 @@
     "gold": "FRED API: GOLDAMGBD228NLBM"
   },
   "btc": {
-    "value": 45821,
-    "change": 4.23
+    "value": 44598,
+    "change": -1.081
   },
   "eth": {
-    "value": 1487.73,
-    "change": 10.211
+    "value": 1424.21,
+    "change": 1.917
   },
   "oil": {
-    "value": 80.63,
-    "change": 2.923
+    "value": 80.66,
+    "change": 2.961
   },
   "spy": {
     "value": 719.14,
@@ -75,189 +75,189 @@
     "value": "—"
   },
   "sol": {
-    "value": 57.8,
-    "change": 7.01
+    "value": 55.45,
+    "change": -0.115
   },
   "xrp": {
-    "value": 0.77756,
-    "change": 6.773
+    "value": 0.76599,
+    "change": 2.933
   },
   "doge": {
-    "value": 0.04703,
-    "change": 7.908
+    "value": 0.04574,
+    "change": 1.789
   },
   "ada": {
-    "value": 0.12972,
-    "change": 8.671
+    "value": 0.12838,
+    "change": 5.3
   },
   "avax": {
-    "value": 6.02,
-    "change": 7.109
+    "value": 5.9,
+    "change": 1.246
   },
   "link": {
-    "value": 7.65,
-    "change": 11.244
+    "value": 7.53,
+    "change": 3.788
   },
   "tickers": {
     "AAPL": {
       "value": 328.73,
       "change": 0.661,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "MSFT": {
       "value": 439.2,
       "change": 4.004,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "NVDA": {
       "value": 137.77,
       "change": 11.754,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "GOOGL": {
       "value": 279.92,
       "change": 5.233,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "META": {
       "value": 703.8,
       "change": 3.819,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "AMZN": {
       "value": 259.43,
       "change": 3.652,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "TSLA": {
       "value": 376.03,
       "change": 3.43,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "AMD": {
       "value": 507.18,
       "change": 11.603,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "JPM": {
       "value": 300.9,
       "change": 3.044,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "V": {
       "value": 423.64,
       "change": 1.117,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "PYPL": {
       "value": 54.24,
       "change": 1.062,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "HOOD": {
       "value": 72.43,
       "change": 12.121,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "COIN": {
       "value": 92.87,
       "change": 7.277,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "MSTR": {
       "value": 58.8,
       "change": 9.64,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "RIOT": {
       "value": 17.52,
       "change": 4.66,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "MARA": {
       "value": 4.7,
       "change": 8.046,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "CLSK": {
       "value": 5.08,
       "change": 13.789,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "PLTR": {
       "value": 194.8,
       "change": 6.471,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "SOFI": {
       "value": 12.61,
       "change": 5.259,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "UPST": {
       "value": 17.42,
       "change": 5.832,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "AFRM": {
       "value": 68.5,
       "change": 3.553,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "QQQ": {
       "value": 667.39,
       "change": 4.453,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "ARKK": {
       "value": 74.97,
       "change": 5.532,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "IWM": {
       "value": 264.92,
       "change": 2.468,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "GLD": {
       "value": 339.19,
       "change": 1.224,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "SLV": {
       "value": 39.29,
       "change": 2.719,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "BTC": {
       "value": 20.37,
       "change": 5.271,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "ETH": {
       "value": 14.21,
       "change": 10.07,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "SOL": {
-      "value": 57.76,
-      "change": 6.659,
-      "asOf": "2026-12-17"
+      "value": 55.54,
+      "change": -0.806,
+      "asOf": "2026-12-18"
     },
     "XRP": {
       "value": 8.8,
       "change": 8.108,
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     "DOGE": {
       "value": 0.05,
-      "change": 6.717,
-      "asOf": "2026-12-17"
+      "change": 0.658,
+      "asOf": "2026-12-18"
     }
   },
   "dxy": {
-    "value": 106.07,
-    "change": -0.516
+    "value": 105.95,
+    "change": -0.626
   },
   "tnx": {
     "value": 4.97,
