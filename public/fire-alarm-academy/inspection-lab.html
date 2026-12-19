@@ -1,0 +1,177 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Inspection Lab • FACP trainer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf1f4;color:#182c3c;font:15px/1.45 system-ui}header,nav,.row,footer{display:flex;gap:9px;align-items:center;flex-wrap:wrap}header{background:#112637;color:white;padding:16px 4%}header b{font-size:21px;margin-right:auto}main{max-width:1400px;margin:auto;padding:20px 3%}button,select,input,textarea{font:inherit;background:white;border:1px solid #becbd4;border-radius:7px;padding:9px;color:inherit;max-width:100%;min-width:0}button,select{cursor:pointer;font-weight:600}select{color:#183448}button:hover{filter:brightness(.93)}button:active{transform:translateY(1px)}button:disabled{opacity:.5;cursor:default}.primary,.chosen{color:white;background:#006e69;border-color:#006e69}.danger{color:#aa2929}nav{margin:16px 0}nav button{background:transparent;border-color:transparent}section,aside{padding:18px;border:1px solid #d7dfe5;border-radius:13px;background:white;min-width:0}article{display:grid;grid-template-columns:1fr 1.14fr;gap:16px;align-items:start}h2,h3,p{margin:0 0 12px}h2{font-size:21px}small,.muted,footer{color:#526779;font-size:13px}.tag,small{font-weight:650;letter-spacing:.04em}.tag{font-size:12px;color:#8ee3d6;text-transform:uppercase}.panel{background:#203545;color:#f8fbff;border:5px solid #304858;box-shadow:0 5px 12px #11263718}.panel button{background:#e1e9ef;color:#142c3e;border-bottom:3px solid #98aab6}.panel select{width:100%}.screen{font:15px/1.55 monospace;background:#0e1e29;padding:15px;border-radius:6px;margin:13px 0;color:#a7f6d4;min-height:128px;max-height:290px;overflow:auto;overflow-wrap:anywhere}.mxl{background:#c4d7a4;color:#182518}.event{border-top:1px solid #8298a4;padding:8px 0}.hot{color:#ff9387}.mxl .hot{color:#8a1616}.guide{background:#fff5d9;color:#65511f;padding:12px 15px;border-radius:8px;margin:12px 0}.row>*{flex:auto}.row{margin:9px 0}.list{max-height:310px;overflow:auto}.item{display:block;text-align:left;width:100%;border:0;border-radius:0;border-bottom:1px solid #dae3ea;padding:12px}.active{background:#e0f3f1;box-shadow:inset 4px 0 #007e76}.item span{float:right;font-size:13px}textarea{width:100%;resize:vertical}footer{margin:18px 0}label{display:block;margin:8px 0}label>*{display:block;width:100%}progress{width:100%;accent-color:#007972}hr{border:none;border-top:1px solid #ced9df;margin:16px 0}.log{max-height:240px;overflow:auto;font:13px/1.7 monospace;overflow-wrap:anywhere}.box{padding:12px;background:#f0f5f8;border-radius:8px;margin:10px 0}strong{overflow-wrap:anywhere}@media(max-width:820px){article{grid-template-columns:1fr}section,aside{padding:13px}.list{max-height:155px}header select{width:100%}main{padding:10px}.row select{max-width:100%}}
+</style><header><b>◉ &nbsp; Inspection Lab</b><span class=tag>Offline simulation</span><select id=site aria-label=Property></select></header><main id=app></main>
+<script>
+const $=id=>document.getElementById(id)
+const escapeHTML=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const h=escapeHTML
+const types=['Pull station','Smoke detector','Heat detector','Valve tamper','Waterflow','Duct detector','Monitor module']
+const profiles=['Desigo Modular','Desigo Compact','MXL']
+const templates=[['Harbor Hospital',['Patient tower',8],['Outpatient wing',3]],['Summit Hotel',['Hotel tower',26],['Service annex',2]],['Hudson College',['Science hall',5],['Library',4],['Residence A',6],['Student center',2]],['Custom project',['Main building',1]]]
+function makeSite(index){
+ const [name,...buildings]=templates[index]
+ const s={name,nodes:[{name:'Command center',global:true}],floors:[],points:[],events:[],history:[],test:false,quiet:false,profile:0,view:0,floor:0,selected:0}
+ buildings.forEach(([building,count],b)=>{
+  for(let i=1;i<=count+(index===1&&!b?1:0);i++){
+   if((i-1)%6===0)s.nodes.push({name:building+' · '+i+'–'+Math.min(i+5,count+(index===1&&!b?1:0)),global:false})
+   const node=s.nodes.length-1
+   const floor=s.floors.push({building,name:i>count?'Penthouse':'Floor '+i,node})-1
+   if(index===3)continue
+   const rooms=['East exit','West exit','Elevator lobby','Corridor','Electrical room','Sprinkler riser','Sprinkler riser','AHU '+i]
+   rooms.forEach((room,j)=>{
+    const type=types[[0,0,1,1,2,3,4,5][j]]
+    const id='N'+node+'-L'+((i-1)%6+1)+'-'+String(j+1).padStart(3,'0')
+    const device=point(floor,type,room,id)
+    if(index===0&&floor===0&&j===1)device.report="N1-L1-019"
+    s.points.push(device)
+   })
+  }
+ })
+ return s
+}
+function point(floor,type,room,id){
+ return {floor,type,room,id,report:id,signal:['Valve tamper','Duct detector'].includes(type)?'Supervisory':'Alarm',result:'Pending',note:'',last:''}
+}
+let data={sites:templates.map((_,i)=>makeSite(i)),index:0},volatile=false
+try{data=JSON.parse(localStorage.getItem('inspectionLabV1'))||data}catch{volatile=true}
+let s=data.sites[data.index],tab=0,message=''
+function save(){try{localStorage.setItem('inspectionLabV1',JSON.stringify(data))}catch{volatile=true}}
+function log(text){s.history.unshift(new Date().toLocaleString()+' · '+text)}
+function opts(items,current){return items.map((x,i)=>`<option value="${i}" ${i===current?'selected':''}>${h(x)}</option>`).join('')}
+function btn(label,action,style='',disabled=false){return `<button class="${style}" onclick="${action}" ${disabled?'disabled':''}>${h(label)}</button>`}
+function input(label,id,value=''){return `<label>${label}<input maxlength=90 id="${id}" value="${h(value)}"></label>`}
+function floorName(f){return f.building+' / '+f.name}
+function current(){return s.points[s.selected]}
+function visible(e){return s.nodes[s.view].global||e.node===s.view}
+function selectFloor(i){s.floor=i;s.selected=s.points.findIndex(p=>p.floor===i);draw()}
+function act(action){
+ const p=current(), events=s.events.filter(visible)
+ message=''
+ if(action==='test'){
+  if(s.test&&s.events.length)message='Clear outstanding events before returning the simulated account to service.'
+  else {s.test=!s.test;log(s.test?'Monitoring on test':'Monitoring returned to service')}
+ }
+ if(action==='activate'){
+  if(!s.test)message='Start the simulated inspection with Place on test.'
+  else if(s.events.some(e=>e.id===p.id))message='This event is still latched. Finish its reset first.'
+  else{
+   const f=s.floors[p.floor]
+   const e={id:p.id,report:p.report,node:f.node,location:floorName(f)+' · '+p.room,type:p.type,signal:p.signal,ack:false,active:true,silenced:false}
+   s.events.push(e);p.result='Pending';p.last=p.report+' · '+p.signal
+   log('Field '+p.id+' → '+p.last+' · '+e.location)
+  }
+ }
+ if(action==='restore'){
+  s.events.find(e=>e.id===p.id).active=false;log('Field restored · '+p.id)
+ }
+ if(action==='ack'){
+  const e=events.find(e=>!e.ack)
+  if(e){e.ack=true;log('Acknowledged '+e.report)}
+ }
+ if(action==='silence'){
+  if(events.some(e=>!e.ack))message='In this exercise, acknowledge the visible events first.'
+  else{events.filter(e=>e.signal==='Alarm').forEach(e=>e.silenced=true);log('Visible alarm audibles silenced · '+s.nodes[s.view].name)}
+ }
+ if(action==='reset'){
+  if(events.some(e=>!e.ack))message='Reset blocked · acknowledge outstanding events.'
+  else if(events.some(sounding))message='Reset blocked · building audibles still active.'
+  else if(events.some(e=>e.active))message='Reset blocked in this drill · restore the field device first.'
+  else{s.events=s.events.filter(e=>!visible(e));log('Reset · '+s.nodes[s.view].name)}
+ }
+ if(message)log(message)
+ draw()
+}
+function sounding(e){return e.signal==='Alarm'&&!e.silenced}
+function panel(){
+ const events=s.events.filter(visible), next=events.find(e=>!e.ack)
+ const sound=events.some(sounding)
+ const hint=!s.test?'Place the simulated monitoring account on test to begin.':!events.length?s.events.length?'Other nodes have events. Select a global view to see them.':'Activate a field device. Compare its tag with the incoming panel ID.':next?'Check the ID, location and signal. Acknowledge handles the panel buzzer.':sound?'Silence the simulated building audibles. The event stays latched.':events.some(e=>e.active)?'Restore the activated device in the field. Check for other active inputs.':'All visible inputs restored. Reset, then verify the display and record your result.'
+ return `<aside class=panel><div class=row><b>${profiles[s.profile]} · Trainer</b><span class=tag>${events.length} events</span></div>
+ <select aria-label="Panel node" onchange="s.view=+this.value;draw()">${opts(s.nodes.map((n,i)=>'N'+i+' · '+n.name+(n.global?' · Global':' · Local')),s.view)}</select>
+ <div class="screen ${s.profile===2?'mxl':''}">${events.length?events.map(e=>`<div class=event><b class="${e.signal==='Alarm'?'hot':''}">${h(e.signal.toUpperCase())} · ${h(e.report)}</b> · ${e.ack?'ACK':'NEW'}<br>${h(e.type)} · ${h(e.location)}<br>N${e.node} / ${e.active?'ACTIVE':'RESTORED'} ${e.silenced?' / SILENCED':''}</div>`).join(''):'● NORMAL IN THIS VIEW'}<br>BUZZER ${next?'ON':'OFF'} · AUDIBLES ${sound?'ON':'OFF'}<br>Network events · ${s.events.length}</div>
+ <div class=row>${btn(s.profile===2?(next?.signal||'Event')+' ACK':'Acknowledge',"act('ack')",'',!next)}${btn('Silence audibles',"act('silence')",'',!sound)}${btn('Reset',"act('reset')",'',!events.length)}</div></aside>
+ <div class=guide>${h(message||hint)}</div><section><h3>Inspection history</h3><div class=log>${s.history.map(h).join('<br>')||'No actions recorded.'}</div></section>`
+}
+function field(){
+ const p=current(), active=p&&s.events.some(e=>e.id===p.id&&e.active)
+ return `<section><h2>Field inspection</h2>${floors()}<div class=list id=list>${s.points.map((x,i)=>x.floor===s.floor?`<button class="item ${x===p?'active':''}" onclick="s.selected=${i};draw()"><span>${x.result}</span><b>${h(x.type)}</b> · ${h(x.room)}<br><small>${h(x.id)}</small></button>`:'').join('')||'Add devices in System builder.'}</div>
+ ${p?`<hr><strong>${h(p.id)} · ${h(p.room)}</strong><div class=row>${active?btn('Restore field device',"act('restore')",'primary'):btn(p.type==='Pull station'?'Pull station handle':'Activate device',"act('activate')",'primary')}${btn('Next pending','nextPoint()')}</div>
+ <div class=box>Field tag <b>${h(p.id)}</b><br>Last panel report <b>${h(p.last||'—')}</b>${p.last&&p.id!==p.report?'<br><b class=danger>ID mismatch · document the discrepancy</b>':''}</div>
+ <textarea aria-label="Inspection notes" placeholder="Record discrepancies or observations" oninput="current().note=this.value;save()">${h(p.note)}</textarea>
+ <div class=row>${btn('Pass',"mark('Pass')",'primary',!p.last||s.events.some(e=>e.id===p.id)||p.report!==p.id)}${btn('Deficiency',"mark('Deficiency')",'danger')}${btn('Retest',"mark('Pending')")}</div>`:''}</section>`
+}
+function mark(result){current().result=result;log(current().id+' · '+result+' '+current().note);draw()}
+function nextPoint(){
+ for(let offset=1;offset<=s.points.length;offset++){
+  const i=(s.selected+offset)%s.points.length
+  if(s.points[i].result==='Pending'){s.selected=i;s.floor=current().floor;draw();return}
+ }
+ alert('All points reviewed.')
+}
+function floors(){return `<div class=row><select aria-label="Floor" onchange="selectFloor(+this.value)">${opts(s.floors.map(f=>floorName(f)+' · N'+f.node),s.floor)}</select></div>`}
+function builder(){
+ const p=current()
+ return `<article><section><h2>Network</h2>${s.nodes.map((n,i)=>`<div class=box>N${i} · ${h(n.name)} · ${n.global?'Global':'Local'} · ${s.floors.filter(f=>f.node===i).length} levels</div>`).join('')}
+ ${input('Node name','nodeName')}<select id=scope><option>Local</option><option>Global</option></select> ${btn('+ Node','addNode()')}
+ <p class=muted>Global views receive events from every node. Local views show assigned levels only.</p><hr>
+ <h3>Add a level</h3>${input('Building (use a new name to create one)','building',s.floors[s.floor].building)}${input('Level name','level')}
+ <select id=node>${opts(s.nodes.map(n=>n.name),s.floors[s.floor].node)}</select> ${btn('+ Level','addFloor()')}</section>
+ <section><h2>Device configuration</h2>${floors()}<div class=row><select onchange="s.selected=+this.value;draw()"><option value=-1>New device</option>${s.points.map((x,i)=>x.floor===s.floor?`<option value=${i} ${p===x?'selected':''}>${h(x.id+' · '+x.room)}</option>`:'').join('')}</select>${btn('+ New','s.selected=-1;draw()')}</div>
+ <select id=kind>${opts(types,types.indexOf(p?.type))}</select>
+ ${input('Location','room',p?.room)}${input('Unique field ID','tag',p?.id)}${input('Panel ID (blank matches field ID)','report',p?.report)}
+ <select id=signal>${opts(['Alarm','Supervisory','Trouble'],['Alarm','Supervisory','Trouble'].indexOf(p?.signal))}</select>
+ <div class=row>${btn(p?'Save changes':'Add device','editPoint()','primary')}${p?btn('Remove device','removePoint()','danger'):''}</div>
+ <small>Enter a different panel ID to practice finding mismatches. Editing clears this point’s inspection result.</small></section></article>`
+}
+function value(id){return $(id).value.trim()}
+function addNode(){
+ const name=value('nodeName')
+ if(!name||s.nodes.some(n=>n.name===name))return alert('Enter a unique node name.')
+ s.nodes.push({name,global:value('scope')==='Global'});draw()
+}
+function addFloor(){
+ const f={building:value('building'),name:value('level'),node:+value('node')}
+ if(!f.building||!f.name||s.floors.some(x=>floorName(x)===floorName(f)))return alert('Enter a unique building and level combination.')
+ s.floors.push(f);selectFloor(s.floors.length-1)
+}
+function editPoint(){
+ const p=point(s.floor,types[+value('kind')],value('room'),value('tag'))
+ if(!p.room||!p.id||s.points.some(x=>x!==current()&&x.id===p.id))return alert('Use a location and unique field ID.')
+ p.report=value('report')||p.id;p.signal=['Alarm','Supervisory','Trouble'][+value('signal')]
+ if(current())s.points[s.selected]=p
+ else s.selected=s.points.push(p)-1
+ log('Configured '+p.id);draw()
+}
+function removePoint(){
+ if(confirm('Remove this device and its result?')){log('Removed '+current().id);s.points.splice(s.selected,1);selectFloor(s.floor)}
+}
+function exportReport(){
+ const rows=[['Site','Building','Level','Node','Type','Room','Field ID','Last panel report','Result','Notes'],...s.points.map(p=>{
+ const f=s.floors[p.floor];return [s.name,f.building,f.name,s.nodes[f.node].name,p.type,p.room,p.id,p.last,p.result,p.note]
+ }),[],['History'],...s.history.map(x=>[x])]
+ const csv=rows.map(row=>row.map(x=>'"'+(/^[=+@\-\s]/.test(x)?"'":"")+x.replaceAll('"','""')+'"').join(',')).join('\r\n')
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv'}));a.download=s.name+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+function fresh(){
+ if(confirm('Clear results, notes and history for this property? Export first to keep a copy.')){
+ s.points.forEach(p=>{p.last='';p.note='';p.result='Pending'});s.history=[];s.test=false;draw()}
+}
+function draw(){
+ const scroll=$('list')?.scrollTop||0
+ save()
+ $('site').innerHTML=opts(templates.map(t=>t[0]),data.index)
+ const done=s.points.filter(p=>p.result!=='Pending').length
+ $('app').innerHTML=`<div class=row><select aria-label="Trainer profile" onchange="s.profile=+this.value;draw()">${opts(profiles,s.profile)}</select>
+ <b>${s.test?'Monitoring · ON TEST':'Monitoring · In service'}</b>${btn(s.test?'Return to service':'Place on test',"act('test')",s.test?'':'primary')}</div>
+ <small>${s.nodes.length} nodes &nbsp; / &nbsp; ${s.floors.length} levels &nbsp; / &nbsp; ${done} of ${s.points.length} reviewed &nbsp; / &nbsp; ${s.points.filter(p=>p.result==='Deficiency').length} deficiencies</small>
+ <progress max="${s.points.length||1}" value="${done}"></progress>
+ <nav>${['Inspect','System builder','Report'].map((x,i)=>btn(x,'tab='+i+';draw()',i===tab?'chosen':'')).join('')}</nav>
+ ${tab===0?'<article>'+field()+'<div>'+panel()+'</div></article>':tab===1?s.events.length?'<section>Restore and reset all events in Inspect before editing the network.</section>':builder():`<section><div class=row>${btn('Export CSV','exportReport()','primary')}${btn('New inspection','fresh()','',s.events.length>0)}</div>${s.points.map((p,i)=>`<button class=item onclick="s.selected=${i};s.floor=current().floor;tab=0;draw()">${h(floorName(s.floors[p.floor]))} · ${h(p.id)} → ${h(p.last||'—')} · <b>${p.result}</b><br>${h(p.note)}</button>`).join('')}</section>`}
+ <footer>${volatile?'Storage unavailable · export before closing':'Saved in this browser'} · Training only. All profiles share simplified logic. Monitoring on test simulates a dispatch hold. The panel stays active. Indicators are visual only. Follow site procedures and approved manuals for actual equipment.</footer>`
+ if($('list')){ $('list').scrollTop=scroll;const el=document.querySelector('.active');if(el)$('list').scrollTop=el.offsetTop-$('list').firstElementChild.offsetTop}
+ message=''
+}
+$('site').onchange=()=>{data.index=+$('site').value;s=data.sites[data.index];tab=0;draw()}
+draw()
+</script></html>
