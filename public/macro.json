@@ -38,12 +38,12 @@
     "gold": "FRED API: GOLDAMGBD228NLBM"
   },
   "btc": {
-    "value": 47185,
-    "change": 3.989
+    "value": 46983,
+    "change": 3.366
   },
   "eth": {
-    "value": 1562.7,
-    "change": 4.853
+    "value": 1548,
+    "change": 3.834
   },
   "oil": {
     "value": 80.69,
@@ -75,28 +75,28 @@
     "value": "—"
   },
   "sol": {
-    "value": 60.27,
-    "change": 6.655
+    "value": 59.9,
+    "change": 4.815
   },
   "xrp": {
-    "value": 0.79692,
-    "change": 3.926
+    "value": 0.79046,
+    "change": 3.093
   },
   "doge": {
-    "value": 0.05032,
-    "change": 7.306
+    "value": 0.04962,
+    "change": 4.849
   },
   "ada": {
-    "value": 0.13403,
-    "change": 3.27
+    "value": 0.13344,
+    "change": 2.912
   },
   "avax": {
-    "value": 6.12,
-    "change": 2.392
+    "value": 6.11,
+    "change": 2.14
   },
   "link": {
-    "value": 7.95,
-    "change": 2.869
+    "value": 7.86,
+    "change": 2.394
   },
   "tickers": {
     "AAPL": {
@@ -240,8 +240,8 @@
       "asOf": "2026-12-19"
     },
     "SOL": {
-      "value": 60.17,
-      "change": 4.292,
+      "value": 59.95,
+      "change": 3.911,
       "asOf": "2026-12-19"
     },
     "XRP": {
@@ -251,7 +251,7 @@
     },
     "DOGE": {
       "value": 0.05,
-      "change": 4.71,
+      "change": 3.5,
       "asOf": "2026-12-19"
     }
   },
