@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-20",
+    "regimeMode": "mixed",
+    "dominantDrivers": [],
+    "entryCount": 4,
+    "archivePath": "archive/2026-12-20.json",
+    "archivedAt": "2026-12-21T09:05:53.139908-05:00",
+    "status": "archived"
+  },
+  {
     "date": "2026-12-19",
     "regimeMode": "mixed",
     "dominantDrivers": [],
@@ -798,15 +807,6 @@
     "entryCount": 5,
     "archivePath": "archive/2026-09-22.json",
     "archivedAt": "2026-09-23T06:41:24.822687-04:00",
-    "status": "archived"
-  },
-  {
-    "date": "2026-09-21",
-    "regimeMode": "crypto_speculation",
-    "dominantDrivers": [],
-    "entryCount": 4,
-    "archivePath": "archive/2026-09-21.json",
-    "archivedAt": "2026-09-22T06:53:02.681812-04:00",
     "status": "archived"
   }
 ]
