@@ -1,31 +1,30 @@
 {
-  "session": "pre_market",
-  "sessionLabel": "Pre-Market (08:00 ET)",
-  "timestamp": "2026-12-22T08:24:38.568488-05:00",
+  "session": "mid_session",
+  "sessionLabel": "Mid-Session (14:00 ET)",
+  "timestamp": "2026-12-22T15:39:26.294812-05:00",
   "regimeMode": "mixed",
   "regimeDescription": "Mixed — no clear dominant macro regime; signals are contradictory or low-conviction",
   "confidence": 0.4,
   "scores": {
     "liquidity": 0,
     "inflationPressure": 0,
-    "growthHealth": 1,
+    "growthHealth": 0,
     "volatilityStress": 0,
     "dollarPressure": 0,
     "breadthQuality": 0,
-    "cryptoRiskAppetite": 0
+    "cryptoRiskAppetite": 1
   },
   "priorRegimeMode": "mixed",
   "regimeChanged": false,
   "dominantDrivers": [
-    "Growth Health moderately elevated (score: +1)",
+    "Crypto Risk Appetite moderately elevated (score: +1)",
     "Net Fed Liquidity neutral (score: +0)",
     "Inflation Pressure neutral (score: +0)"
   ],
   "supportingEvidence": [
-    "Growth proxies constructive — SPX trending and volatility contained"
+    "Mixed signals across dimensions — no strong directional confirmation"
   ],
   "watchLevels": [
-    "SPX all-time highs — watch for momentum exhaustion signals near prior peaks",
     "10Y Treasury 4.5% — yield boundary between equity-supportive and equity-restrictive regimes"
   ],
   "invalidationConditions": [
