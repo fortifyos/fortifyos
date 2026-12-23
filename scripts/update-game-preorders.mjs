@@ -38,7 +38,7 @@ const parsedReleaseDate = value => {
 const correctReleasedListing = item => {
   if (item.sourceStatus === 'Absent from latest source feed; retained for recheck') return item;
   const date = parsedReleaseDate(item.release);
-  if (date && date <= TODAY_DATE) item.availability = 'Released / listing recheck';
+  if (item.availability === 'Preorder open' && date && date <= TODAY_DATE) item.availability = 'Released / listing recheck';
   return item;
 };
 

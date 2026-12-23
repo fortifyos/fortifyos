@@ -1,0 +1,234 @@
+{
+  "checkedAt": "2026-12-23T19:31:22.380Z",
+  "scope": "Directory retrieval plus targeted publisher and retailer checks. Not exhaustive product or regional verification.",
+  "sources": [
+    {
+      "url": "https://videogamesplus.ca/products/mewgenics-nintendo-switch-2-pre-order",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "6-day-old crawl"
+    },
+    {
+      "url": "https://store.nicalis.com/products/repplus",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://store.nicalis.com/products/ikaruga",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.fangamer.com/search?q=1000xRESIST",
+      "status": "Inaccessible through research tool",
+      "freshness": "Unavailable"
+    },
+    {
+      "url": "https://videogamesplus.ca/products/blue-prince-nintendo-switch-2-pre-order",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "5-day-old crawl"
+    },
+    {
+      "url": "https://www.strictlylimitedgames.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.fangamer.com/search?q=Nine+Sols",
+      "status": "Inaccessible through research tool",
+      "freshness": "Unavailable"
+    },
+    {
+      "url": "https://superraregames.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://videogamesplus.ca/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://pnpgamesonline.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.play-asia.com/en/games/nintendo_switch/pre-orders/712f5",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.play-asia.com/en/games/nintendo_switch_2/switch_2_game_carts/pre-orders/7139z",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.play-asia.com/en/games/playstation_5/pre-orders/712nv",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://videogamesnewyork.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.doesitplay.org/list",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.reddit.com/r/LimitedPrintGames/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "2-week-old crawl"
+    },
+    {
+      "url": "https://www.dekudeals.com/hottest",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.dekudeals.com/upcoming-releases",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.dekudeals.com/top-rated",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.dekudeals.com/switch-2-physical-games",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://firstpressgames.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://premiumeditiongames.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://limitedrungames.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.fangamer.com/collections/physical-games",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.iam8bit.com/collections/games",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://store.nicalis.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.vgnysoft.com/shop",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "last-week crawl"
+    },
+    {
+      "url": "https://store.serenityforge.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.pm-studios.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.lostincult.co.uk/editions",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://www.redartgames.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://1printgames.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://gamefairy.io/",
+      "status": "Inaccessible through research tool",
+      "freshness": "Unavailable"
+    },
+    {
+      "url": "https://www.pixnlove.com/98-video-games",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://iningames.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://direct.silverliningint.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://en.tesuragames.com/",
+      "status": "Inaccessible through research tool",
+      "freshness": "Unavailable"
+    },
+    {
+      "url": "https://selecta-play.com/en/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "5-day-old crawl"
+    },
+    {
+      "url": "https://www.eastasiasoft.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    },
+    {
+      "url": "https://perpgames.com/",
+      "status": "Retrieved; directory or lead review only",
+      "freshness": "Crawled today"
+    }
+  ],
+  "verified": [
+    {
+      "id": "s2-human-fall-flat-japan-standard-playasia",
+      "urls": [
+        "https://teyon.jp/news/hff-jp-switch2-edition_release-date/",
+        "https://www.play-asia.com/en/human-fall-flat-nintendo-switch-2-edition-multi-language/13/70j1g1"
+      ],
+      "result": "Warehouse stock, USD33.99, English subtitles. Publisher confirms ordinary game card and December 3 release. Audio and completeness remain Verify."
+    },
+    {
+      "ids": [
+        "s2-shadow-tomb-raider-lrg-standard",
+        "s2-shadow-tomb-raider-lrg-collector"
+      ],
+      "urls": [
+        "https://limitedrungames.com/collections/all/products/switch-2-limited-run-9-shadow-of-the-tomb-raider-definitive-edition",
+        "https://limitedrungames.com/collections/all/products/switch-2-limited-run-9-shadow-of-the-tomb-raider-definitive-edition-collectors-edition"
+      ],
+      "result": "Switch 2 standard and collector preorders; USD59.99/99.99. Close December 27 2026 23:59 America/New_York. Game on cartridge claimed; language and completeness Verify."
+    }
+  ],
+  "failures": [
+    {
+      "url": "https://limitedrungames.com/cdn/shop/files/shadow-of-the-tomb-raider-definitive-edition-limited-run-games-standard-edition_79aca0c6-0375-4024-b78d-67647454155d.png?height=120&v=1795618849",
+      "result": "Publisher page identifies authentic case artwork; direct image retrieval failed in research tool."
+    }
+  ],
+  "limitations": "Other catalog verification dates unchanged. Source retrieval is not stock verification. No comprehensive PS5 or Switch 1 edition audit completed."
+}
