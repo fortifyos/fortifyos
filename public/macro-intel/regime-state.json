@@ -1,41 +1,38 @@
 {
-  "session": "pre_market",
-  "sessionLabel": "Pre-Market (08:00 ET)",
-  "timestamp": "2026-12-24T13:14:44.422397-05:00",
-  "regimeMode": "crypto_speculation",
-  "regimeDescription": "Crypto speculation — digital assets leading and diverging from traditional risk",
-  "confidence": 0.37,
+  "session": "mid_session",
+  "sessionLabel": "Mid-Session (14:00 ET)",
+  "timestamp": "2026-12-24T20:01:42.222537-05:00",
+  "regimeMode": "mixed",
+  "regimeDescription": "Mixed — no clear dominant macro regime; signals are contradictory or low-conviction",
+  "confidence": 0.3,
   "scores": {
     "liquidity": 0,
     "inflationPressure": 0,
     "growthHealth": 2,
     "volatilityStress": -1,
-    "dollarPressure": -1,
+    "dollarPressure": 0,
     "breadthQuality": 2,
-    "cryptoRiskAppetite": 2
+    "cryptoRiskAppetite": 1
   },
-  "priorRegimeMode": "mixed",
+  "priorRegimeMode": "crypto_speculation",
   "regimeChanged": true,
   "dominantDrivers": [
     "Growth Health strongly elevated (score: +2)",
     "Breadth Quality strongly elevated (score: +2)",
-    "Crypto Risk Appetite strongly elevated (score: +2)"
+    "Volatility Stress moderately suppressed (score: -1)"
   ],
   "supportingEvidence": [
     "VIX compressed — low implied volatility supporting risk-carrying capacity",
-    "Dollar weakening — relief for dollar-denominated risk assets and commodities",
     "Growth proxies constructive — SPX trending and volatility contained",
-    "Broad participation — cross-asset confirmation across equities and crypto",
-    "BTC leading risk assets — crypto risk appetite outpacing equity moves"
+    "Broad participation — cross-asset confirmation across equities and crypto"
   ],
   "watchLevels": [
     "VIX 20 — watch for mean-reversion spike given compressed volatility baseline",
-    "DXY 100 — psychological support; break below could accelerate commodity repricing",
     "SPX all-time highs — watch for momentum exhaustion signals near prior peaks",
     "10Y Treasury 4.5% — yield boundary between equity-supportive and equity-restrictive regimes"
   ],
   "invalidationConditions": [
-    "BTC drops >5% on volume — risk appetite reversal",
-    "SPX diverges down while BTC up — warns of crypto-specific risk, not macro risk-on"
+    "Any two dimensions align strongly in one direction — regime will clarify",
+    "VIX spikes above 30 — even mixed regime becomes risk-off if vol escalates"
   ]
 }
