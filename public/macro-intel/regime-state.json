@@ -1,7 +1,7 @@
 {
-  "session": "mid_session",
-  "sessionLabel": "Mid-Session (14:00 ET)",
-  "timestamp": "2026-12-24T20:01:42.222537-05:00",
+  "session": "global_markets",
+  "sessionLabel": "Global Markets Open (03:00 ET)",
+  "timestamp": "2026-12-25T04:50:18.146663-05:00",
   "regimeMode": "mixed",
   "regimeDescription": "Mixed — no clear dominant macro regime; signals are contradictory or low-conviction",
   "confidence": 0.3,
@@ -11,15 +11,15 @@
     "growthHealth": 2,
     "volatilityStress": -1,
     "dollarPressure": 0,
-    "breadthQuality": 2,
+    "breadthQuality": 1,
     "cryptoRiskAppetite": 1
   },
-  "priorRegimeMode": "crypto_speculation",
-  "regimeChanged": true,
+  "priorRegimeMode": "mixed",
+  "regimeChanged": false,
   "dominantDrivers": [
     "Growth Health strongly elevated (score: +2)",
-    "Breadth Quality strongly elevated (score: +2)",
-    "Volatility Stress moderately suppressed (score: -1)"
+    "Volatility Stress moderately suppressed (score: -1)",
+    "Breadth Quality moderately elevated (score: +1)"
   ],
   "supportingEvidence": [
     "VIX compressed — low implied volatility supporting risk-carrying capacity",
