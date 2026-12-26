@@ -1,6 +1,6 @@
 {
-  "session": "pre_market",
-  "timestamp": "2026-12-26T12:15:52.761384-05:00",
+  "session": "mid_session",
+  "timestamp": "2026-12-26T16:19:56.526425-05:00",
   "assets": [
     {
       "key": "spx",
@@ -16,11 +16,11 @@
     {
       "key": "btc",
       "label": "Bitcoin",
-      "value": 49366.0,
-      "changeSinceLast": 267.0,
-      "pctSinceLast": 0.5438,
-      "changeVsClose": -125.708941,
-      "pctVsClose": -0.254,
+      "value": 49334.0,
+      "changeSinceLast": -32.0,
+      "pctSinceLast": -0.0648,
+      "changeVsClose": -95.39874,
+      "pctVsClose": -0.193,
       "impactTag": "neutral",
       "meta": {}
     },
@@ -49,12 +49,12 @@
     {
       "key": "wti",
       "label": "WTI Crude Oil",
-      "value": 80.93,
-      "changeSinceLast": 0.0,
-      "pctSinceLast": 0.0,
-      "changeVsClose": -0.360115,
-      "pctVsClose": -0.443,
-      "impactTag": "neutral",
+      "value": 80.63,
+      "changeSinceLast": -0.3,
+      "pctSinceLast": -0.3707,
+      "changeVsClose": -0.660075,
+      "pctVsClose": -0.812,
+      "impactTag": "bearish",
       "meta": {}
     },
     {
