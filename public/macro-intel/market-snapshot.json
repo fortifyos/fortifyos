@@ -1,6 +1,6 @@
 {
-  "session": "global_markets",
-  "timestamp": "2026-12-27T07:36:07.180105-05:00",
+  "session": "mid_session",
+  "timestamp": "2026-12-27T14:23:57.384346-05:00",
   "assets": [
     {
       "key": "spx",
@@ -16,11 +16,11 @@
     {
       "key": "btc",
       "label": "Bitcoin",
-      "value": 49695.0,
-      "changeSinceLast": 399.0,
-      "pctSinceLast": 0.8094,
-      "changeVsClose": 466.684432,
-      "pctVsClose": 0.948,
+      "value": 50118.0,
+      "changeSinceLast": 423.0,
+      "pctSinceLast": 0.8512,
+      "changeVsClose": 671.971527,
+      "pctVsClose": 1.359,
       "impactTag": "bullish",
       "meta": {}
     },
@@ -39,8 +39,8 @@
       "key": "gold",
       "label": "Gold (XAU/USD)",
       "value": 3651.5,
-      "changeSinceLast": 4.8,
-      "pctSinceLast": 0.1316,
+      "changeSinceLast": 0.0,
+      "pctSinceLast": 0.0,
       "changeVsClose": 32.893136,
       "pctVsClose": 0.909,
       "impactTag": "bullish",
