@@ -281,8 +281,8 @@
       "englishAudio": "Verify",
       "media": "Game on cartridge (publisher); completeness Verify",
       "release": "TBD",
-      "availability": "Preorder open",
-      "stockStatus": "Pre-production",
+      "availability": "Sold out / restock watch",
+      "stockStatus": "Sold out; preorder window closed",
       "seller": "Limited Run Games",
       "url": "https://limitedrungames.com/collections/all/products/switch-2-limited-run-9-shadow-of-the-tomb-raider-definitive-edition",
       "cover": "https://limitedrungames.com/cdn/shop/files/shadow-of-the-tomb-raider-definitive-edition-limited-run-games-standard-edition_79aca0c6-0375-4024-b78d-67647454155d.png?height=120&v=1795618849",
@@ -292,12 +292,14 @@
       "preorderClosesAt": "2026-12-27T23:59:00-05:00",
       "deadlineTimeZone": "America/New_York",
       "preorderOpensAt": null,
-      "verified": "2026-12-23",
-      "checkedAt": "2026-12-23T19:31:22.380Z",
+      "verified": "2026-12-31",
+      "checkedAt": "2026-12-31T23:43:05.828Z",
       "evidence": [
         "https://limitedrungames.com/collections/all/products/switch-2-limited-run-9-shadow-of-the-tomb-raider-definitive-edition"
       ],
-      "notes": "Publisher lists seven DLC challenge tombs. Shipping date and English text/audio are unconfirmed. Cover shown is the publisher's game-case artwork; packaging may change."
+      "notes": "Publisher lists seven DLC challenge tombs. Shipping date and English text/audio are unconfirmed. Cover shown is the publisher's game-case artwork; packaging may change.",
+      "availabilityCheckedAt": "2026-12-31T23:43:05.828Z",
+      "sourceFreshness": "Publisher product page crawled December 31, 2026; sold-out status confirmed."
     },
     {
       "id": "s2-shadow-tomb-raider-lrg-collector",
@@ -311,8 +313,8 @@
       "englishAudio": "Verify",
       "media": "Game on cartridge (publisher); completeness Verify",
       "release": "TBD",
-      "availability": "Preorder open",
-      "stockStatus": "Pre-production",
+      "availability": "Sold out / restock watch",
+      "stockStatus": "Sold out; preorder window closed",
       "seller": "Limited Run Games",
       "url": "https://limitedrungames.com/collections/all/products/switch-2-limited-run-9-shadow-of-the-tomb-raider-definitive-edition-collectors-edition",
       "cover": "https://limitedrungames.com/cdn/shop/files/shadow-of-the-tomb-raider-definitive-edition-limited-run-games-standard-edition_79aca0c6-0375-4024-b78d-67647454155d.png?height=120&v=1795618849",
@@ -322,12 +324,14 @@
       "preorderClosesAt": "2026-12-27T23:59:00-05:00",
       "deadlineTimeZone": "America/New_York",
       "preorderOpensAt": null,
-      "verified": "2026-12-23",
-      "checkedAt": "2026-12-23T19:31:22.380Z",
+      "verified": "2026-12-31",
+      "checkedAt": "2026-12-31T23:43:05.828Z",
       "evidence": [
         "https://limitedrungames.com/collections/all/products/switch-2-limited-run-9-shadow-of-the-tomb-raider-definitive-edition-collectors-edition"
       ],
-      "notes": "Publisher lists seven DLC challenge tombs. Shipping date and English text/audio are unconfirmed. Cover shown is the publisher's game-case artwork; packaging may change."
+      "notes": "Publisher lists seven DLC challenge tombs. Shipping date and English text/audio are unconfirmed. Cover shown is the publisher's game-case artwork; packaging may change.",
+      "availabilityCheckedAt": "2026-12-31T23:43:05.828Z",
+      "sourceFreshness": "Publisher product page crawled December 31, 2026; sold-out status confirmed."
     }
   ],
   "alternatives": {
