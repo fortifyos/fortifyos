@@ -1,6 +1,6 @@
 {
-  "session": "pre_market",
-  "timestamp": "2027-01-01T09:26:36.701494-05:00",
+  "session": "mid_session",
+  "timestamp": "2027-01-01T16:33:16.293326-05:00",
   "assets": [
     {
       "key": "spx",
@@ -16,11 +16,11 @@
     {
       "key": "btc",
       "label": "Bitcoin",
-      "value": 49263.0,
-      "changeSinceLast": 142.0,
-      "pctSinceLast": 0.2891,
-      "changeVsClose": -1485.405839,
-      "pctVsClose": -2.927,
+      "value": 47903.0,
+      "changeSinceLast": -1360.0,
+      "pctSinceLast": -2.7607,
+      "changeVsClose": -1483.572642,
+      "pctVsClose": -3.004,
       "impactTag": "strongly_bearish",
       "meta": {}
     },
