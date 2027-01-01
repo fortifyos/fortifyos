@@ -1,25 +1,25 @@
 {
-  "session": "evening_wrap",
-  "sessionLabel": "Evening Wrap (21:00 ET)",
-  "timestamp": "2027-01-01T00:10:52.001127-05:00",
+  "session": "pre_market",
+  "sessionLabel": "Pre-Market (08:00 ET)",
+  "timestamp": "2027-01-01T09:26:36.701734-05:00",
   "regimeMode": "inflation_shock",
   "regimeDescription": "Inflation shock — commodity surge and/or yield spike dominating cross-asset flows",
-  "confidence": 0.27,
+  "confidence": 0.26,
   "scores": {
     "liquidity": 0,
     "inflationPressure": 2,
     "growthHealth": -1,
     "volatilityStress": 0,
     "dollarPressure": 1,
-    "breadthQuality": -2,
+    "breadthQuality": -1,
     "cryptoRiskAppetite": -1
   },
   "priorRegimeMode": "inflation_shock",
   "regimeChanged": false,
   "dominantDrivers": [
     "Inflation Pressure strongly elevated (score: +2)",
-    "Breadth Quality strongly suppressed (score: -2)",
-    "Growth Health moderately suppressed (score: -1)"
+    "Growth Health moderately suppressed (score: -1)",
+    "Dollar Pressure moderately elevated (score: +1)"
   ],
   "supportingEvidence": [
     "Commodity complex showing inflation persistence — oil and/or gold trending higher",
