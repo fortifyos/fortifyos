@@ -85,8 +85,36 @@
       "uncertaintyFlags": [
         "Low confidence — regime classification may shift on next checkpoint"
       ]
+    },
+    {
+      "session": "evening_wrap",
+      "sessionLabel": "Evening Wrap (21:00 ET)",
+      "timestamp": "2027-01-01T23:42:11.511742-05:00",
+      "regimeMode": "inflation_shock",
+      "confidence": 0.26,
+      "source": "rule_based",
+      "headline": "[Evening Wrap (21:00 ET)] Inflation shock — commodity surge and/or yield spike dominating cross-asset flows",
+      "dominantStory": "Regime classification: inflation_shock (confidence 26%). Inflation shock — commodity surge and/or yield spike dominating cross-asset flows. Primary drivers: Inflation Pressure strongly elevated (score: +2); Growth Health moderately suppressed (score: -1).",
+      "crossAssetConnections": [
+        "Commodity complex showing inflation persistence — oil and/or gold trending higher",
+        "Dollar bid — cross-asset pressure on commodities and EM risk assets",
+        "Growth proxies deteriorating — SPX under pressure and/or VIX rising"
+      ],
+      "whatChangedSinceLastReport": [
+        "Bitcoin down 1.87% since last checkpoint (-894)"
+      ],
+      "operatorPosture": "Inflation hedge — commodities and real assets; underweight duration risk",
+      "watchNext": [
+        "WTI $90+ — key level where energy costs begin to feed into broader CPI expectations",
+        "Gold $2,400 — sustained hold signals institutional inflation hedging in force",
+        "DXY 105 — resistance zone; sustained break higher increases cross-asset stress"
+      ],
+      "confidenceCommentary": "Rule-based confidence: 26%. Score spread suggests low conviction. Signals partially contradictory — treat regime with caution.",
+      "uncertaintyFlags": [
+        "Low confidence — regime classification may shift on next checkpoint"
+      ]
     }
   ],
-  "entryCount": 3,
-  "lastUpdated": "2027-01-01T16:33:16.294433-05:00"
+  "entryCount": 4,
+  "lastUpdated": "2027-01-01T23:42:11.512437-05:00"
 }

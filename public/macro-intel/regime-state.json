@@ -1,7 +1,7 @@
 {
-  "session": "mid_session",
-  "sessionLabel": "Mid-Session (14:00 ET)",
-  "timestamp": "2027-01-01T16:33:16.293608-05:00",
+  "session": "evening_wrap",
+  "sessionLabel": "Evening Wrap (21:00 ET)",
+  "timestamp": "2027-01-01T23:42:11.511671-05:00",
   "regimeMode": "inflation_shock",
   "regimeDescription": "Inflation shock — commodity surge and/or yield spike dominating cross-asset flows",
   "confidence": 0.26,
