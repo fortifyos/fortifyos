@@ -1,6 +1,6 @@
 {
-  "session": "global_markets",
-  "timestamp": "2027-01-02T07:57:16.022948-05:00",
+  "session": "mid_session",
+  "timestamp": "2027-01-02T14:50:00.345714-05:00",
   "assets": [
     {
       "key": "spx",
@@ -16,11 +16,11 @@
     {
       "key": "btc",
       "label": "Bitcoin",
-      "value": 46973.0,
-      "changeSinceLast": -36.0,
-      "pctSinceLast": -0.0766,
-      "changeVsClose": -2332.650316,
-      "pctVsClose": -4.731,
+      "value": 47074.0,
+      "changeSinceLast": 101.0,
+      "pctSinceLast": 0.215,
+      "changeVsClose": -2022.275592,
+      "pctVsClose": -4.119,
       "impactTag": "strongly_bearish",
       "meta": {}
     },
